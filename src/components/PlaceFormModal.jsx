@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Camera, Plus, Trash2, X } from 'lucide-react';
 import { COVER_PRESETS, PLACE_CATEGORIES, RATING_OPTIONS } from '../data/constants';
 import { uploadImageToCloud } from '../services/syncService';
+import SheetHandle, { useSheetDismiss } from './SheetHandle';
 
 function createEmptyMenuRow(type = 'food', signature = false) {
   return {
@@ -29,6 +30,7 @@ export default function PlaceFormModal({ isOpen, editingPlace, onClose, onSave, 
 
   const nameInputRef = useRef(null);
   const addressInputRef = useRef(null);
+  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(onClose);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -173,8 +175,11 @@ export default function PlaceFormModal({ isOpen, editingPlace, onClose, onSave, 
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="bg-white w-full sm:max-w-2xl max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom">
-        <div className="sheet-handle shrink-0" />
+      <div
+        style={panelStyle}
+        className="bg-white w-full sm:max-w-2xl max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom"
+      >
+        <SheetHandle onClose={onClose} dragHandlers={dragHandlers} movedRef={movedRef} />
         <div className="px-5 py-4 border-b border-stone-100 flex items-center justify-between shrink-0">
           <h2 className="text-lg font-extrabold text-espresso">
             {editingPlace ? 'Chỉnh sửa quán' : 'Thêm quán mới'}

@@ -233,6 +233,38 @@ describe('Sổ Tay Quán Ngon App integration', () => {
       window.history.pushState({}, '', '/');
     }
   });
+
+  it('7. Chạm hoặc vuốt xuống thanh ngang trên cùng để đóng chi tiết quán & chi tiết món', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    expect(await screen.findByText('Hẻmm Tea & Coffee')).toBeInTheDocument();
+    await user.click(screen.getByText('Hẻmm Tea & Coffee'));
+
+    let detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    await user.click(within(detailModal).getByText('[Dừa Xiêm] Sen Xanh'));
+
+    const lightbox = screen.getByRole('button', { name: 'Đóng chi tiết món' }).closest('.bg-white');
+    await user.click(within(lightbox).getByRole('button', { name: 'Vuốt xuống hoặc chạm để đóng' }));
+    expect(screen.queryByRole('button', { name: 'Đóng chi tiết món' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Đóng chi tiết' })).toBeInTheDocument();
+
+    detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    await user.click(within(detailModal).getByRole('button', { name: 'Vuốt xuống hoặc chạm để đóng' }));
+    expect(screen.queryByRole('button', { name: 'Đóng chi tiết' })).toBeNull();
+
+    // Re-open and test swipe-down gesture on the grab bar
+    await user.click(screen.getByText('Hẻmm Tea & Coffee'));
+    detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    const handleBtn = within(detailModal).getByRole('button', {
+      name: 'Vuốt xuống hoặc chạm để đóng',
+    });
+    fireEvent.touchStart(handleBtn, { touches: [{ clientY: 100 }] });
+    fireEvent.touchMove(handleBtn, { touches: [{ clientY: 220 }] });
+    fireEvent.touchEnd(handleBtn);
+
+    expect(screen.queryByRole('button', { name: 'Đóng chi tiết' })).toBeNull();
+  });
 });
 
 describe('RandomPicker component', () => {

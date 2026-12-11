@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Clock, Dices, MapPin, Sparkles, X } from 'lucide-react';
 import { BUDGET_OPTIONS, PLACE_CATEGORIES } from '../data/constants';
 import { filterAndSortPlaces, getOpenStatus } from '../utils/filters';
 import { formatDishPrice, getCoverSrc, getPriceStats } from '../utils/format';
+import SheetHandle, { useSheetDismiss } from './SheetHandle';
 
 const SPIN_DELAYS = [65, 75, 90, 105, 125, 145, 170, 200, 230, 260];
 
@@ -86,12 +87,20 @@ export default function RandomPicker({ isOpen, places, onClose, onViewDetail }) 
   const [wheelRotation, setWheelRotation] = useState(0);
   const timerRef = useRef(null);
 
-  const clearSpinTimer = () => {
+  const clearSpinTimer = useCallback(() => {
     if (timerRef.current) {
       clearTimeout(timerRef.current);
       timerRef.current = null;
     }
-  };
+  }, []);
+
+  const handleClose = useCallback(() => {
+    clearSpinTimer();
+    setStatus((prev) => (prev === 'spinning' ? 'idle' : prev));
+    onClose();
+  }, [clearSpinTimer, onClose]);
+
+  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(handleClose);
 
   useEffect(() => {
     if (!isOpen) {
@@ -99,7 +108,7 @@ export default function RandomPicker({ isOpen, places, onClose, onViewDetail }) 
       setStatus((prev) => (prev === 'spinning' ? 'idle' : prev));
     }
     return () => clearSpinTimer();
-  }, [isOpen]);
+  }, [isOpen, clearSpinTimer]);
 
   const candidates = useMemo(
     () =>
@@ -169,12 +178,6 @@ export default function RandomPicker({ isOpen, places, onClose, onViewDetail }) 
     timerRef.current = setTimeout(runStep, SPIN_DELAYS[0]);
   };
 
-  const handleClose = () => {
-    clearSpinTimer();
-    setStatus((prev) => (prev === 'spinning' ? 'idle' : prev));
-    onClose();
-  };
-
   const stats = displayedPlace ? getPriceStats(displayedPlace) : null;
   const openStatus = displayedPlace ? getOpenStatus(displayedPlace.hours) : null;
   const topItems = displayedPlace
@@ -191,11 +194,11 @@ export default function RandomPicker({ isOpen, places, onClose, onViewDetail }) 
         if (e.target === e.currentTarget) handleClose();
       }}
     >
-      <div className="mobile-sheet-panel bg-white rounded-t-3xl sm:rounded-3xl w-full max-w-lg max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200">
-        <div
-          className="sheet-handle sm:hidden mx-auto mt-2.5 mb-0.5 w-10 h-1.5 rounded-full bg-stone-300 shrink-0"
-          aria-hidden="true"
-        />
+      <div
+        style={panelStyle}
+        className="mobile-sheet-panel bg-white rounded-t-3xl sm:rounded-3xl w-full max-w-lg max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200"
+      >
+        <SheetHandle onClose={handleClose} dragHandlers={dragHandlers} movedRef={movedRef} />
 
         <div className="px-5 py-3.5 sm:py-4 border-b border-stone-100 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5 min-w-0">

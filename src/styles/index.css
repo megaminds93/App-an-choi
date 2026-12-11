@@ -112,7 +112,7 @@ body {
 
 @media (max-width: 639px) {
   .mobile-sheet-panel {
-    animation: sheetSlideUp 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation: sheetSlideUp 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   }
 }
 

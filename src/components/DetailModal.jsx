@@ -15,6 +15,7 @@ import {
   X,
 } from 'lucide-react';
 import { formatDishPrice, formatVND, getCoverSrc, getPriceStats } from '../utils/format';
+import SheetHandle, { useSheetDismiss } from './SheetHandle';
 
 export default function DetailModal({
   place,
@@ -32,6 +33,8 @@ export default function DetailModal({
   onDelete,
   readOnlyMode,
 }) {
+  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(onClose);
+
   if (!place) return null;
 
   const stats = getPriceStats(place);
@@ -64,9 +67,12 @@ export default function DetailModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="bg-white w-full sm:max-w-2xl max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom">
-        <div className="sheet-handle shrink-0" />
-        <div className="relative h-44 sm:h-52 shrink-0 bg-stone-200">
+      <div
+        style={panelStyle}
+        className="bg-white w-full sm:max-w-2xl max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom"
+      >
+        <SheetHandle onClose={onClose} dragHandlers={dragHandlers} movedRef={movedRef} />
+        <div {...dragHandlers} className="relative h-44 sm:h-52 shrink-0 bg-stone-200">
           <img
             src={coverSrc}
             alt={place.name}

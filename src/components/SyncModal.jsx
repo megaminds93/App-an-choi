@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Cloud, CloudUpload, Eye, RefreshCw, Share2, Users, X } from 'lucide-react';
+import SheetHandle, { useSheetDismiss } from './SheetHandle';
 
 export default function SyncModal({
   isOpen,
@@ -15,6 +16,7 @@ export default function SyncModal({
   onCopyLink,
 }) {
   const [urlInput, setUrlInput] = useState(cloudUrl || '');
+  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(onClose);
 
   useEffect(() => {
     if (isOpen) {
@@ -58,8 +60,11 @@ export default function SyncModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="bg-white w-full sm:max-w-lg max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom">
-        <div className="sheet-handle shrink-0" />
+      <div
+        style={panelStyle}
+        className="bg-white w-full sm:max-w-lg max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom"
+      >
+        <SheetHandle onClose={onClose} dragHandlers={dragHandlers} movedRef={movedRef} />
         <div className="px-5 py-4 border-b border-stone-100 flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2.5">
             <div className="w-8 h-8 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center">

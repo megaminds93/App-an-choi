@@ -1,4 +1,4 @@
-const CACHE_NAME = 'so-tay-quan-ngon-v15';
+const CACHE_NAME = 'so-tay-quan-ngon-v16';
 
 const PRECACHE_URLS = [
   './',

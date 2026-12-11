@@ -1,7 +1,10 @@
 import { CupSoda, Plus, Utensils, X } from 'lucide-react';
 import { formatDishPrice } from '../utils/format';
+import SheetHandle, { useSheetDismiss } from './SheetHandle';
 
 export default function DishLightboxModal({ dish, onClose, onQuickAdd }) {
+  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(onClose);
+
   if (!dish) return null;
 
   const desc =
@@ -16,9 +19,15 @@ export default function DishLightboxModal({ dish, onClose, onQuickAdd }) {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="bg-white w-full sm:max-w-sm overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom">
-        <div className="sheet-handle" />
-        <div className="relative bg-stone-900/5 max-h-80 w-full flex items-center justify-center overflow-hidden min-h-[160px]">
+      <div
+        style={panelStyle}
+        className="bg-white w-full sm:max-w-sm overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom"
+      >
+        <SheetHandle onClose={onClose} dragHandlers={dragHandlers} movedRef={movedRef} />
+        <div
+          {...dragHandlers}
+          className="relative bg-stone-900/5 max-h-80 w-full flex items-center justify-center overflow-hidden min-h-[160px]"
+        >
           {dish.photo ? (
             <img
               src={dish.photo}
