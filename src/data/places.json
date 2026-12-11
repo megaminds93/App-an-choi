@@ -1,5 +1,519 @@
 [
   {
+    "id": "hemm-tea-coffee",
+    "name": "Hẻmm Tea & Coffee",
+    "category": "Cà phê / Trà",
+    "rating": 4.6,
+    "hours": "07:00 – 23:00 (Thứ 2 – CN)",
+    "address": "Số 01, Ngách 18, Ngõ 46 Đường Việt Bắc, P. Đồng Quang, TP. Thái Nguyên",
+    "direction": "Hotline: 035 343 9674 • Đi vào ngách 18 ngõ 46 Việt Bắc khoảng 100m (chung biển ngõ với Nail Trong Rừng). Có sân vườn thoáng mát & phòng điều hòa ấm cúng, nên đi xe máy vì nằm trong ngách.",
+    "note": "Thức uống thủ công từ trà Việt & nông sản theo mùa. Giảm 10% cho học sinh, sinh viên tới học bài; Thứ 4 hàng tuần FREE UPSIZE toàn bộ Trà sữa khi uống tại quán (không áp dụng ShopeeFood). Có giao hàng ShopeeFood.",
+    "coverId": "cafe",
+    "customCover": "images/hemm/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.582772876804,105.82487359643",
+    "favorite": true,
+    "createdAt": 1796600008000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "hemm-1",
+        "name": "[Dừa Xiêm] Sen Xanh",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Must Try: Nước dừa xiêm thanh mát, hạt sen bùi bùi và lớp kem matcha sánh mịn.",
+        "photo": "images/hemm/dish-hemm-sen-xanh.jpg"
+      },
+      {
+        "id": "hemm-2",
+        "name": "[Dừa Xiêm] Dừa Xiêm Dẻ Cười",
+        "type": "drink",
+        "price": 47000,
+        "signature": false,
+        "desc": "Nước dừa xiêm ngọt thanh kết hợp kem hạt dẻ cười béo ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-3",
+        "name": "[Dừa Xiêm] Matcha Dừa Xiêm",
+        "type": "drink",
+        "price": 47000,
+        "signature": false,
+        "desc": "Nước dừa xiêm tươi phủ lớp kem matcha đậm trà.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-4",
+        "name": "[Healthy] Bơ Già Dừa Non",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Must Try: Bơ 034 xay mịn kết hợp sữa dừa non ngọt béo tự nhiên.",
+        "photo": "images/hemm/dish-hemm-bo-gia-dua-non.jpg"
+      },
+      {
+        "id": "hemm-5",
+        "name": "[Healthy] Sữa Chua Hoa Quả",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Kem sữa chua mịn mát ăn kèm nhiều loại hoa quả tươi theo mùa.",
+        "photo": "images/hemm/dish-hemm-sua-chua-hoa-qua.jpg"
+      },
+      {
+        "id": "hemm-6",
+        "name": "[Healthy] Sữa Chua Cải Xoăn Yến Mạch",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Cải kale tươi, sữa chua thanh nhẹ, hạt chia và hạt nổ yến mạch.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-7",
+        "name": "[Healthy] Ép Dưa Hấu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Nước ép dưa hấu tươi nguyên chất giải nhiệt.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-8",
+        "name": "[Healthy] Ép Cam",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Nước cam vắt tươi giàu vitamin C.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-9",
+        "name": "[Trà Sữa] Thanh Nhài Dẻ Cười",
+        "type": "drink",
+        "price": 47000,
+        "signature": true,
+        "desc": "Must Try: Trà sữa thanh vị ủ hoa nhài phủ kem hạt dẻ cười béo thơm.",
+        "photo": "images/hemm/dish-hemm-thanh-nhai-de-cuoi.jpg"
+      },
+      {
+        "id": "hemm-10",
+        "name": "[Trà Sữa] Trà Sữa Trân Châu Đường Đen",
+        "type": "drink",
+        "price": 47000,
+        "signature": true,
+        "desc": "Must Try: Hồng trà sữa đậm đà kết hợp trân châu đường đen dẻo mềm.",
+        "photo": "images/hemm/dish-hemm-ts-tc-duong-den.jpg"
+      },
+      {
+        "id": "hemm-11",
+        "name": "[Trà Sữa] Lục Trà Sữa Xoài",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Must Try: Trà sữa thanh vị kết hợp xoài cát chín ngọt thơm.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-12",
+        "name": "[Trà Sữa] Shan Trà Kem Tiramisu",
+        "type": "drink",
+        "price": 47000,
+        "signature": true,
+        "desc": "Trà Shan tuyết cổ thụ, sữa tươi, trân châu giòn và lớp kem tiramisu béo thơm.",
+        "photo": "images/hemm/dish-hemm-shan-tra-tiramisu.jpg"
+      },
+      {
+        "id": "hemm-13",
+        "name": "[Trà Sữa] Sữa Tươi Trân Châu Đường Đen",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Sữa tươi thanh trùng kết hợp trân châu đường đen ấm dẻo.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-14",
+        "name": "[Trà Sữa] Olong Khói",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà Olong đậm vị hương khói rang, sữa tươi và trân châu giòn.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-15",
+        "name": "[Trà Sữa] Shan Trà Cổ Thụ",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà Shan tuyết vùng cao kết hợp sữa tươi và trân châu giòn.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-16",
+        "name": "[Trà Sữa] Olong Nhài",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà Olong ướp nhài đậm vị hòa quyện sữa tươi và trân châu giòn.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-17",
+        "name": "[Trà Hoa Quả] Trà Dâu Tằm",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Must Try: Trà xanh thanh mát kết hợp mứt dâu tằm chua ngọt và thạch dừa.",
+        "photo": "images/hemm/dish-hemm-tra-dau-tam.jpg"
+      },
+      {
+        "id": "hemm-18",
+        "name": "[Trà Hoa Quả] Sỉ Mơ Đào",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà xanh kết hợp cốt mơ ngâm chua dịu và đào hồng giòn ngọt.",
+        "photo": "images/hemm/dish-hemm-si-mo-dao.jpg"
+      },
+      {
+        "id": "hemm-19",
+        "name": "[Trà Hoa Quả] Nho Xanh Sữa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà hương hoa phối cùng nho xanh tươi thanh giòn và thạch dừa.",
+        "photo": "images/hemm/dish-hemm-nho-xanh-sua.jpg"
+      },
+      {
+        "id": "hemm-20",
+        "name": "[Trà Hoa Quả] Trà Me Xí Muội",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà hương hoa, me đá chua ngọt kèm thạch dừa, dừa sấy và me sấy.",
+        "photo": "images/hemm/dish-hemm-tra-me-xi-muoi.jpg"
+      },
+      {
+        "id": "hemm-21",
+        "name": "[Trà Hoa Quả] Hồng Bì Chanh Xanh",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà xanh kết hợp quả hồng bì tươi và chanh giã tay thơm dịu.",
+        "photo": "images/hemm/dish-hemm-hong-bi-chanh-xanh.jpg"
+      },
+      {
+        "id": "hemm-22",
+        "name": "[Trà Hoa Quả] Trà Chanh Quảng Đông",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "Trà chanh nước hoa giã tay tươi mát.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-23",
+        "name": "[Trà Hoa Quả] Trà Mãng Cầu",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà xanh kết hợp mãng cầu tươi dầm và chanh giã tay.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-24",
+        "name": "[Trà Hoa Quả] Trà Hoa Quả Nhiệt Đới",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà hương hoa phối mứt trái cây nhiệt đới và chanh giã tay.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-25",
+        "name": "[Matcha] Matcha Kem Dẻ Cười",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Matcha từ trà lá đất Việt kết hợp lớp kem hạt dẻ cười béo ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-26",
+        "name": "[Matcha] Matcha Latte Xoài",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha Latte hòa quyện sốt xoài cát ngọt thơm.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-27",
+        "name": "[Matcha] Matcha Latte",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Matcha pha sữa tươi thanh mát, đậm vị trà lá Việt.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-28",
+        "name": "[Matcha] Matcha Oatside",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha kết hợp sữa yến mạch Oatside béo thơm lành mạnh.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-29",
+        "name": "[Matcha] Matcha Kem Sữa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha Latte phủ lớp kem sữa mịn béo.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-30",
+        "name": "[Matcha] Matcha Dừa Non",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha thanh vị hòa quyện sữa dừa non thơm dịu.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-31",
+        "name": "[Cà Phê] Cà Phê Muối Camel",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Cà phê nguyên chất Gia Lai, kem muối béo mặn hài hòa kèm bánh camel.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-32",
+        "name": "[Cà Phê] Mê Dừa Non",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cà phê nguyên chất Gia Lai kết hợp sữa dừa non ngọt dịu.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-33",
+        "name": "[Cà Phê] Bạc Xỉu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cà phê sữa nhiều sữa thơm ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-34",
+        "name": "[Cà Phê] Nâu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê nâu đá đậm đà truyền thống.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-35",
+        "name": "[Cà Phê] Đen",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê đen đá nguyên chất Gia Lai.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-36",
+        "name": "[Cacao] Cacao Latte",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Pha từ cacao nguyên chất đậm thơm.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-37",
+        "name": "[Cacao] Cacao Kem Sữa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cacao nguyên chất phủ lớp kem sữa mịn béo.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-38",
+        "name": "[Cacao] Cacao Kem Tiramisu",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cacao nguyên chất kết hợp lớp kem tiramisu thơm ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-39",
+        "name": "[Coldbrew] Coldbrew Bưởi Hồng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cà phê ủ lạnh kết hợp hương bưởi hồng tươi mát.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-40",
+        "name": "[Đồ Uống Nóng] Đen Nóng",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê đen nóng đậm vị.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-41",
+        "name": "[Đồ Uống Nóng] Nâu Nóng",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê nâu nóng thơm ấm.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-42",
+        "name": "[Đồ Uống Nóng] Cacao Nóng",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cacao nóng nguyên chất ấm áp.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-43",
+        "name": "[Đồ Uống Nóng] Sữa Nóng Trân Châu Đen",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Sữa tươi nóng ấm kết hợp trân châu đường đen dẻo mềm.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-44",
+        "name": "[Đồ Uống Nóng] Trà Hoa Cúc",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà hoa cúc nóng thanh dịu thư giãn.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-45",
+        "name": "[Đồ Uống Nóng] Trà Cam Quế",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà nóng hương cam tươi và quế ấm nồng.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-46",
+        "name": "[Topping] Kem Dẻ Cười",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Lớp kem hạt dẻ cười béo thơm.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-47",
+        "name": "[Topping] Kem Tiramisu",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Lớp kem tiramisu mịn ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-48",
+        "name": "[Topping] Kem Sữa",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Lớp kem sữa béo nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-49",
+        "name": "[Topping] Kem Matcha",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Lớp kem matcha đậm vị trà.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-50",
+        "name": "[Topping] Trân Châu Giòn",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Trân châu giòn sần sật.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-51",
+        "name": "[Topping] Thạch Dừa",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Thạch dừa giòn thanh mát.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-52",
+        "name": "[Topping] Trân Châu Đường Đen",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Trân châu dẻo mềm ngọt hương đường đen.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-53",
+        "name": "[Ăn Vặt] Hướng Dương",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Hạt hướng dương nhâm nhi cùng trà.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-54",
+        "name": "[Ăn Vặt] Heo Cháy Tỏi",
+        "type": "food",
+        "price": 25000,
+        "signature": false,
+        "desc": "Khô heo cháy tỏi đậm vị giòn thơm.",
+        "photo": ""
+      },
+      {
+        "id": "hemm-55",
+        "name": "[Ăn Vặt] Bò Khô",
+        "type": "food",
+        "price": 25000,
+        "signature": false,
+        "desc": "Bò khô nhâm nhi cùng bạn bè.",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "lush-matcha-and-teahouse",
     "name": "LUSH — Matcha and Teahouse",
     "category": "Cà phê / Trà",

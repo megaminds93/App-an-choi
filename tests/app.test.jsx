@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 5 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 6 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hẻmm Tea & Coffee')).toBeInTheDocument();
     expect(screen.getByText('LUSH — Matcha and Teahouse')).toBeInTheDocument();
     expect(screen.getByText('Phê La — Thái Nguyên')).toBeInTheDocument();
     expect(screen.getByText('November — Tea & Dessert')).toBeInTheDocument();
@@ -142,13 +143,16 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     expect(screen.queryByText('Quán Test Đã Sửa')).not.toBeInTheDocument();
   });
 
-  it('5. Hiển thị các quán Thái Nguyên mới thêm (LUSH, Phê La, Bếp MyA, November, Layback) kèm ảnh bìa tối ưu và thực đơn đầy đủ', async () => {
+  it('5. Hiển thị các quán Thái Nguyên mới thêm (Hẻmm, LUSH, Phê La, Bếp MyA, November, Layback) kèm ảnh bìa tối ưu và thực đơn đầy đủ', async () => {
     const user = userEvent.setup();
     render(<App />);
 
     const laybackCardTitle = await screen.findByText('Layback — Từ vùng trà đặc sản Thái Nguyên');
     const coverImg = screen.getByRole('img', { name: 'Layback — Từ vùng trà đặc sản Thái Nguyên' });
     expect(coverImg).toHaveAttribute('src', 'images/layback/cover.jpg');
+
+    const hemmCover = screen.getByRole('img', { name: 'Hẻmm Tea & Coffee' });
+    expect(hemmCover).toHaveAttribute('src', 'images/hemm/cover.jpg');
 
     const lushCover = screen.getByRole('img', { name: 'LUSH — Matcha and Teahouse' });
     expect(lushCover).toHaveAttribute('src', 'images/lush/cover.jpg');
@@ -161,6 +165,12 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const myaCover = screen.getByRole('img', { name: 'Bếp MyA — Bò Nướng Phố Cổ' });
     expect(myaCover).toHaveAttribute('src', 'images/bep-mya/cover.jpg');
+
+    await user.click(screen.getByText('Hẻmm Tea & Coffee'));
+    const hemmModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(hemmModal).getByText('[Dừa Xiêm] Sen Xanh')).toBeInTheDocument();
+    expect(within(hemmModal).getAllByText('50.000đ').length).toBeGreaterThan(0);
+    await user.click(within(hemmModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     await user.click(screen.getByText('LUSH — Matcha and Teahouse'));
     const lushModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
@@ -245,7 +255,7 @@ describe('RandomPicker component', () => {
       expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
 
       fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
-      expect(screen.getByText('Tìm thấy 5 quán phù hợp')).toBeInTheDocument();
+      expect(screen.getByText('Tìm thấy 6 quán phù hợp')).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
       expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();
