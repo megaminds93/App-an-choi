@@ -37,12 +37,34 @@ function getBaseShareUrl() {
 }
 
 /**
+ * Return true when the app is running on the owner's local machine.
+ * Hosted deployments (e.g., Vercel or LAN IPs) default to read-only viewer mode.
+ */
+export function isLocalAdminHost(loc) {
+  try {
+    const locationObj = loc || (typeof window !== 'undefined' ? window.location : null);
+    if (!locationObj) return true;
+    const protocol = String(locationObj.protocol || '').toLowerCase();
+    if (protocol === 'file:') return true;
+    const hostname = String(locationObj.hostname || '').toLowerCase();
+    return (
+      hostname === 'localhost' ||
+      hostname === '127.0.0.1' ||
+      hostname === '::1' ||
+      hostname === '[::1]'
+    );
+  } catch (e) {
+    return false;
+  }
+}
+
+/**
  * Read active share / sync parameters from the URL query string and localStorage.
  */
 export function getShareContext() {
   let bookId = getDefaultBookId();
   let legacyCloudUrl = '';
-  let readOnlyMode = false;
+  let readOnlyMode = !isLocalAdminHost();
 
   try {
     const search = typeof window !== 'undefined' ? window.location?.search || '' : '';

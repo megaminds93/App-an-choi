@@ -67,7 +67,7 @@ export default function Layout({
           <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between gap-3">
             <div className="flex items-center gap-2 min-w-0 text-xs sm:text-sm font-medium text-espresso">
               <Smartphone className="w-4 h-4 text-terracotta-500 shrink-0" />
-              <span className="truncate">Cài Sổ Tay Quán Ngon ra màn hình chính Android</span>
+              <span className="truncate">Cài Hôm nay ăn gìiiiiii ra màn hình chính</span>
             </div>
             <button
               type="button"

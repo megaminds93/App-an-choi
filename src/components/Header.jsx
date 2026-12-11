@@ -25,20 +25,22 @@ export default function Header({
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
-          <button
-            type="button"
-            onClick={onOpenSync}
-            title="Chia sẻ & Đồng bộ nhiều máy"
-            className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 border border-stone-200 font-semibold text-xs sm:text-sm transition cursor-pointer"
-          >
-            <span
-              className={`w-2 h-2 rounded-full shrink-0 ${
-                isCloudConnected ? 'bg-emerald-500' : 'bg-stone-400'
-              }`}
-            />
-            <Cloud className="w-4 h-4 text-stone-600" />
-            <span className="hidden md:inline">Đồng bộ</span>
-          </button>
+          {!readOnlyMode && (
+            <button
+              type="button"
+              onClick={onOpenSync}
+              title="Chia sẻ & Đồng bộ nhiều máy"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 border border-stone-200 font-semibold text-xs sm:text-sm transition cursor-pointer"
+            >
+              <span
+                className={`w-2 h-2 rounded-full shrink-0 ${
+                  isCloudConnected ? 'bg-emerald-500' : 'bg-stone-400'
+                }`}
+              />
+              <Cloud className="w-4 h-4 text-stone-600" />
+              <span className="hidden md:inline">Đồng bộ</span>
+            </button>
+          )}
 
           <button
             type="button"

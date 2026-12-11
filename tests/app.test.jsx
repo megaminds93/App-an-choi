@@ -4,6 +4,7 @@ import userEvent from '@testing-library/user-event';
 import App from '../src/App';
 import RandomPicker from '../src/components/RandomPicker';
 import seedPlaces from '../src/data/places.json';
+import { isLocalAdminHost } from '../src/services/syncService';
 
 const TOTAL_SEED = seedPlaces.length;
 
@@ -191,6 +192,36 @@ describe('Sổ Tay Quán Ngon App integration', () => {
       within(myaModal).getByText('[Nướng Chảo Gang] Set Nướng Đặc Biệt (350k / 550k)')
     ).toBeInTheDocument();
     expect(within(myaModal).getByText('350.000đ')).toBeInTheDocument();
+  });
+
+  it('6. Ẩn hoàn toàn nút Đồng bộ, Thêm/Sửa/Xóa quán và Sao lưu/Nhập JSON trên tên miền ngoài (chế độ chỉ xem)', async () => {
+    expect(isLocalAdminHost({ protocol: 'http:', hostname: 'localhost' })).toBe(true);
+    expect(isLocalAdminHost({ protocol: 'http:', hostname: '127.0.0.1' })).toBe(true);
+    expect(isLocalAdminHost({ protocol: 'https:', hostname: 'app-an-choi.vercel.app' })).toBe(false);
+    expect(isLocalAdminHost({ protocol: 'http:', hostname: '192.168.1.10' })).toBe(false);
+
+    const user = userEvent.setup();
+    window.history.pushState({}, '', '/?mode=view');
+    try {
+      render(<App />);
+
+      expect(await screen.findByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
+
+      expect(screen.queryByRole('button', { name: /Đồng bộ/i })).toBeNull();
+      expect(screen.queryByRole('button', { name: /Thêm quán/i })).toBeNull();
+      expect(screen.queryByRole('button', { name: /Sao lưu JSON/i })).toBeNull();
+      expect(screen.queryByText(/Nhập JSON/i)).toBeNull();
+      expect(screen.queryByRole('button', { name: /Khôi phục mẫu/i })).toBeNull();
+      expect(screen.getByRole('button', { name: /Hôm nay ăn gì\?/i })).toBeInTheDocument();
+
+      await user.click(screen.getByText('Thái Lab — Trà Thái Nguyên'));
+      const detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+      expect(within(detailModal).queryByRole('button', { name: /Sửa quán/i })).toBeNull();
+      expect(within(detailModal).queryByRole('button', { name: /^Xóa$/i })).toBeNull();
+      expect(within(detailModal).getByText('[Matcha] Matcha kem muối dẻo')).toBeInTheDocument();
+    } finally {
+      window.history.pushState({}, '', '/');
+    }
   });
 });
 

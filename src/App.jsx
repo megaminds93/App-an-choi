@@ -14,6 +14,7 @@ import {
   buildShareUrl,
   getShareContext,
   getSyncMode,
+  isLocalAdminHost,
   saveAndSyncPlaces,
   subscribePlaces,
 } from './services/syncService';
@@ -215,6 +216,7 @@ export default function App() {
   };
 
   const handleSaveForm = ({ editId, payload }) => {
+    if (readOnlyMode) return;
     if (editId) {
       const nextPlaces = places.map((p) => (p.id === editId ? { ...p, ...payload } : p));
       commitPlaces(nextPlaces);
@@ -234,6 +236,7 @@ export default function App() {
   };
 
   const handleDeletePlace = (place) => {
+    if (readOnlyMode) return;
     setConfirmState({
       title: `Xóa quán "${place.name}"?`,
       message: 'Toàn bộ menu và địa chỉ của quán này sẽ bị xóa khỏi sổ tay.',
@@ -261,6 +264,7 @@ export default function App() {
   };
 
   const handleImportJson = (e) => {
+    if (readOnlyMode) return;
     const file = e.target.files?.[0];
     e.target.value = '';
     if (!file) return;
@@ -278,6 +282,7 @@ export default function App() {
   };
 
   const handleResetSample = () => {
+    if (readOnlyMode) return;
     setConfirmState({
       title: 'Khôi phục dữ liệu mẫu?',
       message: 'Danh sách hiện tại sẽ được thay bằng dữ liệu mẫu ban đầu. Bạn có muốn tiếp tục?',
@@ -291,6 +296,7 @@ export default function App() {
   };
 
   const handleConnectCloud = async (rawUrl) => {
+    if (readOnlyMode) return;
     const normalized = normalizeCloudUrl(rawUrl);
     if (!normalized) {
       showToast('Vui lòng nhập link Firebase bắt đầu bằng https://');
@@ -326,8 +332,9 @@ export default function App() {
   };
 
   const handleDisconnectCloud = () => {
+    if (readOnlyMode) return;
     setCloudUrl('');
-    setReadOnlyMode(false);
+    setReadOnlyMode(!isLocalAdminHost());
     setSyncMode(getSyncMode(''));
     setIsCloudConnected(getSyncMode('') !== 'local');
     try {
@@ -337,7 +344,7 @@ export default function App() {
   };
 
   const handlePullRtdb = async () => {
-    if (!cloudUrl) return;
+    if (readOnlyMode || !cloudUrl) return;
     try {
       const res = await pullPlacesFromCloud(cloudUrl);
       if (res.status === 'data') {
@@ -369,7 +376,7 @@ export default function App() {
   const handleInstallPwa = async () => {
     const accepted = await promptInstall();
     if (accepted) {
-      showToast('Đã cài Sổ Tay Quán Ngon ra màn hình chính!');
+      showToast('Đã cài Hôm nay ăn gìiiiiii ra màn hình chính!');
     }
   };
 
@@ -403,11 +410,18 @@ export default function App() {
         <div className="bg-terracotta-50 border border-terracotta-200/80 rounded-2xl px-4 py-3 flex items-start sm:items-center justify-between gap-3">
           <div className="flex items-start sm:items-center gap-2.5 text-xs sm:text-sm text-stone-700">
             <Sparkles className="w-4 h-4 text-terracotta-500 shrink-0 mt-0.5 sm:mt-0" />
-            <span>
-              Đang có sẵn <strong>{places.length} quán</strong> trong sổ tay của bạn.
-              Bạn có thể tải ảnh quán &amp; ảnh từng món từ máy (lưu bằng IndexedDB) và bấm{' '}
-              <strong>Đồng bộ</strong> để chia sẻ cập nhật tự động cho bạn bè.
-            </span>
+            {readOnlyMode ? (
+              <span>
+                Đang có sẵn <strong>{places.length} quán</strong> ngon đã được tuyển chọn. Bấm vào
+                từng quán để xem menu, ảnh món, chỉ đường Google Maps và nhẩm tính hóa đơn!
+              </span>
+            ) : (
+              <span>
+                Đang có sẵn <strong>{places.length} quán</strong> trong sổ tay của bạn. Bạn có thể
+                tải ảnh quán &amp; ảnh từng món từ máy (lưu bằng IndexedDB) và bấm{' '}
+                <strong>Đồng bộ</strong> để chia sẻ cập nhật tự động cho bạn bè.
+              </span>
+            )}
           </div>
           <button
             type="button"
@@ -447,28 +461,28 @@ export default function App() {
           <span>{totalDishesCount} món trong thực đơn</span>
         </div>
 
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={handleExportJson}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer"
-          >
-            <Download className="w-3.5 h-3.5" />
-            <span>Sao lưu JSON</span>
-          </button>
+        {!readOnlyMode && (
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={handleExportJson}
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer"
+            >
+              <Download className="w-3.5 h-3.5" />
+              <span>Sao lưu JSON</span>
+            </button>
 
-          <label className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer">
-            <Upload className="w-3.5 h-3.5" />
-            <span>Nhập JSON</span>
-            <input
-              type="file"
-              accept=".json,application/json"
-              onChange={handleImportJson}
-              className="hidden"
-            />
-          </label>
+            <label className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer">
+              <Upload className="w-3.5 h-3.5" />
+              <span>Nhập JSON</span>
+              <input
+                type="file"
+                accept=".json,application/json"
+                onChange={handleImportJson}
+                className="hidden"
+              />
+            </label>
 
-          {!readOnlyMode && (
             <button
               type="button"
               onClick={handleResetSample}
@@ -477,8 +491,8 @@ export default function App() {
               <RotateCcw className="w-3.5 h-3.5" />
               <span>Khôi phục mẫu</span>
             </button>
-          )}
-        </div>
+          </div>
+        )}
       </div>
 
       {filteredPlaces.length > 0 ? (
@@ -499,8 +513,9 @@ export default function App() {
           </div>
           <h3 className="text-base font-bold text-espresso">Không tìm thấy quán nào phù hợp</h3>
           <p className="text-sm text-stone-500 max-w-md mx-auto">
-            Thử đổi từ khóa tìm kiếm, bỏ bớt bộ lọc danh mục hoặc thêm quán mới vào sổ tay của
-            bạn.
+            {readOnlyMode
+              ? 'Thử đổi từ khóa tìm kiếm hoặc bỏ bớt bộ lọc danh mục nhé.'
+              : 'Thử đổi từ khóa tìm kiếm, bỏ bớt bộ lọc danh mục hoặc thêm quán mới vào sổ tay của bạn.'}
           </p>
           <div className="flex items-center justify-center gap-2 pt-1">
             <button
@@ -576,30 +591,34 @@ export default function App() {
         onViewDetail={(id) => handleOpenDetail(id)}
       />
 
-      <PlaceFormModal
-        isOpen={isFormOpen}
-        editingPlace={editingPlace}
-        onClose={() => {
-          setIsFormOpen(false);
-          setEditingPlaceId(null);
-        }}
-        onSave={handleSaveForm}
-        onToast={showToast}
-      />
+      {!readOnlyMode && (
+        <>
+          <PlaceFormModal
+            isOpen={isFormOpen}
+            editingPlace={editingPlace}
+            onClose={() => {
+              setIsFormOpen(false);
+              setEditingPlaceId(null);
+            }}
+            onSave={handleSaveForm}
+            onToast={showToast}
+          />
 
-      <SyncModal
-        isOpen={isSyncOpen}
-        syncMode={syncMode}
-        cloudUrl={cloudUrl}
-        bookId={bookId}
-        readOnlyMode={readOnlyMode}
-        lastSyncedAt={lastSyncedAt}
-        onClose={() => setIsSyncOpen(false)}
-        onConnect={handleConnectCloud}
-        onDisconnect={handleDisconnectCloud}
-        onPull={handlePullRtdb}
-        onCopyLink={handleCopyShareLink}
-      />
+          <SyncModal
+            isOpen={isSyncOpen}
+            syncMode={syncMode}
+            cloudUrl={cloudUrl}
+            bookId={bookId}
+            readOnlyMode={readOnlyMode}
+            lastSyncedAt={lastSyncedAt}
+            onClose={() => setIsSyncOpen(false)}
+            onConnect={handleConnectCloud}
+            onDisconnect={handleDisconnectCloud}
+            onPull={handlePullRtdb}
+            onCopyLink={handleCopyShareLink}
+          />
+        </>
+      )}
 
       <ConfirmModal
         confirmState={confirmState}
