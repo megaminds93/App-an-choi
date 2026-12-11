@@ -1,0 +1,8 @@
+{
+  "appId": "com.sotayquanngon.app",
+  "appName": "Sổ Tay Quán Ngon",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

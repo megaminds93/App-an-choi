@@ -1,0 +1,237 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { act, fireEvent, render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import App from '../src/App';
+import RandomPicker from '../src/components/RandomPicker';
+import seedPlaces from '../src/data/places.json';
+
+const TOTAL_SEED = seedPlaces.length;
+
+describe('Sổ Tay Quán Ngon App integration', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  it('1. Tìm kiếm món và quán không dấu rồi xóa tìm kiếm để khôi phục danh sách quán', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    expect(await screen.findByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
+
+    const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
+    await user.type(searchInput, 'matcha');
+
+    expect(screen.getByText('Hiển thị 5 quán')).toBeInTheDocument();
+    expect(screen.getByText('LUSH — Matcha and Teahouse')).toBeInTheDocument();
+    expect(screen.getByText('Phê La — Thái Nguyên')).toBeInTheDocument();
+    expect(screen.getByText('November — Tea & Dessert')).toBeInTheDocument();
+    expect(screen.getByText('Layback — Từ vùng trà đặc sản Thái Nguyên')).toBeInTheDocument();
+    expect(screen.getByText('Thái Lab — Trà Thái Nguyên')).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'Xóa tìm kiếm' }));
+    expect(screen.getByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
+
+    await user.type(searchInput, 'trung du');
+    expect(screen.getByText('Hiển thị 1 quán')).toBeInTheDocument();
+    expect(screen.getByText('Layback — Từ vùng trà đặc sản Thái Nguyên')).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'Xóa tìm kiếm' }));
+    expect(screen.getByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
+  });
+
+  it('2. Mở chi tiết quán và xem chi tiết món kèm ảnh & mô tả trong DishLightboxModal', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    expect(await screen.findByText('Thái Lab — Trà Thái Nguyên')).toBeInTheDocument();
+    await user.click(screen.getByText('Thái Lab — Trà Thái Nguyên'));
+
+    const closeDetailBtn = screen.getByRole('button', { name: 'Đóng chi tiết' });
+    const detailModal = closeDetailBtn.closest('.bg-white');
+    expect(detailModal).not.toBeNull();
+
+    await user.click(within(detailModal).getByText('[Matcha] Matcha kem muối dẻo'));
+
+    const closeDishBtn = screen.getByRole('button', { name: 'Đóng chi tiết món' });
+    const lightbox = closeDishBtn.closest('.bg-white');
+    expect(lightbox).not.toBeNull();
+
+    const dishImg = within(lightbox).getByRole('img', { name: '[Matcha] Matcha kem muối dẻo' });
+    expect(dishImg).toHaveAttribute('src', 'assets/images/dish-tl-1.jpg');
+    expect(within(lightbox).getByText('55.000đ')).toBeInTheDocument();
+    expect(
+      within(lightbox).getByText(
+        'Mặn nhẹ, béo ngậy — Matcha đậm vị phủ lớp kem muối dẻo đặc trưng của Thái Lab.'
+      )
+    ).toBeInTheDocument();
+  });
+
+  it('3. Nhẩm tính hóa đơn: Thêm vào nhẩm tính, +, −, và Xóa chọn', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    expect(await screen.findByText('Thái Lab — Trà Thái Nguyên')).toBeInTheDocument();
+    await user.click(screen.getByText('Thái Lab — Trà Thái Nguyên'));
+
+    const detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    await user.click(within(detailModal).getByText('[Matcha] Matcha kem muối dẻo'));
+
+    const lightbox = screen.getByRole('button', { name: 'Đóng chi tiết món' }).closest('.bg-white');
+    await user.click(within(lightbox).getByRole('button', { name: 'Thêm vào nhẩm tính' }));
+
+    expect(detailModal).toHaveTextContent('Nhẩm tính hóa đơn (1 món)');
+    expect(detailModal).toHaveTextContent('55.000đ');
+
+    const dishRow = within(detailModal)
+      .getByText('[Matcha] Matcha kem muối dẻo')
+      .closest('.px-4.py-3');
+    expect(dishRow).not.toBeNull();
+
+    await user.click(within(dishRow).getByRole('button', { name: 'Thêm vào nhẩm tính' }));
+    expect(detailModal).toHaveTextContent('Nhẩm tính hóa đơn (2 món)');
+    expect(detailModal).toHaveTextContent('110.000đ');
+
+    await user.click(within(dishRow).getByRole('button', { name: 'Giảm số lượng' }));
+    expect(detailModal).toHaveTextContent('Nhẩm tính hóa đơn (1 món)');
+    expect(detailModal).toHaveTextContent('55.000đ');
+
+    await user.click(within(detailModal).getByRole('button', { name: 'Xóa chọn' }));
+    expect(detailModal).toHaveTextContent('Nhẩm tính hóa đơn (0 món)');
+    expect(detailModal).toHaveTextContent('0đ');
+  });
+
+  it('4. Thêm quán mới, sửa tên quán, rồi xóa quán qua ConfirmModal', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    expect(await screen.findByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
+
+    // Thêm quán
+    await user.click(screen.getAllByRole('button', { name: /Thêm quán/i })[0]);
+    await user.type(screen.getByLabelText(/Tên quán/i), 'Quán Test Mới');
+    await user.type(screen.getByLabelText(/Địa chỉ chi tiết/i), '123 Đường Test, Thái Nguyên');
+    await user.click(screen.getByRole('button', { name: 'Lưu quán' }));
+
+    expect(screen.getByText(`Hiển thị ${TOTAL_SEED + 1} quán`)).toBeInTheDocument();
+    expect(screen.getByText('Quán Test Mới')).toBeInTheDocument();
+
+    // Sửa quán
+    await user.click(screen.getByText('Quán Test Mới'));
+    let detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    await user.click(within(detailModal).getByRole('button', { name: /Sửa quán/i }));
+
+    const nameInput = screen.getByLabelText(/Tên quán/i);
+    await user.clear(nameInput);
+    await user.type(nameInput, 'Quán Test Đã Sửa');
+    await user.click(screen.getByRole('button', { name: 'Lưu quán' }));
+
+    expect(screen.getByText(`Hiển thị ${TOTAL_SEED + 1} quán`)).toBeInTheDocument();
+    expect(screen.getByText('Quán Test Đã Sửa')).toBeInTheDocument();
+    expect(screen.queryByText('Quán Test Mới')).not.toBeInTheDocument();
+
+    // Xóa quán
+    await user.click(screen.getByText('Quán Test Đã Sửa'));
+    detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    await user.click(within(detailModal).getByRole('button', { name: /^Xóa$/i }));
+
+    expect(screen.getByText('Xóa quán "Quán Test Đã Sửa"?')).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Xác nhận' }));
+
+    expect(screen.getByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
+    expect(screen.queryByText('Quán Test Đã Sửa')).not.toBeInTheDocument();
+  });
+
+  it('5. Hiển thị các quán Thái Nguyên mới thêm (LUSH, Phê La, Bếp MyA, November, Layback) kèm ảnh bìa tối ưu và thực đơn đầy đủ', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    const laybackCardTitle = await screen.findByText('Layback — Từ vùng trà đặc sản Thái Nguyên');
+    const coverImg = screen.getByRole('img', { name: 'Layback — Từ vùng trà đặc sản Thái Nguyên' });
+    expect(coverImg).toHaveAttribute('src', 'images/layback/cover.jpg');
+
+    const lushCover = screen.getByRole('img', { name: 'LUSH — Matcha and Teahouse' });
+    expect(lushCover).toHaveAttribute('src', 'images/lush/cover.jpg');
+
+    const pheLaCover = screen.getByRole('img', { name: 'Phê La — Thái Nguyên' });
+    expect(pheLaCover).toHaveAttribute('src', 'images/phe-la/cover.jpg');
+
+    const novemberCover = screen.getByRole('img', { name: 'November — Tea & Dessert' });
+    expect(novemberCover).toHaveAttribute('src', 'images/november/cover.jpg');
+
+    const myaCover = screen.getByRole('img', { name: 'Bếp MyA — Bò Nướng Phố Cổ' });
+    expect(myaCover).toHaveAttribute('src', 'images/bep-mya/cover.jpg');
+
+    await user.click(screen.getByText('LUSH — Matcha and Teahouse'));
+    const lushModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(lushModal).getByText('[Matcha Fusion] Matcha Kem Chuối')).toBeInTheDocument();
+    expect(within(lushModal).getAllByText('55.000đ').length).toBeGreaterThan(0);
+    await user.click(within(lushModal).getByRole('button', { name: 'Đóng chi tiết' }));
+
+    await user.click(screen.getByText('Phê La — Thái Nguyên'));
+    const phelaModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(phelaModal).getByText('[Syphon] Ô Long Sữa Phê La')).toBeInTheDocument();
+    expect(within(phelaModal).getAllByText('54.000đ').length).toBeGreaterThan(0);
+    await user.click(within(phelaModal).getByRole('button', { name: 'Đóng chi tiết' }));
+
+    await user.click(laybackCardTitle);
+    const detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(detailModal).getByText('[Trà đặc sản] Trà Sữa Trung Du')).toBeInTheDocument();
+    expect(within(detailModal).getAllByText('40.000đ').length).toBeGreaterThan(0);
+    expect(within(detailModal).getByText('49.000đ')).toBeInTheDocument();
+    await user.click(within(detailModal).getByRole('button', { name: 'Đóng chi tiết' }));
+
+    await user.click(screen.getByText('November — Tea & Dessert'));
+    const novModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(novModal).getByText('[Trà sữa pha máy] Trà Shan mật cổ thụ')).toBeInTheDocument();
+    await user.click(within(novModal).getByRole('button', { name: 'Đóng chi tiết' }));
+
+    await user.click(screen.getByText('Bếp MyA — Bò Nướng Phố Cổ'));
+    const myaModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(
+      within(myaModal).getByText('[Nướng Chảo Gang] Set Nướng Đặc Biệt (350k / 550k)')
+    ).toBeInTheDocument();
+    expect(within(myaModal).getByText('350.000đ')).toBeInTheDocument();
+  });
+});
+
+describe('RandomPicker component', () => {
+  it('filters live candidates including openNowOnly, spins roulette wheel, and picks a place', () => {
+    vi.useFakeTimers();
+    try {
+      vi.setSystemTime(new Date(2026, 11, 7, 15, 0, 0));
+      const onClose = vi.fn();
+      const onViewDetail = vi.fn();
+
+      render(
+        <RandomPicker
+          isOpen
+          places={seedPlaces}
+          onClose={onClose}
+          onViewDetail={onViewDetail}
+        />
+      );
+
+      expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
+
+      fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
+      expect(screen.getByText('Tìm thấy 5 quán phù hợp')).toBeInTheDocument();
+
+      fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
+      expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();
+
+      act(() => {
+        vi.runAllTimers();
+      });
+
+      expect(screen.getByText('Chốt đơn quán này!')).toBeInTheDocument();
+      expect(screen.getByText('Đang mở')).toBeInTheDocument();
+
+      fireEvent.click(screen.getByRole('button', { name: 'Xem menu' }));
+      expect(onClose).toHaveBeenCalledTimes(1);
+      expect(onViewDetail).toHaveBeenCalledTimes(1);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+});
+

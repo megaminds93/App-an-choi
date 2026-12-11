@@ -1,0 +1,2222 @@
+[
+  {
+    "id": "lush-matcha-and-teahouse",
+    "name": "LUSH — Matcha and Teahouse",
+    "category": "Cà phê / Trà",
+    "rating": 4.6,
+    "hours": "08:00 – 22:30 (Thứ 2 – CN)",
+    "address": "Số 40 Phố Văn Cao (Đối diện 101 Phố Văn Cao), P. Đồng Quang, TP. Thái Nguyên",
+    "direction": "Hotline: 0377 625 925 • Instagram: @lush.matchaaaa • Không gian nhà kính rộng thoáng có chỗ ngồi trong nhà & ngoài trời (thường có đêm nhạc acoustic).",
+    "note": "Chuyên Matcha Ceremonial, Houjicha, Trà Sữa Đậm Vị / Thanh Hương, Cafe Coldbrew & bánh Croissant. Đổi sữa Oatmilk / Half & Half miễn phí; Must Try Kem Vân Mây (+8k), thêm 2g Matcha Ceremonial (+10k). Lưu ý: Fanpage tháng 12/2026 thông báo chỉ còn hoạt động tại 40 Văn Cao (đang đếm ngược ngày đóng cửa, nên gọi 0377 625 925 trước khi ghé).",
+    "coverId": "cafe",
+    "customCover": "images/lush/cover.jpg",
+    "mapsUrl": "https://maps.app.goo.gl/R8DhSUiiQJasFjao7?g_st=ic",
+    "favorite": true,
+    "createdAt": 1796600007000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "lush-1",
+        "name": "[Matcha Fusion] Matcha Kem Chuối",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Matcha Ceremonial đậm vị kết hợp lớp kem chuối béo mịn đặc trưng của LUSH.",
+        "photo": ""
+      },
+      {
+        "id": "lush-2",
+        "name": "[Matcha Fusion] Matcha Latte Ceremonial",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Matcha nghi thức Ceremonial thượng hạng pha cùng sữa tươi thanh mát (có thể đổi Oatmilk / Half & Half miễn phí).",
+        "photo": ""
+      },
+      {
+        "id": "lush-3",
+        "name": "[Matcha Fusion] Matcha Coco Fresh",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Nước dừa tươi thanh mát kết hợp lớp kem Matcha đậm đà sánh mịn.",
+        "photo": ""
+      },
+      {
+        "id": "lush-4",
+        "name": "[Matcha Fusion] Matcha Sữa Dừa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha hòa quyện cùng sữa dừa ngọt béo thơm dịu.",
+        "photo": ""
+      },
+      {
+        "id": "lush-5",
+        "name": "[Matcha Fusion] Matcha Đậu Nành",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Matcha kết hợp sữa đậu nành thanh nhẹ, bùi béo.",
+        "photo": ""
+      },
+      {
+        "id": "lush-6",
+        "name": "[Matcha Fusion] Oolong Matcha Sữa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Sự kết hợp giữa trà Oolong sữa và Matcha thanh thơm.",
+        "photo": ""
+      },
+      {
+        "id": "lush-7",
+        "name": "[Matcha Fusion] Matcha Kem Earl Grey",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Matcha đậm vị kết hợp lớp kem bá tước Earl Grey thơm hương cam bergamot.",
+        "photo": ""
+      },
+      {
+        "id": "lush-8",
+        "name": "[Matcha Fusion] Matcha Kem Tiramisu",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Matcha quyện cùng lớp kem Tiramisu béo thơm ngọt dịu.",
+        "photo": ""
+      },
+      {
+        "id": "lush-9",
+        "name": "[Houjicha Fusion] Houjicha Latte Khói",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà xanh rang Houjicha đậm mùi khói rang ấm áp hòa quyện sữa tươi.",
+        "photo": ""
+      },
+      {
+        "id": "lush-10",
+        "name": "[Houjicha Fusion] Houjicha Kem Chuối",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Houjicha rang thơm bùi kết hợp kem chuối mịn béo.",
+        "photo": ""
+      },
+      {
+        "id": "lush-11",
+        "name": "[Chocolate Fusion] Chocolate Kẹo Bơ",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Sô-cô-la đậm đà quyện hương kẹo bơ ngọt thơm.",
+        "photo": ""
+      },
+      {
+        "id": "lush-12",
+        "name": "[Chocolate Fusion] Chocolate Bailey",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Sô-cô-la thơm béo kết hợp hương Bailey dịu nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "lush-13",
+        "name": "[Trà Sữa Đậm Vị] Oolong Caramel Muối",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà Oolong Sữa kết hợp sốt Caramel muối mặn ngọt hài hòa.",
+        "photo": ""
+      },
+      {
+        "id": "lush-14",
+        "name": "[Trà Sữa Đậm Vị] Hồng Mật Phô Mai",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Hồng Trà Sữa đậm vị phủ lớp Kem Phô Mai Tươi béo ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "lush-15",
+        "name": "[Trà Sữa Đậm Vị] Oolong Sữa Chuối",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà Oolong Sữa kết hợp sốt chuối thơm ngọt độc đáo.",
+        "photo": ""
+      },
+      {
+        "id": "lush-16",
+        "name": "[Trà Sữa Đậm Vị] Oolong Trúc Cốm",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà Oolong Sữa hương cốm non dịu nhẹ cùng Kem Phô Mai Hạt Dẻ.",
+        "photo": ""
+      },
+      {
+        "id": "lush-17",
+        "name": "[Trà Kem Phô Mai] Trúc Cheese",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Oolong Trúc thanh thơm phủ lớp Kem Phô Mai tươi mịn.",
+        "photo": ""
+      },
+      {
+        "id": "lush-18",
+        "name": "[Trà Kem Phô Mai] Chi Trà",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Sơn Trà thanh mát phủ lớp Kem Phô Mai béo nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "lush-19",
+        "name": "[Trà Sữa Thanh Hương] Hoa Ngọc Lan",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Oolong Sơn Trà hương hoa ngọc lan cùng Sữa Tươi Thanh Trùng.",
+        "photo": ""
+      },
+      {
+        "id": "lush-20",
+        "name": "[Trà Sữa Thanh Hương] Kiều Mạch Xanh Sữa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà Gạo Rang kiều mạch thơm bùi kết hợp Sữa Tươi Thanh Trùng.",
+        "photo": ""
+      },
+      {
+        "id": "lush-21",
+        "name": "[Trà Sữa Thanh Hương] Oolong Trúc Hoa",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà Gạo Rang hòa quyện Sữa Tươi Thanh Trùng dịu nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "lush-22",
+        "name": "[Cafe / Coldbrew] Coldbrew Bưởi Chanh",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cà phê ủ lạnh Coldbrew thanh mát kết hợp hương bưởi và chanh tươi.",
+        "photo": "images/lush/dish-lush-coldbrew-buoi-chanh.jpg"
+      },
+      {
+        "id": "lush-23",
+        "name": "[Cafe / Coldbrew] Coldbrew Lê Gai",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cà phê ủ lạnh Coldbrew phối cùng quả lê gai chua ngọt lạ miệng.",
+        "photo": ""
+      },
+      {
+        "id": "lush-24",
+        "name": "[Cafe / Coldbrew] Bạc Xỉu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê sữa nhiều sữa thơm béo nhẹ nhàng.",
+        "photo": ""
+      },
+      {
+        "id": "lush-25",
+        "name": "[Cafe / Coldbrew] Nâu",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Cà phê nâu truyền thống đậm đà quyện sữa đặc.",
+        "photo": ""
+      },
+      {
+        "id": "lush-26",
+        "name": "[Cafe / Coldbrew] Trắng — Cà Phê Kem Chuối",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cà phê kết hợp lớp kem chuối sánh mịn độc đáo.",
+        "photo": ""
+      },
+      {
+        "id": "lush-27",
+        "name": "[Trà Trái Cây] Trà Lê Gai Chanh Vàng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà trái cây thanh mát vị lê gai và chanh vàng.",
+        "photo": ""
+      },
+      {
+        "id": "lush-28",
+        "name": "[Trà Trái Cây] Trà Nho Mẫu Đơn",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà thanh dịu kết hợp nho mẫu đơn ngọt thơm.",
+        "photo": ""
+      },
+      {
+        "id": "lush-29",
+        "name": "[Trà Trái Cây] Trà Mâm Xôi",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà kết hợp mâm xôi chua ngọt tươi mát.",
+        "photo": ""
+      },
+      {
+        "id": "lush-30",
+        "name": "[Trà Trái Cây] Trà Bưởi Yuzu",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà hương thanh yên Yuzu và bưởi thơm dịu.",
+        "photo": ""
+      },
+      {
+        "id": "lush-31",
+        "name": "[Trà Trái Cây] Trà Trúc Xoài",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà trúc hòa quyện xoài chín ngọt thơm.",
+        "photo": ""
+      },
+      {
+        "id": "lush-32",
+        "name": "[Theo Mùa] Tuyết Nhãn Dừa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Đá xay mịn từ nhãn tươi và dừa non mát lạnh.",
+        "photo": ""
+      },
+      {
+        "id": "lush-33",
+        "name": "[Theo Mùa] Tuyết Đào Hồng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Đào thanh mát đá xay mịn giải nhiệt.",
+        "photo": ""
+      },
+      {
+        "id": "lush-34",
+        "name": "[Theo Mùa] Matcha Kem Biscoff",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Matcha đậm đà kết hợp kem béo mịn, caramel ngọt dịu và bánh Biscoff giòn tan.",
+        "photo": "images/lush/dish-lush-matcha-biscoff.jpg"
+      },
+      {
+        "id": "lush-35",
+        "name": "[Theo Mùa] Matcha Hồng Đỏ",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Hương Sắc Mùa Thu 2026: Matcha đậm đà kết hợp hồng đỏ ngọt dịu và cream bí quế.",
+        "photo": "images/lush/dish-lush-matcha-hong-do.jpg"
+      },
+      {
+        "id": "lush-36",
+        "name": "[Theo Mùa] Hồng Đỏ Smoothie",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Hương Sắc Mùa Thu 2026: Hồng đỏ xay mịn ngọt thanh tự nhiên.",
+        "photo": "images/lush/dish-lush-hong-do-smoothie.jpg"
+      },
+      {
+        "id": "lush-37",
+        "name": "[Theo Mùa] Chocolate Bánh Gừng",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món nóng: Chocolate tươi hòa sữa tươi cùng gừng tươi cay nhẹ ấm áp.",
+        "photo": "images/lush/dish-lush-choco-banh-gung.jpg"
+      },
+      {
+        "id": "lush-38",
+        "name": "[Theo Mùa] Chocolate Black Forest",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Chocolate tươi hòa sữa tươi cùng sốt quả lê gai chua ngọt đặc biệt.",
+        "photo": "images/lush/dish-lush-choco-black-forest.jpg"
+      },
+      {
+        "id": "lush-39",
+        "name": "[Theo Mùa] Đào Sữa Hạt Dẻ",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Đào Hồng: Đào tươi mát kết hợp cùng sữa hạt dẻ béo bùi.",
+        "photo": "images/lush/dish-lush-dao-sua-hat-de.jpg"
+      },
+      {
+        "id": "lush-40",
+        "name": "[Theo Mùa] Đào Sữa Matcha",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Đào Hồng: Đào mọng nước hòa quyện Matcha đậm trà.",
+        "photo": "images/lush/dish-lush-dao-sua-matcha.jpg"
+      },
+      {
+        "id": "lush-41",
+        "name": "[Theo Mùa] Đào Hồng Macchiato",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Đào Hồng: Trà đào, kem phô mai tươi, sốt đào tươi handmade và hạt dẻ cười.",
+        "photo": "images/lush/dish-lush-dao-hong-macchiato.jpg"
+      },
+      {
+        "id": "lush-42",
+        "name": "[Theo Mùa] Khế Vàng Mắc Kham",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Khế vàng chua thanh kết hợp me rừng (mắc kham) giải khát.",
+        "photo": "images/lush/dish-lush-khe-vang-mac-kham.jpg"
+      },
+      {
+        "id": "lush-43",
+        "name": "[Theo Mùa] Ổi Hồng Kem Matcha",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Ổi Hồng: Nước ổi hồng tươi mát phủ lớp kem Matcha đậm vị.",
+        "photo": ""
+      },
+      {
+        "id": "lush-44",
+        "name": "[Theo Mùa] Ổi Hồng Mắc Kham",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Ổi Hồng: Ổi hồng ngọt thơm kết hợp vị chua dịu của mắc kham.",
+        "photo": ""
+      },
+      {
+        "id": "lush-45",
+        "name": "[Theo Mùa] Hồng Bì Tuổi Thơ",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Sắc Thu Tròn Vị: Trà trúc kết hợp mứt hồng bì tươi thơm dịu.",
+        "photo": ""
+      },
+      {
+        "id": "lush-46",
+        "name": "[Theo Mùa] Matcha Nếp Thơm",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "BST Sắc Thu Tròn Vị: Trà sữa gạo rang kết hợp Matcha và kem gạo rang.",
+        "photo": ""
+      },
+      {
+        "id": "lush-47",
+        "name": "[Bánh Ngọt] Croissant Truyền Thống",
+        "type": "food",
+        "price": 0,
+        "signature": false,
+        "desc": "Bánh sừng bò bơ giòn thơm kiểu truyền thống (thường bán kèm Combo Chào Ngày Mới).",
+        "photo": "images/lush/dish-lush-croissant.jpg"
+      },
+      {
+        "id": "lush-48",
+        "name": "[Bánh Ngọt] Croissant Trứng Muối Chảy",
+        "type": "food",
+        "price": 0,
+        "signature": false,
+        "desc": "Bánh sừng bò nhân sốt trứng muối chảy béo mặn.",
+        "photo": ""
+      },
+      {
+        "id": "lush-49",
+        "name": "[Bánh Ngọt] Croissant Hạnh Nhân",
+        "type": "food",
+        "price": 0,
+        "signature": false,
+        "desc": "Bánh sừng bò phủ hạnh nhân giòn bùi (có thêm size Mini Hạnh Nhân).",
+        "photo": ""
+      },
+      {
+        "id": "lush-50",
+        "name": "[Topping] Kem Vân Mây (Must Try)",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Option lớp kem vân mây bồng bềnh béo nhẹ (được quán gợi ý Must Try).",
+        "photo": ""
+      },
+      {
+        "id": "lush-51",
+        "name": "[Topping] Pudding Đậu Nành",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Pudding đậu nành mềm mịn thanh mát.",
+        "photo": ""
+      },
+      {
+        "id": "lush-52",
+        "name": "[Topping] Trân Châu Đen / Trắng",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Trân châu dẻo dai hoặc giòn sần sật dùng kèm trà sữa.",
+        "photo": ""
+      },
+      {
+        "id": "lush-53",
+        "name": "[Topping] Kem Phô Mai Tươi",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Lớp kem phô mai tươi sánh mịn béo ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "lush-54",
+        "name": "[Topping] Kem Muối",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Lớp kem muối mặn nhẹ cân bằng vị trà.",
+        "photo": ""
+      },
+      {
+        "id": "lush-55",
+        "name": "[Topping] Trân Châu Matcha Phô Mai",
+        "type": "food",
+        "price": 12000,
+        "signature": false,
+        "desc": "Trân châu vị Matcha bọc nhân phô mai béo ngậy.",
+        "photo": ""
+      }
+    ]
+  },
+  {
+    "id": "phe-la-thai-nguyen",
+    "name": "Phê La — Thái Nguyên",
+    "category": "Cà phê / Trà",
+    "rating": 4.7,
+    "hours": "07:00 – 22:45 (Thứ 2 – CN)",
+    "address": "Số 65 Hoàng Văn Thụ, P. Phan Đình Phùng, TP. Thái Nguyên",
+    "direction": "Hotline: 1900 3013 • Tầng 1 tòa nhà kính gần ngã tư Hoàng Văn Thụ, không gian phong cách cắm trại Đà Lạt thoáng rộng, có chỗ để xe.",
+    "note": "Chuyên Trà Ô Long Đặc Sản Đà Lạt (Syphon, French Press, Moka Pot, Cold Brew) & Cà Phê Đặc Sản. Menu có Size Phê (cỡ tiêu chuẩn) và Size La (cỡ lớn +15k). Giá niêm yết tham khảo theo hệ thống Phê La (có thể chênh lệch nhẹ theo thời điểm/app đặt món); một số món chưa công bố giá cố định hiển thị Chưa rõ giá.",
+    "coverId": "cafe",
+    "customCover": "images/phe-la/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.592424,105.835573",
+    "favorite": true,
+    "createdAt": 1796600006000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "pl-1",
+        "name": "[Syphon] Ô Long Sữa Phê La",
+        "type": "drink",
+        "price": 54000,
+        "signature": true,
+        "desc": "Size Phê 54k / Size La 69k. Hương trà Ô Long đặc sản Đà Lạt đậm đà hòa quyện cùng vị sữa thơm ngậy (best-seller Phê La).",
+        "photo": "images/phe-la/dish-pl-1.jpg"
+      },
+      {
+        "id": "pl-2",
+        "name": "[Syphon] Ô Long Nhài Sữa",
+        "type": "drink",
+        "price": 54000,
+        "signature": true,
+        "desc": "Size Phê 54k / Size La 69k. Trà Ô Long đặc sản đậm đà kết hợp hương hoa nhài thơm tinh tế và vị sữa thơm ngậy.",
+        "photo": "images/phe-la/dish-pl-2.jpg"
+      },
+      {
+        "id": "pl-3",
+        "name": "[Syphon] Phong Lan",
+        "type": "drink",
+        "price": 54000,
+        "signature": false,
+        "desc": "Size Phê 54k / Size La 69k. Trà Ô Long đặc sản hòa quyện cùng Vani tự nhiên, thơm nhẹ nhàng và vị ngọt tinh tế.",
+        "photo": "images/phe-la/dish-pl-3.jpg"
+      },
+      {
+        "id": "pl-4",
+        "name": "[Syphon] Mật Nhãn — Ô Long Long Nhãn Sữa",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Size Phê 55k / Size La 69k. Trà Ô Long đặc sản hòa quyện Long Nhãn ngọt ngào, nốt hương đỗ đen rang thơm bùi.",
+        "photo": "images/phe-la/dish-pl-4.jpg"
+      },
+      {
+        "id": "pl-5",
+        "name": "[Syphon] Phan Xi Păng Long Nhãn",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Có sẵn topping Long Nhãn. Trà Ô Long Long Nhãn ngọt ngào hòa quyện lớp cốt dừa đá xay mát lạnh.",
+        "photo": "images/phe-la/dish-pl-5.jpg"
+      },
+      {
+        "id": "pl-6",
+        "name": "[Ô Long Matcha] Matcha Coco Latte",
+        "type": "drink",
+        "price": 59000,
+        "signature": true,
+        "desc": "Size Phê 59k / Size La 69k. Lớp kem Ô Long Matcha bồng bềnh sánh mịn hòa quyện cùng sữa dừa Bến Tre hữu cơ ngọt thơm.",
+        "photo": "images/phe-la/dish-pl-6.jpg"
+      },
+      {
+        "id": "pl-7",
+        "name": "[Ô Long Matcha] Matcha Phan Xi Păng",
+        "type": "drink",
+        "price": 64000,
+        "signature": false,
+        "desc": "Lớp kem Ô Long Matcha kết hợp cốt dừa đá xay mát lạnh, thưởng thức cùng Thạch Ô Long Matcha mềm mượt.",
+        "photo": "images/phe-la/dish-pl-7.jpg"
+      },
+      {
+        "id": "pl-8",
+        "name": "[French Press] Lụa Đào (Ô Long Đào Sữa Tươi)",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Size Phê 55k / Size La 69k (kèm Đào Hồng Dầm & Thạch Trà Đào Hồng). Trà Ô Long Lụa Đào thơm hoa kết hợp sữa tươi thanh trùng mềm mượt.",
+        "photo": "images/phe-la/dish-pl-8.jpg"
+      },
+      {
+        "id": "pl-9",
+        "name": "[French Press] Gấm — Ô Long Vải Chanh Vàng (Size La)",
+        "type": "drink",
+        "price": 69000,
+        "signature": true,
+        "desc": "Size La kèm Thạch Trà Chanh Vàng. Trà Ô Long Vải thơm tinh tế hòa quyện Chanh Vàng chua thanh mát, tươi mới.",
+        "photo": "images/phe-la/dish-pl-9.jpg"
+      },
+      {
+        "id": "pl-10",
+        "name": "[French Press] Ô Long Đào Hồng (Size La)",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Size La kèm Đào Hồng Dầm và Thạch Trà Đào Hồng. Trà Ô Long thanh mát, vị trà nhẹ nhàng thơm đào ngọt ngào.",
+        "photo": "images/phe-la/dish-pl-10.jpg"
+      },
+      {
+        "id": "pl-11",
+        "name": "[French Press] Trà Vỏ Cà Phê",
+        "type": "drink",
+        "price": 54000,
+        "signature": false,
+        "desc": "Size Phê 54k / Size La 69k. Thức uống độc đáo ủ từ vỏ quả cà phê, hương trà thơm nhẹ hòa quyện vị chua dịu chanh vàng.",
+        "photo": "images/phe-la/dish-pl-11.jpg"
+      },
+      {
+        "id": "pl-12",
+        "name": "[Moka Pot] Tấm (Ô Long Gạo Rang)",
+        "type": "drink",
+        "price": 54000,
+        "signature": true,
+        "desc": "Size Phê 54k / Size La 69k. Vị đậm đà của trà Ô Long hòa quyện cùng hương thơm bùi của gạo rang nguyên chất.",
+        "photo": "images/phe-la/dish-pl-12.jpg"
+      },
+      {
+        "id": "pl-13",
+        "name": "[Moka Pot] Khói B'Lao",
+        "type": "drink",
+        "price": 54000,
+        "signature": false,
+        "desc": "Size Phê 54k / Size La 69k. Tầng hương độc đáo: nốt đầu khói đậm, hương giữa khói nhẹ và hậu vị hoa ngọc lan.",
+        "photo": "images/phe-la/dish-pl-13.jpg"
+      },
+      {
+        "id": "pl-14",
+        "name": "[Cold Brew] Mọng Mơ — Sữa Chua Ô Long Nhiệt Đới",
+        "type": "drink",
+        "price": 69000,
+        "signature": true,
+        "desc": "Có sẵn Thạch Trà Cam Vàng. Sữa chua kết hợp Cam Vàng, Chanh Vàng, Đào Hồng và Dâu Tây Sấy giòn trên nền trà Ô Long.",
+        "photo": "images/phe-la/dish-pl-14.jpg"
+      },
+      {
+        "id": "pl-15",
+        "name": "[Cold Brew] Sữa Chua Bòng Bưởi",
+        "type": "drink",
+        "price": 64000,
+        "signature": false,
+        "desc": "Có sẵn Thạch Trà Chanh Vàng. Sữa chua Ô Long đá xay nền trà Cold Brew, vị bưởi the mát thêm chanh vàng tươi.",
+        "photo": "images/phe-la/dish-pl-15.jpg"
+      },
+      {
+        "id": "pl-16",
+        "name": "[Cold Brew] Bòng Bưởi — Ô Long Bưởi Nha Đam (Size La)",
+        "type": "drink",
+        "price": 64000,
+        "signature": false,
+        "desc": "Trà Ô Long đặc sản kết hợp vị bưởi the mát, thêm vỏ bưởi sấy và nha đam giòn dai sần sật.",
+        "photo": "images/phe-la/dish-pl-16.jpg"
+      },
+      {
+        "id": "pl-17",
+        "name": "[Cold Brew] Si Mơ — Cold Brew Ô Long Mơ Đào (Size La)",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Trà Ô Long đặc sản ủ lạnh kết hợp Mơ Má Đào, Đào Hồng dầm và Thạch Trà Vỏ mềm dai thanh mát.",
+        "photo": "images/phe-la/dish-pl-17.jpg"
+      },
+      {
+        "id": "pl-18",
+        "name": "[Cold Brew] Lang Biang",
+        "type": "drink",
+        "price": 54000,
+        "signature": false,
+        "desc": "Size Phê 54k / Size La 69k. Hương vị thuần khiết của trà Ô Long đặc sản ủ lạnh cùng mứt hoa nhài thơm nhẹ.",
+        "photo": "images/phe-la/dish-pl-18.jpg"
+      },
+      {
+        "id": "pl-19",
+        "name": "[Cà Phê] Phan Xi Păng Phê Phin Đặc Sản",
+        "type": "drink",
+        "price": 74000,
+        "signature": true,
+        "desc": "Có sẵn Thạch Xỉu Vani & Dừa sấy. Cà phê phin đặc sản Ethiopia đậm mượt kết hợp cốt dừa đá xay mát lạnh.",
+        "photo": "images/phe-la/dish-pl-19.jpg"
+      },
+      {
+        "id": "pl-20",
+        "name": "[Cà Phê] Phê Ô Long Bưởi Chanh Vàng",
+        "type": "drink",
+        "price": 54000,
+        "signature": true,
+        "desc": "Có sẵn Thạch Trà Chanh Vàng. Cà phê đặc sản Ethiopia kết hợp Trà Ô Long ủ lạnh và Chanh Vàng thanh nhẹ.",
+        "photo": "images/phe-la/dish-pl-20.jpg"
+      },
+      {
+        "id": "pl-21",
+        "name": "[Cà Phê] Phê Ô Long Bưởi Cam Vàng",
+        "type": "drink",
+        "price": 54000,
+        "signature": true,
+        "desc": "Có sẵn Thạch Trà Cam Vàng. Cà phê đặc sản Ethiopia kết hợp Trà Ô Long ủ lạnh và Cam Vàng thơm dịu.",
+        "photo": "images/phe-la/dish-pl-21.jpg"
+      },
+      {
+        "id": "pl-22",
+        "name": "[Cà Phê] Đà Lạt — Phiên Bản Mới",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Size lớn hơn. Cà phê Arabica Brazil kết hợp Robusta Việt hòa quyện kem Whipping cream đậm mượt, cân bằng.",
+        "photo": "images/phe-la/dish-pl-22.jpg"
+      },
+      {
+        "id": "pl-23",
+        "name": "[Cà Phê] Phê Xỉu Vani",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Có sẵn Thạch Xỉu Vani. Arabica Lạc Dương & Robusta Lâm Hà hòa quyện Vani tự nhiên và sữa tươi thanh trùng.",
+        "photo": "images/phe-la/dish-pl-23.jpg"
+      },
+      {
+        "id": "pl-24",
+        "name": "[Cà Phê] Phê Nâu",
+        "type": "drink",
+        "price": 39000,
+        "signature": false,
+        "desc": "Arabica Lạc Dương kết hợp Robusta Lâm Hà tuyển chọn, hòa quyện sữa đặc đậm mượt gần gũi.",
+        "photo": "images/phe-la/dish-pl-24.jpg"
+      },
+      {
+        "id": "pl-25",
+        "name": "[Cà Phê] Phê Đen",
+        "type": "drink",
+        "price": 39000,
+        "signature": false,
+        "desc": "Không đường. Vị chua nhẹ tự nhiên của Arabica Lạc Dương cùng Robusta Lâm Hà đậm mượt tinh tế.",
+        "photo": "images/phe-la/dish-pl-25.jpg"
+      },
+      {
+        "id": "pl-26",
+        "name": "[Cà Phê] Phê Latte (Nóng / Đá)",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Tùy chọn hạt Đặc Sản (Colombia/Ethiopia: Peach, Orange, Chocolate) hoặc hạt Nguyên Bản (Robusta/Arabica: Dark Chocolate, Roasted Walnut).",
+        "photo": "images/phe-la/dish-pl-26.jpg"
+      },
+      {
+        "id": "pl-27",
+        "name": "[Cà Phê] Phê Cappuccino (Nóng / Đá)",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Tùy chọn hạt Đặc Sản (Colombia/Ethiopia) hoặc hạt Nguyên Bản (Robusta/Arabica), dùng nóng hoặc đá.",
+        "photo": "images/phe-la/dish-pl-27.jpg"
+      },
+      {
+        "id": "pl-28",
+        "name": "[Cà Phê] Phê Americano",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Tùy chọn hạt Đặc Sản (Colombia/Ethiopia) hương cam đào ngọt hậu hoặc hạt Nguyên Bản đậm đà vị sô-cô-la đen.",
+        "photo": "images/phe-la/dish-pl-28.jpg"
+      },
+      {
+        "id": "pl-29",
+        "name": "[Cà Phê] Phê Espresso",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Tùy chọn hạt Đặc Sản (Colombia/Ethiopia) hoặc hạt Nguyên Bản (Robusta/Arabica) chiết xuất đậm vị.",
+        "photo": "images/phe-la/dish-pl-29.jpg"
+      },
+      {
+        "id": "pl-30",
+        "name": "[Topping] Trân Châu Phong Lan",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Trân châu thủ công giòn dai, không chất bảo quản, xen lẫn hạt Vani đen tự nhiên thơm nhẹ.",
+        "photo": "images/phe-la/dish-pl-30.jpg"
+      },
+      {
+        "id": "pl-31",
+        "name": "[Topping] Trân Châu Ô Long",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Trân châu thủ công vị trà Ô Long thơm bùi nhẹ nhàng, hợp với Ô Long Sữa, Ô Long Nhài Sữa, Tấm.",
+        "photo": "images/phe-la/dish-pl-31.jpg"
+      },
+      {
+        "id": "pl-32",
+        "name": "[Topping] Trân Châu Gạo Rang",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Trân châu mềm dẻo vị trà Ô Long hòa quyện gạo rang thơm bùi, thủ công không chất bảo quản.",
+        "photo": "images/phe-la/dish-pl-32.jpg"
+      },
+      {
+        "id": "pl-33",
+        "name": "[Topping] Thạch Ô Long Matcha",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Thạch mềm mượt thủ công từ Trà Ô Long Matcha & Sữa Dừa Bến Tre, hợp các món trà sữa và Matcha.",
+        "photo": "images/phe-la/dish-pl-33.jpg"
+      },
+      {
+        "id": "pl-34",
+        "name": "[Topping] Thạch Trà Đào Hồng",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Thạch mềm dai thủ công từ Trà Ô Long Đặc Sản & Đào Hồng Dầm, hợp mọi trà trái cây.",
+        "photo": "images/phe-la/dish-pl-34.jpg"
+      },
+      {
+        "id": "pl-35",
+        "name": "[Topping] Thạch Xỉu Vani",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Thạch mềm mượt từ cà phê Arabica & Robusta, Vani tự nhiên và Sữa Dừa, hợp các món Cà Phê.",
+        "photo": "images/phe-la/dish-pl-35.jpg"
+      },
+      {
+        "id": "pl-36",
+        "name": "[Topping] Thạch Trà Chanh Vàng",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Thạch mềm dai thơm dịu từ Trà Cold Brew Ô Long Bưởi & Chanh Vàng, hợp mọi trà trái cây.",
+        "photo": "images/phe-la/dish-pl-36.jpg"
+      },
+      {
+        "id": "pl-37",
+        "name": "[Topping] Thạch Trà Cam Vàng",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Thạch mềm dai từ Trà Cold Brew Ô Long Đặc Sản, Chanh Vàng & Cam Vàng, hợp mọi trà trái cây.",
+        "photo": "images/phe-la/dish-pl-37.jpg"
+      },
+      {
+        "id": "pl-38",
+        "name": "[Topping] Thạch Trà Vỏ",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Thạch mềm dai thủ công từ Trà Vỏ Cà Phê & Ô Mai Dây gia truyền (Xí Muội).",
+        "photo": "images/phe-la/dish-pl-38.jpg"
+      },
+      {
+        "id": "pl-39",
+        "name": "[Plus 500ml] Plus — Ô Long Sữa Phê La (Lon 500ml)",
+        "type": "drink",
+        "price": 108000,
+        "signature": false,
+        "desc": "Lon 500ml (100% đường). Trà Ô Long Đặc Sản đậm đà quyện sữa thơm ngậy. HSD 3 ngày, bảo quản 2–5°C.",
+        "photo": "images/phe-la/dish-pl-39.jpg"
+      },
+      {
+        "id": "pl-40",
+        "name": "[Plus 500ml] Plus — Ô Long Nhài Sữa (Lon 500ml)",
+        "type": "drink",
+        "price": 108000,
+        "signature": false,
+        "desc": "Lon 500ml (100% đường). Trà Ô Long đậm đà kết hợp hương nhài tinh tế và sữa thơm ngậy. HSD 3 ngày.",
+        "photo": "images/phe-la/dish-pl-40.jpg"
+      },
+      {
+        "id": "pl-41",
+        "name": "[Plus 500ml] Plus — Tấm (Lon 500ml)",
+        "type": "drink",
+        "price": 108000,
+        "signature": false,
+        "desc": "Lon 500ml (100% đường). Trà Ô Long đậm đà hòa quyện gạo rang thơm bùi. HSD 3 ngày, bảo quản 2–5°C.",
+        "photo": "images/phe-la/dish-pl-41.jpg"
+      },
+      {
+        "id": "pl-42",
+        "name": "[Plus 500ml] Plus — Khói B'Lao (Lon 500ml)",
+        "type": "drink",
+        "price": 108000,
+        "signature": false,
+        "desc": "Lon 500ml. Trà Ô Long hương khói đặc trưng hậu vị hoa ngọc lan. HSD 3 ngày, bảo quản 2–5°C.",
+        "photo": "images/phe-la/dish-pl-42.jpg"
+      },
+      {
+        "id": "pl-43",
+        "name": "[Plus 500ml] Plus — Lụa Đào (Lon 500ml)",
+        "type": "drink",
+        "price": 108000,
+        "signature": false,
+        "desc": "Lon 500ml (100% đường, kèm Đào Hồng Dầm). Trà Ô Long Lụa Đào kết hợp sữa tươi thanh trùng. HSD 3 ngày.",
+        "photo": "images/phe-la/dish-pl-43.jpg"
+      },
+      {
+        "id": "pl-44",
+        "name": "[Plus 500ml] Plus — Matcha Coco Latte (Lon 500ml)",
+        "type": "drink",
+        "price": 108000,
+        "signature": false,
+        "desc": "Lon 500ml. Trà Ô Long Matcha kết hợp Sữa Dừa Bến Tre hữu cơ ngọt thơm. HSD 3 ngày, bảo quản 2–5°C.",
+        "photo": "images/phe-la/dish-pl-44.jpg"
+      }
+    ]
+  },
+  {
+    "id": "bep-mya-bo-nuong-pho-co",
+    "name": "Bếp MyA — Bò Nướng Phố Cổ",
+    "category": "Nướng / Lẩu",
+    "rating": 4.6,
+    "hours": "10:00 – 13:00, 17:00 – 23:00 (Thứ 2 – CN)",
+    "address": "Số 345 Đường Phan Bội Châu, TP. Thái Nguyên (Cạnh Cafe Sao Băng)",
+    "direction": "Hotline: 0963 317 456 – 0866 068 886 • Không gian trong nhà (có điều hòa) và ngoài trời rộng rãi, nướng chảo gang bếp từ không khói, có chỗ để xe.",
+    "note": "Chuyên Nướng Chảo Gang bếp từ & các món Lẩu (Lẩu Thái Tomyum, Lẩu Tôm Bầu, Lẩu Ốc, Lẩu Riêu Cua). Kèm 6 loại sốt đặc biệt: Sốt thịt tê cay, Súp chấm tiêu, Súp muối ớt đỏ, Sốt me, Sốt phô mai dai, Sốt trứng muối.",
+    "coverId": "bbq",
+    "customCover": "images/bep-mya/cover.jpg",
+    "mapsUrl": "https://maps.app.goo.gl/kguKDbqF27FXcvhRA",
+    "favorite": true,
+    "createdAt": 1796600005000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "mya-1",
+        "name": "[Nướng Chảo Gang] Set Nướng Đặc Biệt (350k / 550k)",
+        "type": "food",
+        "price": 350000,
+        "signature": true,
+        "desc": "Gồm Bò ta phile, Bắp bò lõi, Ba chỉ bò, Ba chỉ bò cuộn nấm nướng chảo gang bếp từ, kèm 6 loại sốt chấm đặc biệt (sốt me, phô mai, trứng muối, tê cay...).",
+        "photo": "images/bep-mya/dish-mya-nuong-bo.jpg"
+      },
+      {
+        "id": "mya-2",
+        "name": "[Nướng Chảo Gang] Set Nướng Heo (200k / 300k / 400k)",
+        "type": "food",
+        "price": 200000,
+        "signature": true,
+        "desc": "Đầy đủ Nầm, Ba chỉ, Diềm tim, Sườn non, Dạ dày, Lòng non, Hàm, Xúc xích nướng chảo gang không khói.",
+        "photo": "images/bep-mya/dish-mya-nuong-heo.jpg"
+      },
+      {
+        "id": "mya-3",
+        "name": "[Lẩu] Set Lẩu Thái Tomyum Chua Cay (290k–590k)",
+        "type": "food",
+        "price": 290000,
+        "signature": true,
+        "desc": "Size 290k / 390k / 490k / 590k gồm Gà đùi, Tôm, Bạch tuộc, Ngao, Sườn sụn, Bắp bò, Ba chỉ bò cuộn, Bò viên, Xúc xích, Đậu, Rau, Nấm.",
+        "photo": "images/bep-mya/dish-mya-lau-thai.jpg"
+      },
+      {
+        "id": "mya-4",
+        "name": "[Lẩu] Lẩu Tôm Bầu",
+        "type": "food",
+        "price": 0,
+        "signature": true,
+        "desc": "Nồi lẩu tôm bầu nóng hổi, nước dùng thanh ngọt tự nhiên từ tôm tươi kết hợp bầu non mềm ngọt, ăn kèm rau, bún và topping đầy đặn.",
+        "photo": "images/bep-mya/dish-mya-lau-tom-bau.jpg"
+      },
+      {
+        "id": "mya-5",
+        "name": "[Lẩu] Lẩu Ốc Phố Cổ",
+        "type": "food",
+        "price": 0,
+        "signature": true,
+        "desc": "Lẩu ốc đậm vị dấm bỗng truyền thống với ốc giòn sần sật, giò tai, chả ốc, thịt bò và rau sống ăn kèm.",
+        "photo": "images/bep-mya/dish-mya-lau-oc.jpg"
+      },
+      {
+        "id": "mya-6",
+        "name": "[Lẩu] Lẩu Riêu Cua Bắp Bò",
+        "type": "food",
+        "price": 0,
+        "signature": true,
+        "desc": "Nước dùng riêu cua gạch béo thơm kết hợp bắp bò, sườn sụn, giò tai, đậu rán và rau ăn kèm.",
+        "photo": "images/bep-mya/dish-mya-lau-rieu-cua.jpg"
+      },
+      {
+        "id": "mya-7",
+        "name": "[Gọi thêm] Lõi Lẩu Bò",
+        "type": "food",
+        "price": 100000,
+        "signature": false,
+        "desc": "Thịt lõi bò tươi thái lát nhúng lẩu hoặc nướng.",
+        "photo": ""
+      },
+      {
+        "id": "mya-8",
+        "name": "[Gọi thêm] Gầu Hoa Bò",
+        "type": "food",
+        "price": 80000,
+        "signature": false,
+        "desc": "Gầu hoa bò giòn béo gọi thêm cho nồi lẩu hoặc chảo nướng.",
+        "photo": ""
+      },
+      {
+        "id": "mya-9",
+        "name": "[Gọi thêm] Ba Chỉ Bò Cuộn",
+        "type": "food",
+        "price": 70000,
+        "signature": false,
+        "desc": "Đĩa ba chỉ bò cuộn gọi thêm.",
+        "photo": ""
+      },
+      {
+        "id": "mya-10",
+        "name": "[Ăn kèm] Đậu Rán",
+        "type": "food",
+        "price": 20000,
+        "signature": false,
+        "desc": "Đậu phụ rán vàng nhúng lẩu.",
+        "photo": ""
+      },
+      {
+        "id": "mya-11",
+        "name": "[Ăn kèm] Nấm Kim Châm",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Đĩa nấm kim châm tươi.",
+        "photo": ""
+      },
+      {
+        "id": "mya-12",
+        "name": "[Ăn kèm] Nấm Hải Sản",
+        "type": "food",
+        "price": 30000,
+        "signature": false,
+        "desc": "Đĩa nấm hải sản tươi.",
+        "photo": ""
+      },
+      {
+        "id": "mya-13",
+        "name": "[Ăn kèm] Rau Lẩu",
+        "type": "food",
+        "price": 30000,
+        "signature": false,
+        "desc": "Đĩa rau tươi ăn kèm lẩu.",
+        "photo": ""
+      },
+      {
+        "id": "mya-14",
+        "name": "[Ăn kèm] Mì Tôm / Trứng",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Mì tôm hoặc trứng gà nhúng lẩu.",
+        "photo": ""
+      },
+      {
+        "id": "mya-15",
+        "name": "[Ăn vặt] Nem Chua Rán Hàng Bông",
+        "type": "food",
+        "price": 50000,
+        "signature": false,
+        "desc": "Nem chua rán giòn thơm chấm tương ớt.",
+        "photo": ""
+      },
+      {
+        "id": "mya-16",
+        "name": "[Ăn vặt] Khoai Lang Kén",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "Khoai lang kén chiên giòn ngọt bùi.",
+        "photo": ""
+      },
+      {
+        "id": "mya-17",
+        "name": "[Ăn vặt] Khoai Tây Lắc Phô Mai",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "Khoai tây chiên giòn lắc bột phô mai.",
+        "photo": ""
+      },
+      {
+        "id": "mya-18",
+        "name": "[Ăn sáng] Bún Ốc Phố Cổ (từ 35k/bát)",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "Phục vụ buổi sáng 06:00–13:30. Bát bún ốc giòn sần sật, chả ốc chiên, giò tai, cà chua, tía tô và nước dùng dấm bỗng thanh dịu.",
+        "photo": "images/bep-mya/dish-mya-bun-oc.jpg"
+      },
+      {
+        "id": "mya-19",
+        "name": "[Đồ uống] Trà Sâm Dứa (ca)",
+        "type": "drink",
+        "price": 10000,
+        "signature": false,
+        "desc": "Trà sâm dứa mát lạnh phục vụ theo ca.",
+        "photo": ""
+      },
+      {
+        "id": "mya-20",
+        "name": "[Đồ uống] Nước Cam / Coca / Pepsi / 7Up",
+        "type": "drink",
+        "price": 15000,
+        "signature": false,
+        "desc": "Nước ngọt ướp lạnh các loại.",
+        "photo": ""
+      },
+      {
+        "id": "mya-21",
+        "name": "[Đồ uống] Bia 333 / Bia Sài Gòn",
+        "type": "drink",
+        "price": 15000,
+        "signature": false,
+        "desc": "Bia lon ướp lạnh.",
+        "photo": ""
+      },
+      {
+        "id": "mya-22",
+        "name": "[Đồ uống] Bia Chai Sài Gòn",
+        "type": "drink",
+        "price": 20000,
+        "signature": false,
+        "desc": "Bia chai Sài Gòn.",
+        "photo": ""
+      },
+      {
+        "id": "mya-23",
+        "name": "[Đồ uống] Bia Tiger Bạc / Bia Heineken",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "Bia Tiger Bạc hoặc Heineken ướp lạnh.",
+        "photo": ""
+      },
+      {
+        "id": "mya-24",
+        "name": "[Đồ uống] Rượu Bằng Phúc / Rượu Táo Mèo",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "Rượu đặc sản Bằng Phúc hoặc Táo Mèo.",
+        "photo": ""
+      },
+      {
+        "id": "mya-25",
+        "name": "[Đồ uống] Rượu Soju",
+        "type": "drink",
+        "price": 80000,
+        "signature": false,
+        "desc": "Chai rượu Soju dùng kèm đồ nướng.",
+        "photo": ""
+      }
+    ]
+  },
+  {
+    "id": "november-thai-nguyen",
+    "name": "November — Tea & Dessert",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "08:30 – 22:30 (Thứ 2 – CN)",
+    "address": "Lô 2, Ngõ 80 Phan Bội Châu, P. Phan Đình Phùng, TP. Thái Nguyên",
+    "direction": "Hotline: 0378 183 585 • Ngồi tại quán, khu ngoài trời, mang về & giao hàng",
+    "note": "Từ lá Trà Shan Tuyết — Tinh hoa nguyên liệu Việt, Matcha Uji Kyoto & cà phê Cư M'gar Đắk Lắk. Topping thêm: Thạch trà (+5k), Trân châu Shan tuyết / Trân châu đen / Trân châu nhài cốm / Kem double cheese / Kem Phomai nhài (+10k).",
+    "coverId": "cafe",
+    "customCover": "images/november/cover.jpg",
+    "mapsUrl": "https://maps.app.goo.gl/pDzrXkf5AwMAg5Gq8",
+    "favorite": true,
+    "createdAt": 1796600004000,
+    "isUserSeed": true,
+    "dataVersion": 2,
+    "menu": [
+      {
+        "id": "nv-1",
+        "name": "[Trà sữa pha máy] Trà Shan mật cổ thụ",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà Shan Tuyết nguyên lá pha máy kết hợp mật ngọt tự nhiên.",
+        "photo": ""
+      },
+      {
+        "id": "nv-2",
+        "name": "[Trà sữa pha máy] Olong mộc hương",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà sữa Ô Long ủ hương hoa mộc thơm dịu, vị béo cân bằng.",
+        "photo": ""
+      },
+      {
+        "id": "nv-3",
+        "name": "[Trà sữa pha máy] Olong đào trắng",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Ô Long sữa thoang thoảng hương đào trắng thanh ngọt.",
+        "photo": ""
+      },
+      {
+        "id": "nv-4",
+        "name": "[Trà sữa pha máy] Olong xanh nguyên lá",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Ô Long xanh nguyên lá đậm vị trà truyền thống.",
+        "photo": ""
+      },
+      {
+        "id": "nv-5",
+        "name": "[Trà sữa pha máy] Olong nhài sữa",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Ô Long ướp hoa nhài thơm ngát hòa quyện cùng sữa tươi.",
+        "photo": ""
+      },
+      {
+        "id": "nv-6",
+        "name": "[Trà sữa pha máy] Shan mật kem dừa non",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Trà Shan mật cổ thụ phủ lớp kem dừa non béo mịn.",
+        "photo": ""
+      },
+      {
+        "id": "nv-7",
+        "name": "[Trà sữa pha máy] Trà sữa cacao kem dừa non",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Trà sữa cacao đậm đà kết hợp kem dừa non sánh ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "nv-8",
+        "name": "[Nước trái cây] Chanh vàng Rose Marry",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Chanh vàng tươi mát hòa cùng hương thảo Rosemary sảng khoái.",
+        "photo": ""
+      },
+      {
+        "id": "nv-9",
+        "name": "[Nước trái cây] Quýt Hibicus",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Nước quýt tươi kết hợp trà hoa dâm bụt Hibiscus chua ngọt.",
+        "photo": ""
+      },
+      {
+        "id": "nv-10",
+        "name": "[Nước trái cây] Cam xoài",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Cam tươi và xoài chín phối vị giải nhiệt giàu vitamin.",
+        "photo": ""
+      },
+      {
+        "id": "nv-11",
+        "name": "[Nước trái cây] \"Gì cũng được!!!\"",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Món trái cây gợi ý ngẫu nhiên theo ngày cho lúc phân vân không biết chọn gì.",
+        "photo": ""
+      },
+      {
+        "id": "nv-12",
+        "name": "[Matcha] Matcha Latte",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Matcha Uji Kyoto vị trà rõ ràng, thơm dịu, hậu ngọt sâu cùng sữa tươi.",
+        "photo": ""
+      },
+      {
+        "id": "nv-13",
+        "name": "[Matcha] Matcha Creamy",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Matcha Uji Kyoto đánh sánh mịn, béo ngậy đậm vị.",
+        "photo": ""
+      },
+      {
+        "id": "nv-14",
+        "name": "[Matcha] Matcha Kem Phomai Nhài",
+        "type": "drink",
+        "price": 60000,
+        "signature": false,
+        "desc": "Matcha Uji kết hợp lớp kem phô mai hương nhài thơm béo.",
+        "photo": ""
+      },
+      {
+        "id": "nv-15",
+        "name": "[Trà trái cây ủ lạnh] Olong đào cam sả",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Ô Long ủ lạnh kết hợp đào, cam vàng và sả thơm dịu.",
+        "photo": ""
+      },
+      {
+        "id": "nv-16",
+        "name": "[Trà trái cây ủ lạnh] Trà vải lài",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà nhài ủ lạnh cùng vải thiều ngọt thanh, giải nhiệt.",
+        "photo": ""
+      },
+      {
+        "id": "nv-17",
+        "name": "[Trà trái cây ủ lạnh] Trà vải mâm xôi",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Vị vải ngọt hòa cùng mâm xôi chua nhẹ trên nền trà ủ lạnh.",
+        "photo": ""
+      },
+      {
+        "id": "nv-18",
+        "name": "[Trà trái cây ủ lạnh] Trà xoài zuzu",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà xoài kết hợp thanh yên yuzu thơm mát.",
+        "photo": ""
+      },
+      {
+        "id": "nv-19",
+        "name": "[Trà trái cây ủ lạnh] Nhài quýt mơ sơri",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Hương nhài thanh tao kết hợp vị trái cây chua ngọt từ quýt, mơ và sơri.",
+        "photo": "images/november/dish-nv-19.jpg"
+      },
+      {
+        "id": "nv-20",
+        "name": "[Trà trái cây ủ lạnh] Trà nho xanh sữa",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Nho xanh tươi ngọt dịu hòa cùng trà sữa thơm béo.",
+        "photo": "images/november/dish-nv-20.jpg"
+      },
+      {
+        "id": "nv-21",
+        "name": "[Cà phê] Phê Nâu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê hạt Cư M'gar Đắk Lắk pha sữa đặc truyền thống.",
+        "photo": ""
+      },
+      {
+        "id": "nv-22",
+        "name": "[Cà phê] Khói Đà Lạt",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cà phê đặc sản phong cách dịu nhẹ, hương thơm ấm.",
+        "photo": ""
+      },
+      {
+        "id": "nv-23",
+        "name": "[Cà phê] Bạc sỉu trà",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Sự kết hợp độc đáo giữa bạc xỉu béo ngậy và hương trà thanh.",
+        "photo": ""
+      },
+      {
+        "id": "nv-24",
+        "name": "[Cà phê] Cafe muối Sài Gòn",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Cà phê Cư M'gar đậm đà phủ kem muối mặn béo.",
+        "photo": ""
+      },
+      {
+        "id": "nv-25",
+        "name": "[Cà phê] Phin nâu kem dừa non",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cà phê phin nâu kết hợp lớp kem dừa non thơm ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "nv-26",
+        "name": "[Trà kem Double Cheese] Nhài kem double cheese",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà nhài thanh mát phủ lớp kem double cheese sánh mịn.",
+        "photo": ""
+      },
+      {
+        "id": "nv-27",
+        "name": "[Trà kem Double Cheese] Hồng trà mật kem double cheese",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Hồng trà mật ngọt dịu đi kèm lớp kem double cheese mặn béo.",
+        "photo": ""
+      },
+      {
+        "id": "nv-28",
+        "name": "[Trà kem Double Cheese] Olong đào trắng kem double cheese",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Ô Long đào trắng thơm mát kết hợp kem double cheese.",
+        "photo": ""
+      },
+      {
+        "id": "nv-29",
+        "name": "[Đồ uống nóng] Trà đào cam quế",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Trà nóng ấm vị đào, cam vàng và hương quế dịu nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "nv-30",
+        "name": "[Đồ uống nóng] Shan tuyết Lê táo quế",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà Shan Tuyết nóng ủ cùng lê, táo và quế thơm ấm.",
+        "photo": ""
+      },
+      {
+        "id": "nv-31",
+        "name": "[Đồ uống nóng] Cacao kem dừa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Cacao nóng đậm vị phủ kem dừa béo ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "nv-32",
+        "name": "[Đồ uống nóng] Phổ nhĩ kem Phomai nhài",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà Phổ Nhĩ ấm nồng kết hợp kem phô mai hương nhài.",
+        "photo": ""
+      },
+      {
+        "id": "nv-33",
+        "name": "[Đồ ăn vặt] Hướng dương",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Hạt hướng dương nhâm nhi trò chuyện cùng bạn bè.",
+        "photo": ""
+      },
+      {
+        "id": "nv-34",
+        "name": "[Đồ ăn vặt] Khô gà lá chanh",
+        "type": "food",
+        "price": 25000,
+        "signature": false,
+        "desc": "Khô gà xé sợi thơm mùi lá chanh giòn cay nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "nv-35",
+        "name": "[Đồ ăn vặt] Heo cháy tỏi",
+        "type": "food",
+        "price": 25000,
+        "signature": false,
+        "desc": "Thịt heo sấy cháy tỏi giòn thơm đậm vị.",
+        "photo": ""
+      },
+      {
+        "id": "nv-36",
+        "name": "[Theo mùa] Hồng Bì Mơ Muối",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Nổi bật với nền trà hương hoa, hồng bì tươi, mứt hồng bì và chút mơ muối đậm vị.",
+        "photo": "images/november/dish-nv-hong-bi.jpg"
+      },
+      {
+        "id": "nv-37",
+        "name": "[Theo mùa] RON 95 – Trà Dứa Chanh Leo",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Trà trái cây từ dứa mật PuLau đặc sản Điện Biên & chanh leo tươi mát.",
+        "photo": "images/november/dish-nv-37.jpg"
+      },
+      {
+        "id": "nv-38",
+        "name": "[Theo mùa] E10 – Sữa Chua Đá Xay Dứa Tươi",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Sữa chua đá xay sánh mịn hòa quyện dứa tươi thơm ngọt.",
+        "photo": "images/november/dish-nv-ron95.jpg"
+      },
+      {
+        "id": "nv-39",
+        "name": "[Món mới] Chocomissu",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Chiếc tên dành cho hội mê vị chocolate ngọt ngào, béo thơm.",
+        "photo": "images/november/dish-nv-39.jpg"
+      },
+      {
+        "id": "nv-40",
+        "name": "[Món mới] Sen Xanh",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Thanh mát, dịu nhẹ với trà xanh nhài ủ lạnh, nước dừa, hạt sen bùi và lớp kem Matcha béo thơm.",
+        "photo": "images/november/dish-nv-40.jpg"
+      }
+    ]
+  },
+  {
+    "id": "layback-thai-nguyen",
+    "name": "Layback — Từ vùng trà đặc sản Thái Nguyên",
+    "category": "Cà phê / Trà",
+    "rating": 4.7,
+    "hours": "09:00 – 22:00 (Thứ 2 – CN)",
+    "address": "Số 204 Đường Bắc Sơn, P. Hoàng Văn Thụ, TP. Thái Nguyên (Đối diện The King Hotel)",
+    "direction": "Hotline: 0352 496 282 • CS Hồ Xương Rồng (Flagship): 102B Đường số 4, KĐT Hồ Xương Rồng (0347 887 828) • CS Lương Ngọc Quyến (Station): 542A Lương Ngọc Quyến (0973 621 464) • CS Phổ Yên: Phố đi bộ Ba Hàng (0367 160 882)",
+    "note": "Thương hiệu trà sữa thế hệ mới từ vùng trà đặc sản Tân Cương (Since 2022). Free Upsize mỗi thứ 6, giảm 10% thẻ HSSV tại quán. Topping thêm: Trân châu Ô Long / Trân châu trắng / Cheese / Upsize (+10k), Trân châu phô mai (+15k).",
+    "coverId": "cafe",
+    "customCover": "images/layback/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Layback+204+Bac+Son+Thai+Nguyen",
+    "favorite": true,
+    "createdAt": 1796600003000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "lb-1",
+        "name": "[Trà đặc sản] Trà Sữa Trung Du",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Trà sữa signature từ giống chè cổ trung du Thái Nguyên, vị trà đậm hậu ngọt thanh.",
+        "photo": "images/layback/dish-lb-1.jpg"
+      },
+      {
+        "id": "lb-2",
+        "name": "[Trà đặc sản] Trà Sữa Ô Long Thái Nguyên",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Ô Long Thái Nguyên rang thơm hòa quyện sữa tươi béo dịu, đậm hương trà.",
+        "photo": "images/layback/dish-lb-2.jpg"
+      },
+      {
+        "id": "lb-3",
+        "name": "[Trà đặc sản] Trà Sữa Nhài Nguyên Lá",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Ô Long ướp hoa nhài nguyên lá thơm ngát, vị thanh nhẹ dễ uống.",
+        "photo": "images/layback/dish-lb-3.jpg"
+      },
+      {
+        "id": "lb-4",
+        "name": "[Trà đặc sản] Trà Sữa Sen Vàng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Nền trà đặc sản kết hợp hương sen thanh mát và vị sữa hài hòa.",
+        "photo": ""
+      },
+      {
+        "id": "lb-5",
+        "name": "[Trà đặc sản] Ô Long Đặc Sản",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà Ô Long nguyên chất đậm vị, phù hợp cho người thích gu rõ trà ít béo.",
+        "photo": ""
+      },
+      {
+        "id": "lb-6",
+        "name": "[Trà đặc sản] Hồng Trà Sữa Dừa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Hồng trà Tân Cương kết hợp cốt dừa thơm béo nhẹ nhàng.",
+        "photo": ""
+      },
+      {
+        "id": "lb-7",
+        "name": "[Trà đặc sản] Trà Sữa Gạo Rang",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Hương gạo rang bùi ấm quyện cùng nền trà sữa thanh dịu.",
+        "photo": ""
+      },
+      {
+        "id": "lb-8",
+        "name": "[Trà đặc sản] Hồng Trà Chôm Chôm",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Hồng trà ủ lạnh kết hợp chôm chôm giòn ngọt mát lạnh.",
+        "photo": ""
+      },
+      {
+        "id": "lb-9",
+        "name": "[Trà đặc sản] Ô Long Nếp Thơm",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Ô Long sữa thoang thoảng hương lá nếp tươi dịu mát.",
+        "photo": ""
+      },
+      {
+        "id": "lb-10",
+        "name": "[Cà phê] Phin Nâu",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "Cà phê phin truyền thống pha sữa đặc đậm đà.",
+        "photo": "images/layback/dish-lb-10.jpg"
+      },
+      {
+        "id": "lb-11",
+        "name": "[Cà phê] Phin Đen",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "Cà phê phin đen nguyên chất đậm vị.",
+        "photo": ""
+      },
+      {
+        "id": "lb-12",
+        "name": "[Cà phê] Bạc Xỉu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Nhiều sữa béo thơm, điểm nhẹ hương cà phê phin.",
+        "photo": "images/layback/dish-lb-12.jpg"
+      },
+      {
+        "id": "lb-13",
+        "name": "[Cà phê] Bạc Xỉu Kem Mặn",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Bạc xỉu truyền thống phủ lớp kem mặn sánh béo.",
+        "photo": "images/layback/dish-lb-13.jpg"
+      },
+      {
+        "id": "lb-14",
+        "name": "[Cà phê] Cold Brew Cam Vàng",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cà phê ủ lạnh thanh dịu kết hợp cam vàng tươi mát.",
+        "photo": ""
+      },
+      {
+        "id": "lb-15",
+        "name": "[Cheese] Trà Sen Vàng Kem Cheese",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà sen thanh mát phủ lớp kem phô mai mặn béo.",
+        "photo": ""
+      },
+      {
+        "id": "lb-16",
+        "name": "[Cheese] Ô Long Macchiato",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà Ô Long đậm vị kết hợp lớp macchiato mịn nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "lb-17",
+        "name": "[Cheese] Ô Long Xoài Kem Cheese",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Ô Long xoài chín nhiệt đới cân bằng cùng kem cheese ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "lb-18",
+        "name": "[Trà trái cây] Ô Long Nhiệt Đới",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà Ô Long kết hợp trái cây nhiệt đới tươi mát giải nhiệt.",
+        "photo": ""
+      },
+      {
+        "id": "lb-19",
+        "name": "[Trà trái cây] Trà Đào Cam Sả",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà đào giòn ngọt hòa hương cam vàng và sả thơm dịu.",
+        "photo": ""
+      },
+      {
+        "id": "lb-20",
+        "name": "[Trà trái cây] Ô Long Cam Đào Dâu",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Trà Ô Long phối 3 tầng vị cam, đào và dâu tây tươi.",
+        "photo": ""
+      },
+      {
+        "id": "lb-21",
+        "name": "[Trà trái cây] Ô Long Mãng Cầu",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Ô Long thanh mát hòa quyện mãng cầu chua ngọt dịu.",
+        "photo": ""
+      },
+      {
+        "id": "lb-22",
+        "name": "[Đá xay] Matcha Đá Xay",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha xay đá mịn mát cùng sữa tươi và kem béo.",
+        "photo": "images/layback/dish-lb-22.jpg"
+      },
+      {
+        "id": "lb-23",
+        "name": "[Đá xay] Matcha Hạnh Nhân",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Matcha đá xay kết hợp hương hạnh nhân bùi thơm.",
+        "photo": ""
+      },
+      {
+        "id": "lb-24",
+        "name": "[Đá xay] Xoài Tươi Đá Xay",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Xoài chín xay mịn mát lạnh, ngọt thanh tự nhiên.",
+        "photo": ""
+      },
+      {
+        "id": "lb-25",
+        "name": "[Món mới] Cacao Creamy Nguyên Chất",
+        "type": "drink",
+        "price": 49000,
+        "signature": true,
+        "desc": "Cacao nguyên chất quyện trong sữa tươi thanh trùng ngậy mượt, điểm thêm nốt hương rang thơm từ cà phê và lớp kem muối mặn dịu, sánh mịn.",
+        "photo": "images/layback/dish-lb-25.jpg"
+      },
+      {
+        "id": "lb-26",
+        "name": "[Best Choice] Trà Sữa Biscoff",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà sữa kết hợp hương caramel bánh quy Biscoff thơm ngậy.",
+        "photo": "images/layback/dish-lb-26.jpg"
+      },
+      {
+        "id": "lb-27",
+        "name": "[Best Choice] Matcha Muối Biscoff",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Vừa thơm caramel Biscoff, vừa đậm vị matcha, kết hợp lớp kem muối ngậy dễ uống.",
+        "photo": ""
+      },
+      {
+        "id": "lb-28",
+        "name": "[Matcha] Matcha Đá Xay Đậu Đỏ",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Texture đá xay mịn mượt kết hợp viên kem matcha gelato mát lạnh cùng đậu đỏ thơm bùi.",
+        "photo": "images/layback/dish-lb-28.jpg"
+      },
+      {
+        "id": "lb-29",
+        "name": "[Matcha] Matcha Oatside",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Sữa yến mạch Oatside kết hợp cùng matcha cao cấp, thơm béo dịu nhẹ.",
+        "photo": "images/layback/dish-lb-29.jpg"
+      },
+      {
+        "id": "lb-30",
+        "name": "[Khoai môn tươi] Lục Trà Mochi Khoai Môn Tươi",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Lục trà thanh mát kết hợp khoai môn tươi dẻo bùi và mochi mềm mịn.",
+        "photo": "images/layback/dish-lb-30.jpg"
+      },
+      {
+        "id": "lb-31",
+        "name": "[Best Choice] Trà Lựu Đỏ Chanh Thơm",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Vị thanh mát, chua dịu từ lựu đỏ và chanh thơm.",
+        "photo": "images/layback/dish-lb-31.jpg"
+      },
+      {
+        "id": "lb-32",
+        "name": "[Bánh] Bánh Croissant",
+        "type": "food",
+        "price": 0,
+        "signature": false,
+        "desc": "Bánh sừng bò bơ thơm giòn, thường dùng kèm Cold Brew trong Combo Tỉnh Táo.",
+        "photo": "images/layback/dish-lb-32.jpg"
+      }
+    ]
+  },
+  {
+    "id": "thai-lab-bac-son",
+    "name": "Thái Lab — Trà Thái Nguyên",
+    "category": "Cà phê / Trà",
+    "rating": 4,
+    "hours": "07:00 – 22:00 (CS Bắc Sơn) • 08:00 – 23:00 (CS Hồ Xương Rồng)",
+    "address": "CS1: 106 Đường Bắc Sơn, Phan Đình Phùng, Thái Nguyên • CS2: KĐT Hồ Xương Rồng (HRJR+47Q), Phan Đình Phùng, Thái Nguyên",
+    "direction": "CS Bắc Sơn (SĐT: 0838 538 190, ngồi tại quán & mang về) • CS Hồ Xương Rồng (SĐT: 0982 083 383, đỗ xe miễn phí rộng rãi, hợp ngồi laptop hoặc đi nhóm)",
+    "note": "Phòng Nghiên Cứu Đồ Uống Từ Trà Thái Nguyên — Đã cập nhật đầy đủ 38 món kèm giá (30.000đ – 65.000đ). Maps CS Hồ Xương Rồng: https://maps.app.goo.gl/PQhCegxRDtXQY6xP7",
+    "coverId": "cafe",
+    "customCover": "assets/images/place-thai-lab-bac-son.jpg",
+    "mapsUrl": "https://maps.app.goo.gl/LiHYLRKHX9ZGdpgKA",
+    "favorite": true,
+    "createdAt": 1796600002000,
+    "isUserSeed": true,
+    "dataVersion": 7,
+    "menu": [
+      {
+        "id": "bs-tl-1",
+        "name": "[Matcha] Matcha kem muối dẻo",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Mặn nhẹ, béo ngậy — Matcha đậm vị phủ lớp kem muối dẻo đặc trưng của Thái Lab.",
+        "photo": "assets/images/dish-tl-1.jpg"
+      },
+      {
+        "id": "bs-tl-2",
+        "name": "[Matcha] Matcha latte",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Thơm béo, dễ uống — Matcha đánh mịn hòa quyện cùng sữa tươi thanh ngọt.",
+        "photo": "assets/images/dish-tl-2.jpg"
+      },
+      {
+        "id": "bs-tl-3",
+        "name": "[Matcha] Matcha cốm",
+        "type": "drink",
+        "price": 65000,
+        "signature": true,
+        "desc": "Thơm hương cốm mới, dẻo bùi — kết hợp cùng vị trà xanh Matcha thanh mát.",
+        "photo": "assets/images/dish-tl-3.jpg"
+      },
+      {
+        "id": "bs-tl-4",
+        "name": "[Matcha] Coldwhisk",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Thanh mát, chuẩn vị — Matcha đánh lạnh thủ công giữ trọn hương vị trà nguyên bản.",
+        "photo": "assets/images/dish-tl-4.jpg"
+      },
+      {
+        "id": "bs-tl-5",
+        "name": "[Matcha] Matcha khoai môn",
+        "type": "drink",
+        "price": 65000,
+        "signature": false,
+        "desc": "Sánh mịn, bùi béo — tầng sữa khoai môn bùi thơm kết hợp cùng Matcha xanh đậm.",
+        "photo": "assets/images/dish-tl-5.jpg"
+      },
+      {
+        "id": "bs-tl-6",
+        "name": "[Matcha] Coldwhisk chocolate crack",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Vỏ socola mỏng giòn, ngọt êm — kết hợp cùng Matcha đánh lạnh mát mịn.",
+        "photo": "assets/images/dish-tl-6.jpg"
+      },
+      {
+        "id": "bs-tl-7",
+        "name": "[Trà sữa] Trà sen hạt dẻ (sẵn mochi sen & hạt sen)",
+        "type": "drink",
+        "price": 60000,
+        "signature": true,
+        "desc": "Có sẵn mochi sen dẻo và hạt sen bùi thơm, hòa cùng nền trà sen hạt dẻ béo nhẹ.",
+        "photo": "assets/images/dish-tl-7.jpg"
+      },
+      {
+        "id": "bs-tl-8",
+        "name": "[Trà sữa] Ô long cốm",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Trà sữa Ô long đậm trà quyện hương cốm thơm mát, hậu vị ngọt thanh.",
+        "photo": "assets/images/dish-tl-8.jpg"
+      },
+      {
+        "id": "bs-tl-9",
+        "name": "[Trà sữa] Hoa bưởi kem muối dẻo",
+        "type": "drink",
+        "price": 52000,
+        "signature": false,
+        "desc": "Trà sữa ướp hương hoa bưởi dịu nhẹ, phủ lớp kem muối dẻo sánh mịn.",
+        "photo": "assets/images/dish-tl-9.jpg"
+      },
+      {
+        "id": "bs-tl-10",
+        "name": "[Trà sữa] Trà sữa Dành Dành trân châu bánh bò",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Nền trà sữa dành dành thơm lạ kết hợp trân châu bánh bò dai mềm độc đáo.",
+        "photo": "assets/images/dish-tl-10.jpg"
+      },
+      {
+        "id": "bs-tl-11",
+        "name": "[Trà sữa] Trà sữa Hoa Trà trân châu matcha phomai",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà sữa hoa trà thanh tao đi kèm trân châu matcha nhân phô mai béo ngậy.",
+        "photo": "assets/images/dish-tl-11.jpg"
+      },
+      {
+        "id": "bs-tl-12",
+        "name": "[Trà sữa] Hồng trà đậm (có sẵn TC đen)",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Có sẵn trân châu đen. Vị hồng trà ủ đậm đà, ít ngấy, hợp người thích rõ vị trà.",
+        "photo": "assets/images/dish-tl-12.jpg"
+      },
+      {
+        "id": "bs-tl-13",
+        "name": "[Trà sữa] Hồng trà nhẹ (có sẵn TC đen)",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Có sẵn trân châu đen. Vị hồng trà sữa dịu nhẹ, béo thơm dễ uống.",
+        "photo": ""
+      },
+      {
+        "id": "bs-tl-14",
+        "name": "[Trà sữa] Ô long nguyên bản (sẵn 1 ít hạt nổ)",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Không gồm trân châu, có sẵn 1 ít hạt nổ giòn vui miệng trên nền trà sữa Ô long nguyên bản.",
+        "photo": "assets/images/dish-tl-14.jpg"
+      },
+      {
+        "id": "bs-tl-15",
+        "name": "[Trà sữa] Hoà trà nguyên bản",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Không sẵn topping. Hương vị trà sữa truyền thống cân bằng giữa trà và sữa.",
+        "photo": ""
+      },
+      {
+        "id": "bs-tl-16",
+        "name": "[Trà sữa] Trà sen hạt dẻ nguyên bản",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Không sẵn topping. Nền trà sen hạt dẻ thơm bùi nguyên bản, có thể gọi thêm topping tùy thích.",
+        "photo": ""
+      },
+      {
+        "id": "bs-tl-17",
+        "name": "[Trà sữa] Lá nếp nguyên bản",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Không sẵn topping. Trà sữa thơm mùi lá nếp tươi dịu mát.",
+        "photo": ""
+      },
+      {
+        "id": "bs-tl-18",
+        "name": "[Trà sữa] Dành dành nguyên bản",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Không sẵn topping. Trà sữa nền trà dành dành thanh nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "bs-tl-19",
+        "name": "[Trà sữa] Trà sữa Hoa bưởi",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà sữa ướp hương hoa bưởi thoang thoảng, thanh mát.",
+        "photo": ""
+      },
+      {
+        "id": "bs-tl-20",
+        "name": "[Trà hoa quả] Trà nho xoài",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Trà Thái Nguyên kết hợp vị ngọt thanh của nho và hương xoài chín nhiệt đới.",
+        "photo": "assets/images/dish-tl-20.jpg"
+      },
+      {
+        "id": "bs-tl-21",
+        "name": "[Trà hoa quả] Trà dứa bưởi",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Trà trái cây giải khát với vị chua ngọt của dứa tươi và tép bưởi thanh mát.",
+        "photo": "assets/images/dish-tl-21.jpg"
+      },
+      {
+        "id": "bs-tl-22",
+        "name": "[Trà hoa quả] Trà mít chanh leo",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Mít thơm ngọt kết hợp chanh leo chua dịu trên nền trà tươi.",
+        "photo": "assets/images/dish-tl-22.jpg"
+      },
+      {
+        "id": "bs-tl-23",
+        "name": "[Trà hoa quả] Trà cóc",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Trà cóc chua thanh, giòn mát, cực hợp giải nhiệt ngày nóng.",
+        "photo": ""
+      },
+      {
+        "id": "bs-tl-24",
+        "name": "[Chocolate] Chocolate - Nguyên bản",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Socola đậm đặc, sánh mịn và thơm ngọt vừa phải.",
+        "photo": "assets/images/dish-tl-24.jpg"
+      },
+      {
+        "id": "bs-tl-25",
+        "name": "[Chocolate] Matcha - Chocolate",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Hai tầng Matcha xanh và socola đậm hòa quyện, vừa thơm trà vừa béo ngậy.",
+        "photo": "assets/images/dish-tl-25.jpg"
+      },
+      {
+        "id": "bs-tl-26",
+        "name": "[Chocolate] Chocolate đậu xanh",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Socola đậm vị kết hợp lớp đậu xanh đánh mịn bùi thơm lạ miệng.",
+        "photo": "assets/images/dish-tl-26.jpg"
+      },
+      {
+        "id": "bs-tl-27",
+        "name": "[Chocolate] Chocolate coffee",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Socola pha cùng cà phê đậm đà, thơm lừng và giúp tỉnh táo.",
+        "photo": "assets/images/dish-tl-27.jpg"
+      },
+      {
+        "id": "bs-tl-28",
+        "name": "[Sữa chua] Sữa chua muối",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Sữa chua mát lạnh kết hợp chút vị mặn béo của kem muối rất bắt vị.",
+        "photo": "assets/images/dish-tl-28.jpg"
+      },
+      {
+        "id": "bs-tl-29",
+        "name": "[Sữa chua] Sữa chua Cốm Sen",
+        "type": "drink",
+        "price": 65000,
+        "signature": false,
+        "desc": "Sữa chua thanh mát đi kèm cốm dẻo và hạt sen bùi thơm.",
+        "photo": "assets/images/dish-tl-29.jpg"
+      },
+      {
+        "id": "bs-tl-30",
+        "name": "[Nước ép mía] Táo, Mía, Lê",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Nước ép mía tươi mix táo và lê ngọt thanh tự nhiên, dễ uống.",
+        "photo": "assets/images/dish-tl-30.jpg"
+      },
+      {
+        "id": "bs-tl-31",
+        "name": "[Nước ép mía] Cóc Mía",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Nước mía ngọt mát cân bằng cùng vị chua nhẹ của cóc tươi.",
+        "photo": "assets/images/dish-tl-31.jpg"
+      },
+      {
+        "id": "bs-tl-32",
+        "name": "[Nước ép mía] Me, Dừa, Mía, Điều",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Nước ép mía phối vị độc đáo cùng me chua nhẹ, dừa thơm và hạt điều bùi.",
+        "photo": "assets/images/dish-tl-32.jpg"
+      },
+      {
+        "id": "bs-tl-33",
+        "name": "[Nước ép mía] Mía chanh leo",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Nước mía tươi kết hợp chanh leo thơm lừng, chua ngọt giải khát.",
+        "photo": "assets/images/dish-tl-33.jpg"
+      },
+      {
+        "id": "bs-tl-34",
+        "name": "[Cà phê] Cà phê nâu",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Cà phê phin đậm đà pha sữa đặc truyền thống.",
+        "photo": "assets/images/dish-tl-34.jpg"
+      },
+      {
+        "id": "bs-tl-35",
+        "name": "[Cà phê] Cà phê đen",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Cà phê đen nguyên chất đậm vị, thơm nồng.",
+        "photo": "assets/images/dish-tl-35.jpg"
+      },
+      {
+        "id": "bs-tl-36",
+        "name": "[Cà phê] Bạc xỉu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Nhiều sữa ít cà phê, béo thơm nhẹ nhàng cho người không uống đắng.",
+        "photo": "assets/images/dish-tl-36.jpg"
+      },
+      {
+        "id": "bs-tl-37",
+        "name": "[Cà phê lạnh] Cà phê chanh",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Cà phê lạnh kết hợp chanh tươi chua thanh, sảng khoái và tỉnh táo.",
+        "photo": "assets/images/dish-tl-37.jpg"
+      },
+      {
+        "id": "bs-tl-38",
+        "name": "[Cà phê lạnh] Cà phê sấu",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Cà phê lạnh mix sấu chua ngọt đặc trưng, lạ miệng và dễ uống.",
+        "photo": "assets/images/dish-tl-38.jpg"
+      }
+    ]
+  }
+]

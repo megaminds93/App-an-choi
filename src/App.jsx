@@ -1,0 +1,613 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Download, RotateCcw, SearchX, Sparkles, Upload, X } from 'lucide-react';
+import seedPlaces from './data/places.json';
+import { BANNER_KEY, CLOUD_URL_KEY } from './data/constants';
+import { normalizeCloudUrl } from './utils/format';
+import { filterAndSortPlaces, isPlaceOpenNow } from './utils/filters';
+import {
+  exportPlacesJson,
+  parseImportedPlacesJson,
+  pullPlacesFromCloud,
+} from './utils/storage';
+import { copyTextToClipboard } from './utils/clipboard';
+import {
+  buildShareUrl,
+  getShareContext,
+  getSyncMode,
+  saveAndSyncPlaces,
+  subscribePlaces,
+} from './services/syncService';
+import Layout, { usePwaInstall } from './components/Layout';
+import Header from './components/Header';
+import FilterBar from './components/FilterBar';
+import PlaceCard from './components/PlaceCard';
+import DetailModal from './components/DetailModal';
+import DishLightboxModal from './components/DishLightboxModal';
+import RandomPicker from './components/RandomPicker';
+import PlaceFormModal from './components/PlaceFormModal';
+import SyncModal from './components/SyncModal';
+import ConfirmModal from './components/ConfirmModal';
+import ToastContainer from './components/ToastContainer';
+
+export default function App() {
+  const initialCtx = useMemo(() => getShareContext(), []);
+
+  const [places, setPlaces] = useState([]);
+  const [search, setSearch] = useState('');
+  const [category, setCategory] = useState('Tất cả');
+  const [favOnly, setFavOnly] = useState(false);
+  const [openNowOnly, setOpenNowOnly] = useState(false);
+  const [budget, setBudget] = useState('all');
+  const [sort, setSort] = useState('newest');
+
+  const [bannerDismissed, setBannerDismissed] = useState(() => {
+    try {
+      return localStorage.getItem(BANNER_KEY) === '1';
+    } catch (e) {
+      return false;
+    }
+  });
+
+  const [activeDetailId, setActiveDetailId] = useState(null);
+  const [detailMenuFilter, setDetailMenuFilter] = useState('all');
+  const [billQty, setBillQty] = useState({});
+  const [activeDish, setActiveDish] = useState(null);
+
+  const [isPickerOpen, setIsPickerOpen] = useState(false);
+  const [isFormOpen, setIsFormOpen] = useState(false);
+  const [editingPlaceId, setEditingPlaceId] = useState(null);
+  const [isSyncOpen, setIsSyncOpen] = useState(false);
+  const [confirmState, setConfirmState] = useState(null);
+  const [toasts, setToasts] = useState([]);
+
+  const [bookId] = useState(initialCtx.bookId);
+  const [cloudUrl, setCloudUrl] = useState(initialCtx.legacyCloudUrl);
+  const [readOnlyMode, setReadOnlyMode] = useState(initialCtx.readOnlyMode);
+  const [syncMode, setSyncMode] = useState(() => getSyncMode(initialCtx.legacyCloudUrl));
+  const [isCloudConnected, setIsCloudConnected] = useState(
+    () => getSyncMode(initialCtx.legacyCloudUrl) !== 'local'
+  );
+  const [lastSyncedAt, setLastSyncedAt] = useState(null);
+
+  const { canInstall: canInstallPwa, promptInstall } = usePwaInstall();
+
+  const isFormOpenRef = useRef(isFormOpen);
+  isFormOpenRef.current = isFormOpen;
+
+  const showToast = useCallback((message) => {
+    const id = `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+    setToasts((prev) => [...prev, { id, message, fading: false }]);
+    setTimeout(() => {
+      setToasts((prev) => prev.map((t) => (t.id === id ? { ...t, fading: true } : t)));
+      setTimeout(() => {
+        setToasts((prev) => prev.filter((t) => t.id !== id));
+      }, 260);
+    }, 2400);
+  }, []);
+
+  const commitPlaces = useCallback(
+    (nextPlaces) => {
+      setPlaces(nextPlaces);
+      saveAndSyncPlaces({
+        places: nextPlaces,
+        bookId,
+        legacyCloudUrl: cloudUrl,
+        readOnlyMode,
+      })
+        .then((res) => {
+          if (res?.synced) {
+            setLastSyncedAt(new Date());
+            setIsCloudConnected(true);
+          }
+        })
+        .catch(() => {
+          // Local IndexedDB save already succeeded
+        });
+    },
+    [bookId, cloudUrl, readOnlyMode]
+  );
+
+  // Subscribe to IndexedDB + Firestore realtime (or legacy RTDB polling)
+  useEffect(() => {
+    const unsubscribe = subscribePlaces({
+      bookId,
+      legacyCloudUrl: cloudUrl,
+      seedPlaces,
+      readOnlyMode,
+      onPlacesChange: (nextPlaces) => {
+        if (!isFormOpenRef.current) {
+          setPlaces(nextPlaces);
+        }
+      },
+      onSyncStatus: (status) => {
+        setSyncMode(status.mode);
+        setIsCloudConnected(Boolean(status.connected));
+        if (status.lastSyncedAt) {
+          setLastSyncedAt(status.lastSyncedAt);
+        }
+      },
+    });
+
+    return () => {
+      if (typeof unsubscribe === 'function') unsubscribe();
+    };
+  }, [bookId, cloudUrl, readOnlyMode]);
+
+  // Layered Escape key closes top-most modal
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if (e.key !== 'Escape') return;
+      if (activeDish) {
+        setActiveDish(null);
+      } else if (confirmState) {
+        setConfirmState(null);
+      } else if (isSyncOpen) {
+        setIsSyncOpen(false);
+      } else if (isFormOpen) {
+        setIsFormOpen(false);
+      } else if (isPickerOpen) {
+        setIsPickerOpen(false);
+      } else if (activeDetailId) {
+        setActiveDetailId(null);
+      }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [activeDish, confirmState, isSyncOpen, isFormOpen, isPickerOpen, activeDetailId]);
+
+  const filteredPlaces = useMemo(
+    () =>
+      filterAndSortPlaces(places, {
+        search,
+        category,
+        favOnly,
+        openNowOnly,
+        budget,
+        sort,
+      }),
+    [places, search, category, favOnly, openNowOnly, budget, sort]
+  );
+
+  const favCount = useMemo(() => places.filter((p) => p.favorite).length, [places]);
+  const openCount = useMemo(() => places.filter((p) => isPlaceOpenNow(p)).length, [places]);
+  const totalDishesCount = useMemo(
+    () => filteredPlaces.reduce((sum, p) => sum + (p.menu ? p.menu.length : 0), 0),
+    [filteredPlaces]
+  );
+
+  const activeDetailPlace = useMemo(
+    () => places.find((p) => p.id === activeDetailId) || null,
+    [places, activeDetailId]
+  );
+
+  const editingPlace = useMemo(
+    () => (editingPlaceId ? places.find((p) => p.id === editingPlaceId) || null : null),
+    [places, editingPlaceId]
+  );
+
+  const handleDismissBanner = () => {
+    setBannerDismissed(true);
+    try {
+      localStorage.setItem(BANNER_KEY, '1');
+    } catch (e) {}
+  };
+
+  const handleToggleFavorite = (id) => {
+    const target = places.find((p) => p.id === id);
+    if (!target) return;
+    const nextFav = !target.favorite;
+    const nextPlaces = places.map((p) => (p.id === id ? { ...p, favorite: nextFav } : p));
+    commitPlaces(nextPlaces);
+    showToast(
+      nextFav ? `Đã thêm "${target.name}" vào Yêu thích` : `Đã bỏ yêu thích "${target.name}"`
+    );
+  };
+
+  const handleOpenDetail = (id) => {
+    setActiveDetailId(id);
+    setDetailMenuFilter('all');
+    setBillQty({});
+  };
+
+  const handleCopyAddress = async (place) => {
+    const ok = await copyTextToClipboard(`${place.name} - ${place.address}`);
+    showToast(ok ? 'Đã sao chép địa chỉ vào bộ nhớ tạm!' : 'Không thể sao chép tự động.');
+  };
+
+  const handleSaveForm = ({ editId, payload }) => {
+    if (editId) {
+      const nextPlaces = places.map((p) => (p.id === editId ? { ...p, ...payload } : p));
+      commitPlaces(nextPlaces);
+      showToast(`Đã cập nhật "${payload.name}"`);
+    } else {
+      const newPlace = {
+        id: `place-${Date.now()}`,
+        favorite: false,
+        createdAt: Date.now(),
+        ...payload,
+      };
+      commitPlaces([newPlace, ...places]);
+      showToast(`Đã lưu quán "${payload.name}" vào sổ tay!`);
+    }
+    setIsFormOpen(false);
+    setEditingPlaceId(null);
+  };
+
+  const handleDeletePlace = (place) => {
+    setConfirmState({
+      title: `Xóa quán "${place.name}"?`,
+      message: 'Toàn bộ menu và địa chỉ của quán này sẽ bị xóa khỏi sổ tay.',
+      onConfirm: () => {
+        const nextPlaces = places.filter((p) => p.id !== place.id);
+        commitPlaces(nextPlaces);
+        setActiveDetailId(null);
+        setConfirmState(null);
+        showToast(`Đã xóa "${place.name}"`);
+      },
+    });
+  };
+
+  const handleResetFilters = () => {
+    setSearch('');
+    setCategory('Tất cả');
+    setFavOnly(false);
+    setOpenNowOnly(false);
+    setBudget('all');
+  };
+
+  const handleExportJson = () => {
+    exportPlacesJson(places);
+    showToast('Đã tải xuống file sao lưu JSON!');
+  };
+
+  const handleImportJson = (e) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const imported = parseImportedPlacesJson(reader.result);
+        commitPlaces(imported);
+        showToast(`Đã nhập thành công ${imported.length} quán!`);
+      } catch (err) {
+        showToast('File JSON không hợp lệ. Vui lòng kiểm tra lại.');
+      }
+    };
+    reader.readAsText(file);
+  };
+
+  const handleResetSample = () => {
+    setConfirmState({
+      title: 'Khôi phục dữ liệu mẫu?',
+      message: 'Danh sách hiện tại sẽ được thay bằng dữ liệu mẫu ban đầu. Bạn có muốn tiếp tục?',
+      onConfirm: () => {
+        const fresh = JSON.parse(JSON.stringify(seedPlaces));
+        commitPlaces(fresh);
+        setConfirmState(null);
+        showToast('Đã khôi phục danh sách mẫu!');
+      },
+    });
+  };
+
+  const handleConnectCloud = async (rawUrl) => {
+    const normalized = normalizeCloudUrl(rawUrl);
+    if (!normalized) {
+      showToast('Vui lòng nhập link Firebase bắt đầu bằng https://');
+      return;
+    }
+    setCloudUrl(normalized);
+    setSyncMode(getSyncMode(normalized));
+    try {
+      localStorage.setItem(CLOUD_URL_KEY, normalized);
+    } catch (e) {}
+
+    try {
+      const res = await pullPlacesFromCloud(normalized);
+      if (res.status === 'data') {
+        setPlaces(res.places);
+        setLastSyncedAt(new Date());
+        setIsCloudConnected(true);
+        showToast(`Đã cập nhật ${res.places.length} quán mới nhất từ Cloud!`);
+      } else if (res.status === 'empty' && !readOnlyMode) {
+        await saveAndSyncPlaces({
+          places,
+          bookId,
+          legacyCloudUrl: normalized,
+          readOnlyMode,
+        });
+        setLastSyncedAt(new Date());
+        setIsCloudConnected(true);
+        showToast('Đã đồng bộ toàn bộ quán & ảnh lên Cloud!');
+      }
+    } catch (e) {
+      showToast('Không tải được dữ liệu từ Cloud. Kiểm tra kết nối mạng hoặc link Firebase.');
+    }
+  };
+
+  const handleDisconnectCloud = () => {
+    setCloudUrl('');
+    setReadOnlyMode(false);
+    setSyncMode(getSyncMode(''));
+    setIsCloudConnected(getSyncMode('') !== 'local');
+    try {
+      localStorage.removeItem(CLOUD_URL_KEY);
+    } catch (e) {}
+    showToast('Đã ngắt đồng bộ Cloud, quay về lưu trên máy.');
+  };
+
+  const handlePullRtdb = async () => {
+    if (!cloudUrl) return;
+    try {
+      const res = await pullPlacesFromCloud(cloudUrl);
+      if (res.status === 'data') {
+        setPlaces(res.places);
+        setLastSyncedAt(new Date());
+        setIsCloudConnected(true);
+        showToast(`Đã cập nhật ${res.places.length} quán mới nhất từ Cloud!`);
+      }
+    } catch (e) {
+      showToast('Không tải được dữ liệu từ Cloud. Kiểm tra kết nối mạng hoặc link Firebase.');
+    }
+  };
+
+  const handleCopyShareLink = async (mode) => {
+    const shareUrl = buildShareUrl({ mode, bookId, legacyCloudUrl: cloudUrl });
+    if (!shareUrl) return;
+    const ok = await copyTextToClipboard(shareUrl);
+    showToast(ok ? 'Đã sao chép link chia sẻ vào bộ nhớ tạm!' : 'Không thể sao chép tự động.');
+  };
+
+  const handleSelectMobileTab = (tab) => {
+    if (tab === 'favorites') {
+      setFavOnly(true);
+    } else {
+      setFavOnly(false);
+    }
+  };
+
+  const handleInstallPwa = async () => {
+    const accepted = await promptInstall();
+    if (accepted) {
+      showToast('Đã cài Sổ Tay Quán Ngon ra màn hình chính!');
+    }
+  };
+
+  return (
+    <Layout
+      header={
+        <Header
+          isCloudConnected={isCloudConnected}
+          readOnlyMode={readOnlyMode}
+          onOpenSync={() => setIsSyncOpen(true)}
+          onOpenPicker={() => setIsPickerOpen(true)}
+          onOpenAdd={() => {
+            setEditingPlaceId(null);
+            setIsFormOpen(true);
+          }}
+        />
+      }
+      activeTab={favOnly ? 'favorites' : 'explore'}
+      onSelectTab={handleSelectMobileTab}
+      onOpenPicker={() => setIsPickerOpen(true)}
+      onOpenAdd={() => {
+        setEditingPlaceId(null);
+        setIsFormOpen(true);
+      }}
+      readOnlyMode={readOnlyMode}
+      favCount={favCount}
+      canInstallPwa={canInstallPwa}
+      onInstallPwa={handleInstallPwa}
+    >
+      {!bannerDismissed && (
+        <div className="bg-terracotta-50 border border-terracotta-200/80 rounded-2xl px-4 py-3 flex items-start sm:items-center justify-between gap-3">
+          <div className="flex items-start sm:items-center gap-2.5 text-xs sm:text-sm text-stone-700">
+            <Sparkles className="w-4 h-4 text-terracotta-500 shrink-0 mt-0.5 sm:mt-0" />
+            <span>
+              Đang có sẵn <strong>{places.length} quán</strong> trong sổ tay của bạn.
+              Bạn có thể tải ảnh quán &amp; ảnh từng món từ máy (lưu bằng IndexedDB) và bấm{' '}
+              <strong>Đồng bộ</strong> để chia sẻ cập nhật tự động cho bạn bè.
+            </span>
+          </div>
+          <button
+            type="button"
+            aria-label="Đóng thông báo"
+            onClick={handleDismissBanner}
+            className="p-1 text-stone-400 hover:text-stone-700 rounded-lg transition shrink-0 cursor-pointer"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        </div>
+      )}
+
+      <FilterBar
+        search={search}
+        onSearchChange={setSearch}
+        budget={budget}
+        onBudgetChange={setBudget}
+        sort={sort}
+        onSortChange={setSort}
+        category={category}
+        onCategoryChange={(cat) => {
+          setCategory(cat);
+          setFavOnly(false);
+        }}
+        favOnly={favOnly}
+        onToggleFavOnly={() => setFavOnly((prev) => !prev)}
+        favCount={favCount}
+        openNowOnly={openNowOnly}
+        onToggleOpenNowOnly={() => setOpenNowOnly((prev) => !prev)}
+        openCount={openCount}
+      />
+
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-stone-600 px-0.5">
+        <div className="flex items-center gap-2">
+          <span className="font-semibold text-espresso">Hiển thị {filteredPlaces.length} quán</span>
+          <span className="text-stone-300">•</span>
+          <span>{totalDishesCount} món trong thực đơn</span>
+        </div>
+
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={handleExportJson}
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer"
+          >
+            <Download className="w-3.5 h-3.5" />
+            <span>Sao lưu JSON</span>
+          </button>
+
+          <label className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer">
+            <Upload className="w-3.5 h-3.5" />
+            <span>Nhập JSON</span>
+            <input
+              type="file"
+              accept=".json,application/json"
+              onChange={handleImportJson}
+              className="hidden"
+            />
+          </label>
+
+          {!readOnlyMode && (
+            <button
+              type="button"
+              onClick={handleResetSample}
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-500 hover:text-terracotta-600 hover:bg-terracotta-50 transition cursor-pointer"
+            >
+              <RotateCcw className="w-3.5 h-3.5" />
+              <span>Khôi phục mẫu</span>
+            </button>
+          )}
+        </div>
+      </div>
+
+      {filteredPlaces.length > 0 ? (
+        <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          {filteredPlaces.map((place) => (
+            <PlaceCard
+              key={place.id}
+              place={place}
+              onSelect={handleOpenDetail}
+              onToggleFavorite={handleToggleFavorite}
+            />
+          ))}
+        </section>
+      ) : (
+        <section className="bg-white rounded-2xl border border-dashed border-stone-300 p-10 text-center space-y-3">
+          <div className="w-12 h-12 rounded-2xl bg-stone-100 text-stone-400 flex items-center justify-center mx-auto">
+            <SearchX className="w-6 h-6" />
+          </div>
+          <h3 className="text-base font-bold text-espresso">Không tìm thấy quán nào phù hợp</h3>
+          <p className="text-sm text-stone-500 max-w-md mx-auto">
+            Thử đổi từ khóa tìm kiếm, bỏ bớt bộ lọc danh mục hoặc thêm quán mới vào sổ tay của
+            bạn.
+          </p>
+          <div className="flex items-center justify-center gap-2 pt-1">
+            <button
+              type="button"
+              onClick={handleResetFilters}
+              className="px-4 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 text-sm font-semibold transition cursor-pointer"
+            >
+              Xóa bộ lọc
+            </button>
+            {!readOnlyMode && (
+              <button
+                type="button"
+                onClick={() => {
+                  setEditingPlaceId(null);
+                  setIsFormOpen(true);
+                }}
+                className="px-4 py-2 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-sm font-semibold transition cursor-pointer"
+              >
+                + Thêm quán mới
+              </button>
+            )}
+          </div>
+        </section>
+      )}
+
+      <DetailModal
+        place={activeDetailPlace}
+        menuFilter={detailMenuFilter}
+        onMenuFilterChange={setDetailMenuFilter}
+        billQty={billQty}
+        onIncrementBill={(mid) =>
+          setBillQty((prev) => ({ ...prev, [mid]: (prev[mid] || 0) + 1 }))
+        }
+        onDecrementBill={(mid) =>
+          setBillQty((prev) => {
+            const next = { ...prev };
+            if ((next[mid] || 0) > 1) {
+              next[mid] -= 1;
+            } else {
+              delete next[mid];
+            }
+            return next;
+          })
+        }
+        onClearBill={() => setBillQty({})}
+        onClose={() => setActiveDetailId(null)}
+        onToggleFavorite={handleToggleFavorite}
+        onCopyAddress={handleCopyAddress}
+        onOpenDish={(dish) => setActiveDish(dish)}
+        onEdit={(id) => {
+          setActiveDetailId(null);
+          setEditingPlaceId(id);
+          setIsFormOpen(true);
+        }}
+        onDelete={handleDeletePlace}
+        readOnlyMode={readOnlyMode}
+      />
+
+      <DishLightboxModal
+        dish={activeDish}
+        onClose={() => setActiveDish(null)}
+        onQuickAdd={(dishId) => {
+          setBillQty((prev) => ({ ...prev, [dishId]: (prev[dishId] || 0) + 1 }));
+          setActiveDish(null);
+          showToast('Đã thêm món vào mục nhẩm tính hóa đơn!');
+        }}
+      />
+
+      <RandomPicker
+        isOpen={isPickerOpen}
+        places={places}
+        onClose={() => setIsPickerOpen(false)}
+        onViewDetail={(id) => handleOpenDetail(id)}
+      />
+
+      <PlaceFormModal
+        isOpen={isFormOpen}
+        editingPlace={editingPlace}
+        onClose={() => {
+          setIsFormOpen(false);
+          setEditingPlaceId(null);
+        }}
+        onSave={handleSaveForm}
+        onToast={showToast}
+      />
+
+      <SyncModal
+        isOpen={isSyncOpen}
+        syncMode={syncMode}
+        cloudUrl={cloudUrl}
+        bookId={bookId}
+        readOnlyMode={readOnlyMode}
+        lastSyncedAt={lastSyncedAt}
+        onClose={() => setIsSyncOpen(false)}
+        onConnect={handleConnectCloud}
+        onDisconnect={handleDisconnectCloud}
+        onPull={handlePullRtdb}
+        onCopyLink={handleCopyShareLink}
+      />
+
+      <ConfirmModal
+        confirmState={confirmState}
+        onCancel={() => setConfirmState(null)}
+        onConfirm={() => confirmState?.onConfirm?.()}
+      />
+
+      <ToastContainer toasts={toasts} />
+    </Layout>
+  );
+}
