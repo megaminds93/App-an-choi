@@ -2576,7 +2576,7 @@
     "favorite": true,
     "createdAt": 1796600003000,
     "isUserSeed": true,
-    "dataVersion": 1,
+    "dataVersion": 2,
     "menu": [
       {
         "id": "lb-1",
@@ -2792,7 +2792,7 @@
         "price": 50000,
         "signature": false,
         "desc": "Xoài chín xay mịn mát lạnh, ngọt thanh tự nhiên.",
-        "photo": ""
+        "photo": "images/layback/dish-lb-24.jpg"
       },
       {
         "id": "lb-25",
@@ -2819,7 +2819,7 @@
         "price": 0,
         "signature": true,
         "desc": "Vừa thơm caramel Biscoff, vừa đậm vị matcha, kết hợp lớp kem muối ngậy dễ uống.",
-        "photo": ""
+        "photo": "images/layback/dish-lb-27.jpg"
       },
       {
         "id": "lb-28",
@@ -2865,6 +2865,69 @@
         "signature": false,
         "desc": "Bánh sừng bò bơ thơm giòn, thường dùng kèm Cold Brew trong Combo Tỉnh Táo.",
         "photo": "images/layback/dish-lb-32.jpg"
+      },
+      {
+        "id": "lb-33",
+        "name": "[Cheese] Nho Cheese",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Trà nho tươi thanh ngọt phủ lớp kem cheese béo mặn.",
+        "photo": "images/layback/dish-lb-33.jpg"
+      },
+      {
+        "id": "lb-34",
+        "name": "[Khoai môn tươi] Trà Sữa Trân Châu Khoai Môn Tươi",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Trà sữa hòa quyện khoai môn tươi nghiền mịn cùng trân châu dai mềm.",
+        "photo": "images/layback/dish-lb-34.jpg"
+      },
+      {
+        "id": "lb-35",
+        "name": "[Trà đặc sản] Sữa Tươi Trân Châu Đường Đen",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Sữa tươi thanh mát kết hợp trân châu đường đen dẻo ngọt thơm.",
+        "photo": "images/layback/dish-lb-35.jpg"
+      },
+      {
+        "id": "lb-36",
+        "name": "[Khoai môn tươi] Oatside Trân Châu Khoai Môn Tươi",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Sữa yến mạch Oatside béo nhẹ cùng khoai môn tươi và trân châu dẻo.",
+        "photo": "images/layback/dish-lb-36.jpg"
+      },
+      {
+        "id": "lb-37",
+        "name": "[Khoai môn tươi] Lục Trà Mochi Khoai Môn",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Lục trà thơm dịu kết hợp khoai môn nghiền bùi ngậy và topping mềm dẻo.",
+        "photo": "images/layback/dish-lb-37.jpg"
+      },
+      {
+        "id": "lb-38",
+        "name": "[Cà phê] Cold Brew Chanh Vàng",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Cà phê ủ lạnh thanh mát điểm vị chua dịu của chanh vàng tươi.",
+        "photo": "images/layback/dish-lb-38.jpg"
+      },
+      {
+        "id": "lb-39",
+        "name": "[Cà phê] Cold Brew Mơ",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Cà phê ủ lạnh cân bằng cùng hương mơ chua ngọt dịu nhẹ.",
+        "photo": "images/layback/dish-lb-39.jpg"
       }
     ]
   },
