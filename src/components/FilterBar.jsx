@@ -1,5 +1,8 @@
+/* Lucian UX/UI Prompt #039 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#039 */
+import { useCallback, useEffect, useLayoutEffect, useRef } from 'react';
 import { Clock, Heart, Search, XCircle } from 'lucide-react';
 import { BUDGET_OPTIONS, CATEGORIES, SORT_OPTIONS } from '../data/constants';
+import '../styles/lucian-039.css';
 
 export default function FilterBar({
   search,
@@ -17,8 +20,63 @@ export default function FilterBar({
   onToggleOpenNowOnly,
   openCount = 0,
 }) {
+  const tabsTrackRef = useRef(null);
+  const pillRef = useRef(null);
+  const tabRefs = useRef([]);
+  const hasMeasuredRef = useRef(false);
+
+  const activeIdx = favOnly ? -1 : CATEGORIES.indexOf(category);
+
+  const movePill = useCallback(
+    (animate) => {
+      const pill = pillRef.current;
+      if (!pill) return;
+      if (activeIdx < 0) {
+        pill.classList.add('is-hidden');
+        return;
+      }
+      const btn = tabRefs.current[activeIdx];
+      if (!btn) return;
+      pill.classList.remove('is-hidden');
+      if (!animate) pill.style.transition = 'none';
+      pill.style.setProperty('--x', `${btn.offsetLeft}px`);
+      pill.style.setProperty('--w', `${btn.offsetWidth}px`);
+      if (!animate) {
+        void pill.offsetWidth;
+        pill.style.transition = '';
+      }
+    },
+    [activeIdx]
+  );
+
+  useLayoutEffect(() => {
+    movePill(hasMeasuredRef.current);
+    hasMeasuredRef.current = true;
+  }, [movePill]);
+
+  useEffect(() => {
+    const track = tabsTrackRef.current;
+    if (!track || typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(() => movePill(false));
+    ro.observe(track);
+    return () => ro.disconnect();
+  }, [movePill]);
+
+  const handleTabKeyDown = (e, idx) => {
+    const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!dir) return;
+    e.preventDefault();
+    const nextIdx = (idx + dir + CATEGORIES.length) % CATEGORIES.length;
+    onCategoryChange(CATEGORIES[nextIdx]);
+    const nextBtn = tabRefs.current[nextIdx];
+    if (nextBtn) {
+      nextBtn.focus({ preventScroll: false });
+      nextBtn.scrollIntoView?.({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+    }
+  };
+
   return (
-    <section className="bg-white rounded-2xl border border-stone-200/80 p-3.5 sm:p-4 shadow-sm space-y-3.5">
+    <section className="bg-white rounded-2xl border border-stone-200/80 p-3.5 sm:p-4 shadow-sm space-y-3.5 transition-colors">
       <div className="flex flex-col md:flex-row gap-2.5">
         <div className="relative flex-1">
           <Search className="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -103,23 +161,38 @@ export default function FilterBar({
           <span>Yêu thích ({favCount})</span>
         </button>
 
-        {CATEGORIES.map((cat) => {
-          const active = category === cat && !favOnly;
-          return (
-            <button
-              key={cat}
-              type="button"
-              onClick={() => onCategoryChange(cat)}
-              className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer ${
-                active
-                  ? 'bg-espresso text-white border-espresso shadow-xs'
-                  : 'bg-white text-stone-600 border-stone-200 hover:border-stone-300 hover:bg-stone-50'
-              }`}
-            >
-              {cat}
-            </button>
-          );
-        })}
+        <div
+          ref={tabsTrackRef}
+          className="ux u039-tabs"
+          role="tablist"
+          aria-label="Danh mục quán"
+        >
+          <span
+            ref={pillRef}
+            className={`u039-pill${activeIdx < 0 ? ' is-hidden' : ''}`}
+            aria-hidden="true"
+          />
+          {CATEGORIES.map((cat, idx) => {
+            const active = idx === activeIdx;
+            return (
+              <button
+                key={cat}
+                ref={(el) => {
+                  tabRefs.current[idx] = el;
+                }}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                tabIndex={active || (activeIdx < 0 && idx === 0) ? 0 : -1}
+                onClick={() => onCategoryChange(cat)}
+                onKeyDown={(e) => handleTabKeyDown(e, idx)}
+                className="u039-tab"
+              >
+                {cat}
+              </button>
+            );
+          })}
+        </div>
       </div>
     </section>
   );

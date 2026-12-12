@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Download, RotateCcw, SearchX, Sparkles, Upload, X } from 'lucide-react';
+import { Download, RotateCcw, Sparkles, Upload, X } from 'lucide-react';
 import seedPlaces from './data/places.json';
 import { BANNER_KEY, CLOUD_URL_KEY } from './data/constants';
 import { normalizeCloudUrl } from './utils/format';
@@ -29,6 +29,7 @@ import PlaceFormModal from './components/PlaceFormModal';
 import SyncModal from './components/SyncModal';
 import ConfirmModal from './components/ConfirmModal';
 import ToastContainer from './components/ToastContainer';
+import EmptySearchState from './components/EmptySearchState';
 
 export default function App() {
   const initialCtx = useMemo(() => getShareContext(), []);
@@ -75,16 +76,23 @@ export default function App() {
   const isFormOpenRef = useRef(isFormOpen);
   isFormOpenRef.current = isFormOpen;
 
-  const showToast = useCallback((message) => {
-    const id = `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
-    setToasts((prev) => [...prev, { id, message, fading: false }]);
+  const dismissToast = useCallback((id) => {
+    setToasts((prev) => prev.map((t) => (t.id === id ? { ...t, fading: true } : t)));
     setTimeout(() => {
-      setToasts((prev) => prev.map((t) => (t.id === id ? { ...t, fading: true } : t)));
-      setTimeout(() => {
-        setToasts((prev) => prev.filter((t) => t.id !== id));
-      }, 260);
-    }, 2400);
+      setToasts((prev) => prev.filter((t) => t.id !== id));
+    }, 240);
   }, []);
+
+  const showToast = useCallback(
+    (message) => {
+      const id = `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+      setToasts((prev) => [...prev, { id, message, fading: false }]);
+      setTimeout(() => {
+        dismissToast(id);
+      }, 2400);
+    },
+    [dismissToast]
+  );
 
   const commitPlaces = useCallback(
     (nextPlaces) => {
@@ -620,38 +628,27 @@ export default function App() {
           ))}
         </section>
       ) : (
-        <section className="bg-white rounded-2xl border border-dashed border-stone-300 p-10 text-center space-y-3">
-          <div className="w-12 h-12 rounded-2xl bg-stone-100 text-stone-400 flex items-center justify-center mx-auto">
-            <SearchX className="w-6 h-6" />
-          </div>
-          <h3 className="text-base font-bold text-espresso">Không tìm thấy quán nào phù hợp</h3>
-          <p className="text-sm text-stone-500 max-w-md mx-auto">
-            {readOnlyMode
-              ? 'Thử đổi từ khóa tìm kiếm hoặc bỏ bớt bộ lọc danh mục nhé.'
-              : 'Thử đổi từ khóa tìm kiếm, bỏ bớt bộ lọc danh mục hoặc thêm quán mới vào sổ tay của bạn.'}
-          </p>
-          <div className="flex items-center justify-center gap-2 pt-1">
-            <button
-              type="button"
-              onClick={handleResetFilters}
-              className="px-4 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 text-sm font-semibold transition cursor-pointer"
-            >
-              Xóa bộ lọc
-            </button>
-            {!readOnlyMode && (
-              <button
-                type="button"
-                onClick={() => {
-                  setEditingPlaceId(null);
-                  setIsFormOpen(true);
-                }}
-                className="px-4 py-2 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-sm font-semibold transition cursor-pointer"
-              >
-                + Thêm quán mới
-              </button>
-            )}
-          </div>
-        </section>
+        <EmptySearchState
+          places={places}
+          search={search}
+          category={category}
+          favOnly={favOnly}
+          openNowOnly={openNowOnly}
+          budget={budget}
+          sort={sort}
+          readOnlyMode={readOnlyMode}
+          onClearSearch={() => setSearch('')}
+          onResetCategory={() => setCategory('Tất cả')}
+          onClearFavOnly={() => setFavOnly(false)}
+          onClearOpenNowOnly={() => setOpenNowOnly(false)}
+          onResetBudget={() => setBudget('all')}
+          onPickSuggestion={(q) => setSearch(q)}
+          onResetAll={handleResetFilters}
+          onOpenAdd={() => {
+            setEditingPlaceId(null);
+            setIsFormOpen(true);
+          }}
+        />
       )}
 
       <DetailModal
@@ -739,7 +736,7 @@ export default function App() {
         onConfirm={() => confirmState?.onConfirm?.()}
       />
 
-      <ToastContainer toasts={toasts} />
+      <ToastContainer toasts={toasts} onDismiss={dismissToast} />
     </Layout>
   );
 }

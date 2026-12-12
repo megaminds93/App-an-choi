@@ -1,4 +1,5 @@
 import { Cloud, Dices, Plus, UtensilsCrossed } from 'lucide-react';
+import ThemeToggle from './ThemeToggle';
 
 export default function Header({
   isCloudConnected,
@@ -25,6 +26,8 @@ export default function Header({
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
+          <ThemeToggle />
+
           {!readOnlyMode && (
             <button
               type="button"
