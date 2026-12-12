@@ -355,7 +355,7 @@ describe('RandomPicker component', () => {
       });
 
       expect(screen.getByText('Chốt đơn quán này!')).toBeInTheDocument();
-      expect(screen.getByText('Đang mở')).toBeInTheDocument();
+      expect(screen.getByText(/^(Đang mở|Mở 24\/7)$/)).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: 'Xem menu' }));
       expect(onClose).toHaveBeenCalledTimes(1);

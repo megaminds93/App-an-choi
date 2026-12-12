@@ -14,7 +14,7 @@
     "favorite": true,
     "createdAt": 1796600009000,
     "isUserSeed": true,
-    "dataVersion": 1,
+    "dataVersion": 2,
     "menu": [
       {
         "id": "sun-1",
@@ -158,7 +158,7 @@
         "price": 50000,
         "signature": false,
         "desc": "Matcha kết hợp sữa kiều mạch rang thơm nhẹ.",
-        "photo": ""
+        "photo": "images/sun/dish-sun-matcha-kieu-mach.jpg"
       },
       {
         "id": "sun-17",
@@ -185,7 +185,7 @@
         "price": 50000,
         "signature": false,
         "desc": "Trà sữa Olong nhài đậm đà kết hợp kem hạt dẻ thơm bùi.",
-        "photo": ""
+        "photo": "images/sun/dish-sun-ts-olong-nhai-hat-de.jpg"
       },
       {
         "id": "sun-20",
@@ -248,7 +248,7 @@
         "price": 40000,
         "signature": false,
         "desc": "Trà ổi hồng thanh mát dễ uống.",
-        "photo": ""
+        "photo": "images/sun/dish-sun-oi-hong-van-nien.jpg"
       },
       {
         "id": "sun-27",
@@ -275,7 +275,7 @@
         "price": 39000,
         "signature": false,
         "desc": "Cà phê kết hợp lớp kem muối mặn ngọt hài hòa.",
-        "photo": ""
+        "photo": "images/sun/dish-sun-cafe-kem-muoi.jpg"
       },
       {
         "id": "sun-30",
@@ -356,7 +356,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Cacao sữa phủ kem mặn béo ngậy, phục vụ lạnh hoặc nóng.",
-        "photo": ""
+        "photo": "images/sun/dish-sun-cacao-sua-kem-man.jpg"
       },
       {
         "id": "sun-39",
@@ -474,6 +474,24 @@
         "signature": false,
         "desc": "Khoai tây chiên múi cau lắc gia vị thơm bùi.",
         "photo": "images/sun/dish-sun-khoai-tay-tam-vi.jpg"
+      },
+      {
+        "id": "sun-52",
+        "name": "[Trà Hoa Quả] Trà OLong Mơ Đào",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Trà OLong thanh mát kết hợp đào tươi và mơ ngâm chua ngọt dịu nhẹ.",
+        "photo": "images/sun/dish-sun-tra-olong-mo-dao.jpg"
+      },
+      {
+        "id": "sun-53",
+        "name": "[Đồ Theo Mùa] Thu Hồng",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Hồng trà kết hợp vị hồng chín, hồng dẻo và lớp kem sữa béo mịn.",
+        "photo": "images/sun/dish-sun-thu-hong.jpg"
       }
     ]
   },
