@@ -189,9 +189,10 @@ describe('filterAndSortPlaces', () => {
 
   it('performs accent-insensitive search across name, address, and menu items', () => {
     const matchaRes = filterAndSortPlaces(seedPlaces, { search: 'matcha' });
-    expect(matchaRes).toHaveLength(6);
+    expect(matchaRes).toHaveLength(7);
     expect(matchaRes.map((p) => p.id)).toEqual(
       expect.arrayContaining([
+        'sun-tea-cafe-cake',
         'hemm-tea-coffee',
         'lush-matcha-and-teahouse',
         'phe-la-thai-nguyen',
@@ -216,7 +217,7 @@ describe('filterAndSortPlaces', () => {
       category: 'Cà phê / Trà',
       favOnly: true,
     });
-    expect(favCafe).toHaveLength(6);
+    expect(favCafe).toHaveLength(7);
   });
 
   it('sorts by rating, price_asc, price_desc, fav, and newest', () => {
@@ -234,7 +235,7 @@ describe('filterAndSortPlaces', () => {
     expect(byFav[0].rating).toBe(4.8);
 
     const byNewest = filterAndSortPlaces(seedPlaces, { sort: 'newest' });
-    expect(byNewest).toHaveLength(7);
-    expect(byNewest[0].id).toBe('hemm-tea-coffee');
+    expect(byNewest).toHaveLength(8);
+    expect(byNewest[0].id).toBe('sun-tea-cafe-cake');
   });
 });

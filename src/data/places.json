@@ -1,5 +1,483 @@
 [
   {
+    "id": "sun-tea-cafe-cake",
+    "name": "SUN — Tea · Cafe · Cake · Fast food",
+    "category": "Cà phê / Trà",
+    "rating": 4.6,
+    "hours": "24/7",
+    "address": "28A Ngõ 4 Minh Cầu, P. Phan Đình Phùng, TP. Thái Nguyên",
+    "direction": "Hotline: 0336 925 568 • Nằm trong Ngõ 4 đường Minh Cầu, không gian rộng rãi nhiều tầng thoáng đẹp, có khu ngồi trong nhà & ngoài trời phù hợp học bài, chạy deadline.",
+    "note": "Mở cửa 24/7. Phục vụ đầy đủ Trà, Matcha, Đá xay, Trà sữa, Cafe ủ lạnh, Đồ uống nóng mùa đông và đồ ăn (Món Việt, Món Hàn, Ăn vặt). Nổi bật: Dừa Nhãn Thanh Sen, Bơ Già Dừa Non, Nhãn Nhài Dừa Non (Best Seller), Cacao Socola Kem Trứng & Set Chiên.",
+    "coverId": "cafe",
+    "customCover": "images/sun/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SUN+Tea+Cafe+28A+Ngo+4+Minh+Cau+Thai+Nguyen",
+    "favorite": true,
+    "createdAt": 1796600009000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "sun-1",
+        "name": "[Đồ Theo Mùa] Dừa Nhãn Thanh Sen",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Nhãn tươi, sen tươi bùi ngậy, dừa non thơm mát hòa quyện thanh lành.",
+        "photo": "images/sun/dish-sun-dua-nhan-thanh-sen.jpg"
+      },
+      {
+        "id": "sun-2",
+        "name": "[Đồ Theo Mùa] Bơ Già Dừa Non",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Bơ 034 tuyển chọn béo mịn kết hợp dừa non thanh mát, thơm dịu.",
+        "photo": "images/sun/dish-sun-bo-gia-dua-non.jpg"
+      },
+      {
+        "id": "sun-3",
+        "name": "[Đồ Theo Mùa] Ngọc Sen Dừa Non",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Hạt sen tươi bùi thơm tự nhiên kết hợp dừa non giòn mát thanh khiết.",
+        "photo": "images/sun/dish-sun-ngoc-sen-dua-non.jpg"
+      },
+      {
+        "id": "sun-4",
+        "name": "[Đồ Theo Mùa] Bơ Dừa Cốm Non",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Bơ xay béo mịn kết hợp cốt dừa non và cốm non thơm dịu.",
+        "photo": "images/sun/dish-sun-bo-dua-com-non.jpg"
+      },
+      {
+        "id": "sun-5",
+        "name": "[Đồ Theo Mùa] Hồng Bì Tì Muội",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà hồng bì tươi kết hợp xí muội chua ngọt giải nhiệt.",
+        "photo": ""
+      },
+      {
+        "id": "sun-6",
+        "name": "[Đồ Theo Mùa] Xoài Bì Tỉ Muội",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Xoài xanh giòn chua thanh kết hợp hồng bì và xí muội đậm đà.",
+        "photo": "images/sun/dish-sun-xoai-bi-ti-muoi.jpg"
+      },
+      {
+        "id": "sun-7",
+        "name": "[Đá Xay] Nhãn Nhài Dừa Non (Best Seller)",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Best Seller: Nhãn giòn ngọt thanh, trà nhài ủ thơm kết hợp dừa non mát lạnh.",
+        "photo": "images/sun/dish-sun-nhan-nhai-dua-non.jpg"
+      },
+      {
+        "id": "sun-8",
+        "name": "[Đá Xay] Xoài Tuyết Dừa Mây",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Xoài tứ quý chín ngọt xay mịn cùng sữa dừa non thơm béo mát lạnh.",
+        "photo": "images/sun/dish-sun-xoai-tuyet-dua-may.jpg"
+      },
+      {
+        "id": "sun-9",
+        "name": "[Đá Xay] Dâu Mây Tuyết Ngọc",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Dâu tây tươi xay mịn hòa quyện sữa chua và lớp kem tuyết mềm mịn.",
+        "photo": "images/sun/dish-sun-dau-may-tuyet-ngoc.jpg"
+      },
+      {
+        "id": "sun-10",
+        "name": "[Đá Xay] Ngọc Lam",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Đồ uống đá xay mát lạnh sắc xanh ngọc lam thanh dịu.",
+        "photo": ""
+      },
+      {
+        "id": "sun-11",
+        "name": "[Đá Xay] Dạ Mây",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Đá xay mịn phủ lớp kem mây béo nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "sun-12",
+        "name": "[Đá Xay] Vị Cốm",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Đá xay hương cốm non thơm bùi đặc trưng.",
+        "photo": ""
+      },
+      {
+        "id": "sun-13",
+        "name": "[Matcha] Matcha ColdWhisk Kiều Mạch",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Matcha đánh lạnh thủ công đậm vị hòa quyện sữa kiều mạch thơm bùi.",
+        "photo": ""
+      },
+      {
+        "id": "sun-14",
+        "name": "[Matcha] Matcha latte",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Matcha thanh thơm pha cùng sữa tươi mịn béo.",
+        "photo": ""
+      },
+      {
+        "id": "sun-15",
+        "name": "[Matcha] Matcha latte kem mặn",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha Latte phủ lớp kem mặn béo ngậy cân bằng vị trà.",
+        "photo": ""
+      },
+      {
+        "id": "sun-16",
+        "name": "[Matcha] Matcha kiều mạch",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha kết hợp sữa kiều mạch rang thơm nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "sun-17",
+        "name": "[Matcha] Matcha dâu",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha hòa quyện mứt dâu tây chua ngọt dịu mát.",
+        "photo": ""
+      },
+      {
+        "id": "sun-18",
+        "name": "[Trà Sữa] TS Cốm Dừa Hạnh Nhân",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Hồng trà thơm hòa quyện cốm dẻo bùi, cốt dừa thanh mát và hạnh nhân.",
+        "photo": "images/sun/dish-sun-ts-com-dua-hanh-nhan.jpg"
+      },
+      {
+        "id": "sun-19",
+        "name": "[Trà Sữa] TS OLong Nhài Hạt Dẻ",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà sữa Olong nhài đậm đà kết hợp kem hạt dẻ thơm bùi.",
+        "photo": ""
+      },
+      {
+        "id": "sun-20",
+        "name": "[Trà Sữa] TS Kiều Mạch",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà sữa hương kiều mạch rang thanh thơm.",
+        "photo": ""
+      },
+      {
+        "id": "sun-21",
+        "name": "[Trà Sữa] TS Khoai Môn Mochi",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà sữa khoai môn béo bùi kết hợp mochi dẻo mềm.",
+        "photo": ""
+      },
+      {
+        "id": "sun-22",
+        "name": "[Trà Sữa] Hồng Trà Hạnh Nhân",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Hồng trà sữa đậm vị kết hợp hương hạnh nhân thơm dịu.",
+        "photo": ""
+      },
+      {
+        "id": "sun-23",
+        "name": "[Trà Hoa Quả] Trà Lựu Chanh Vàng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà lài kết hợp lựu đỏ thanh mát và chanh vàng chua ngọt dịu.",
+        "photo": "images/sun/dish-sun-tra-luu-chanh-vang.jpg"
+      },
+      {
+        "id": "sun-24",
+        "name": "[Trà Hoa Quả] OLong Ổi Đào",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà Olong phối hợp ổi hồng và đào chín thanh mát.",
+        "photo": ""
+      },
+      {
+        "id": "sun-25",
+        "name": "[Trà Hoa Quả] Trà Nho Xanh Lựu Đỏ",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà trái cây kết hợp nho xanh giòn ngọt và lựu đỏ tươi.",
+        "photo": ""
+      },
+      {
+        "id": "sun-26",
+        "name": "[Trà Hoa Quả] Ổi Hồng Vạn Niên",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà ổi hồng thanh mát dễ uống.",
+        "photo": ""
+      },
+      {
+        "id": "sun-27",
+        "name": "[Trà Hoa Quả] Dâu Tằm Tơ Lụa",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà dâu tằm chua ngọt thanh dịu giải nhiệt.",
+        "photo": ""
+      },
+      {
+        "id": "sun-28",
+        "name": "[Coffee] Cafe kem trứng",
+        "type": "drink",
+        "price": 39000,
+        "signature": false,
+        "desc": "Cà phê đậm đà phủ lớp kem trứng đánh bông béo mịn.",
+        "photo": ""
+      },
+      {
+        "id": "sun-29",
+        "name": "[Coffee] Cafe kem muối",
+        "type": "drink",
+        "price": 39000,
+        "signature": false,
+        "desc": "Cà phê kết hợp lớp kem muối mặn ngọt hài hòa.",
+        "photo": ""
+      },
+      {
+        "id": "sun-30",
+        "name": "[Coffee] Cold Brew Nho Mọng",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Cà phê ủ lạnh kết hợp nho tươi thanh mát.",
+        "photo": ""
+      },
+      {
+        "id": "sun-31",
+        "name": "[Coffee] Nâu / Đen (Đá / Nóng)",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê nâu hoặc đen truyền thống (phục vụ đá hoặc nóng).",
+        "photo": ""
+      },
+      {
+        "id": "sun-32",
+        "name": "[Coffee] Bạc Xỉu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê sữa nhiều sữa thơm béo.",
+        "photo": ""
+      },
+      {
+        "id": "sun-33",
+        "name": "[Đồ Uống Nóng] Cacao Socola Kem Trứng",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Menu Mùa Đông: Cacao socola nóng đậm đà phủ kem trứng béo mịn kèm bánh croissant.",
+        "photo": "images/sun/dish-sun-cacao-kem-trung.jpg"
+      },
+      {
+        "id": "sun-34",
+        "name": "[Đồ Uống Nóng] Cacao Socola Kem Mặn",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Menu Mùa Đông: Cacao socola nóng kết hợp kem muối mặn dịu kèm croissant.",
+        "photo": "images/sun/dish-sun-cacao-kem-man.jpg"
+      },
+      {
+        "id": "sun-35",
+        "name": "[Đồ Uống Nóng] Cacao Biscoff",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Menu Mùa Đông: Cacao nóng quyện sốt caramel Biscoff kèm bánh quy Lotus & croissant.",
+        "photo": "images/sun/dish-sun-cacao-biscoff.jpg"
+      },
+      {
+        "id": "sun-36",
+        "name": "[Đồ Uống Nóng] Trà Thảo Mộc",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Menu Mùa Đông: Trà hoa cúc táo đỏ thảo mộc ấm thanh thư giãn kèm bánh quy.",
+        "photo": "images/sun/dish-sun-tra-thao-moc.jpg"
+      },
+      {
+        "id": "sun-37",
+        "name": "[Cacao] Cacao sữa (Lạnh / Nóng)",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cacao sữa đậm thơm, phục vụ lạnh hoặc nóng.",
+        "photo": ""
+      },
+      {
+        "id": "sun-38",
+        "name": "[Cacao] Cacao sữa Kem Mặn (Lạnh / Nóng)",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cacao sữa phủ kem mặn béo ngậy, phục vụ lạnh hoặc nóng.",
+        "photo": ""
+      },
+      {
+        "id": "sun-39",
+        "name": "[Sữa Chua] Sữa Chua Dâu",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Sữa chua sánh mịn kết hợp mứt dâu chua ngọt.",
+        "photo": ""
+      },
+      {
+        "id": "sun-40",
+        "name": "[Hoa Quả] Nước Ép Cam",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Nước cam tươi nguyên chất mát lành.",
+        "photo": ""
+      },
+      {
+        "id": "sun-41",
+        "name": "[Món Việt] Bún Thịt Nướng",
+        "type": "food",
+        "price": 45000,
+        "signature": false,
+        "desc": "Bún tươi ăn kèm thịt nướng thơm lừng, trứng lòng đào, lạc rang và rau sống.",
+        "photo": "images/sun/dish-sun-bun-thit-nuong.jpg"
+      },
+      {
+        "id": "sun-42",
+        "name": "[Món Việt] Xôi Sun",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "Xôi dẻo thơm ăn kèm thịt kho, trứng ốp la và hành phi giòn.",
+        "photo": "images/sun/dish-sun-xoi-sun.jpg"
+      },
+      {
+        "id": "sun-43",
+        "name": "[Món Khác] Cơm Cari",
+        "type": "food",
+        "price": 50000,
+        "signature": false,
+        "desc": "Cơm cuộn trứng phủ sốt cà ri đậm đà ăn kèm gà giòn.",
+        "photo": "images/sun/dish-sun-com-cari.jpg"
+      },
+      {
+        "id": "sun-44",
+        "name": "[Món Hàn] Mì Tokbokki nấu",
+        "type": "food",
+        "price": 45000,
+        "signature": false,
+        "desc": "Mì Hàn Quốc nấu cùng tokbokki, chả cá, xúc xích và trứng luộc cay ấm.",
+        "photo": "images/sun/dish-sun-mi-tokbokki-nau.jpg"
+      },
+      {
+        "id": "sun-45",
+        "name": "[Món Hàn] Mì Tokbokki trộn",
+        "type": "food",
+        "price": 40000,
+        "signature": false,
+        "desc": "Mì trộn sốt cay ngọt ăn kèm tokbokki, chả cá, xúc xích và trứng.",
+        "photo": "images/sun/dish-sun-mi-tokbokki-tron.jpg"
+      },
+      {
+        "id": "sun-46",
+        "name": "[Món Hàn] Gimbap",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cơm cuộn rong biển đầy đặn nhân rau củ, trứng, xúc xích kèm kim chi.",
+        "photo": "images/sun/dish-sun-gimbap.jpg"
+      },
+      {
+        "id": "sun-47",
+        "name": "[Món Hàn] Chả cá xiên",
+        "type": "food",
+        "price": 30000,
+        "signature": false,
+        "desc": "Chả cá Hàn Quốc xiên que thấm nước dùng nóng hổi.",
+        "photo": "images/sun/dish-sun-cha-ca-xien.jpg"
+      },
+      {
+        "id": "sun-48",
+        "name": "[Món Hàn] Tokbokki chả cá",
+        "type": "food",
+        "price": 30000,
+        "signature": false,
+        "desc": "Bánh gạo tokbokki nấu cùng chả cá Hàn Quốc đậm vị.",
+        "photo": ""
+      },
+      {
+        "id": "sun-49",
+        "name": "[Món Ăn Vặt] Set Chiên",
+        "type": "food",
+        "price": 55000,
+        "signature": true,
+        "desc": "Mẹt đồ chiên tổng hợp: xúc xích, nem chua rán, cá viên, phô mai & gà giòn.",
+        "photo": "images/sun/dish-sun-set-chien.jpg"
+      },
+      {
+        "id": "sun-50",
+        "name": "[Món Ăn Vặt] Khoai Tây Gà Viên",
+        "type": "food",
+        "price": 69000,
+        "signature": false,
+        "desc": "Khoai tây chiên múi cau kết hợp gà viên chiên giòn rụm.",
+        "photo": "images/sun/dish-sun-khoai-tay-ga-vien.jpg"
+      },
+      {
+        "id": "sun-51",
+        "name": "[Món Ăn Vặt] Khoai Tây Tẩm Vị",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "Khoai tây chiên múi cau lắc gia vị thơm bùi.",
+        "photo": "images/sun/dish-sun-khoai-tay-tam-vi.jpg"
+      }
+    ]
+  },
+  {
     "id": "hemm-tea-coffee",
     "name": "Hẻmm Tea & Coffee",
     "category": "Cà phê / Trà",
