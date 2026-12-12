@@ -1,4 +1,4 @@
-const CACHE_NAME = 'so-tay-quan-ngon-v21';
+const CACHE_NAME = 'so-tay-quan-ngon-v22';
 
 const PRECACHE_URLS = [
   './',
@@ -81,6 +81,25 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (url.origin !== self.location.origin) return;
+
+  const isImageAsset =
+    /\.(?:jpg|jpeg|png|webp|gif|svg)$/i.test(url.pathname) ||
+    url.pathname.includes('/images/');
+
+  if (isImageAsset) {
+    event.respondWith(
+      fetch(request.url, { cache: 'no-cache' })
+        .then((response) => {
+          if (response && response.ok && response.type === 'basic') {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request))
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(request).then((cached) => {

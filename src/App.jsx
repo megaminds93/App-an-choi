@@ -214,11 +214,21 @@ export default function App() {
           allowExitRef.current = true;
           setConfirmState(null);
           try {
-            window.history.go(-2);
-          } catch (e) {}
-          try {
             window.close();
           } catch (e) {}
+          try {
+            if (window.history.length > 2) {
+              window.history.go(-2);
+            } else if (window.history.length > 1) {
+              window.history.go(-1);
+            }
+          } catch (e) {}
+          setTimeout(() => {
+            if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
+              allowExitRef.current = false;
+              showToast('Vuốt về màn hình chính để đóng hẳn ứng dụng.');
+            }
+          }, 300);
         },
       });
     };
