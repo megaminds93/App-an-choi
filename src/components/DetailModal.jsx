@@ -33,7 +33,8 @@ export default function DetailModal({
   onDelete,
   readOnlyMode,
 }) {
-  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(onClose);
+  const { panelStyle, handleDragHandlers, surfaceDragHandlers, movedRef } =
+    useSheetDismiss(onClose);
 
   if (!place) return null;
 
@@ -71,8 +72,11 @@ export default function DetailModal({
         style={panelStyle}
         className="bg-white w-full sm:max-w-2xl max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom"
       >
-        <SheetHandle onClose={onClose} dragHandlers={dragHandlers} movedRef={movedRef} />
-        <div {...dragHandlers} className="relative h-44 sm:h-52 shrink-0 bg-stone-200">
+        <SheetHandle onClose={onClose} dragHandlers={handleDragHandlers} movedRef={movedRef} />
+        <div
+          {...surfaceDragHandlers}
+          className="relative h-44 sm:h-52 shrink-0 bg-stone-200 touch-none"
+        >
           <img
             src={coverSrc}
             alt={place.name}
@@ -123,7 +127,7 @@ export default function DetailModal({
           </div>
         </div>
 
-        <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-5">
+        <div className="flex-1 overflow-y-auto overscroll-contain p-4 sm:p-6 space-y-5">
           <div className="bg-stone-50 rounded-2xl p-4 border border-stone-200/80 space-y-3">
             <div className="flex items-start gap-2.5">
               <MapPin className="w-4 h-4 text-terracotta-500 shrink-0 mt-0.5" />

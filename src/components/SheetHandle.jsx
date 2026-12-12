@@ -1,5 +1,7 @@
 import { useCallback, useRef, useState } from 'react';
 
+const INTERACTIVE_SELECTOR = 'button, a, input, select, textarea, label';
+
 export function useSheetDismiss(onClose) {
   const startYRef = useRef(null);
   const startTimeRef = useRef(0);
@@ -15,34 +17,53 @@ export function useSheetDismiss(onClose) {
     setIsDragging(false);
   }, []);
 
-  const onTouchStart = useCallback((e) => {
-    const touch = e.touches?.[0];
-    if (!touch) return;
-    startYRef.current = touch.clientY;
+  const beginTouch = useCallback((clientY) => {
+    startYRef.current = clientY;
     startTimeRef.current = Date.now();
     dragYRef.current = 0;
     movedRef.current = false;
-    setIsDragging(true);
   }, []);
+
+  const onHandleTouchStart = useCallback(
+    (e) => {
+      const touch = e.touches?.[0];
+      if (!touch) return;
+      beginTouch(touch.clientY);
+    },
+    [beginTouch]
+  );
+
+  const onSurfaceTouchStart = useCallback(
+    (e) => {
+      if (e.target?.closest?.(INTERACTIVE_SELECTOR)) {
+        startYRef.current = null;
+        return;
+      }
+      const touch = e.touches?.[0];
+      if (!touch) return;
+      beginTouch(touch.clientY);
+    },
+    [beginTouch]
+  );
 
   const onTouchMove = useCallback((e) => {
     if (startYRef.current === null) return;
     const touch = e.touches?.[0];
     if (!touch) return;
     const delta = touch.clientY - startYRef.current;
-    if (delta > 6) {
-      movedRef.current = true;
-    }
+    if (delta <= 6 && !movedRef.current) return;
+    movedRef.current = true;
     const clamped = Math.max(0, delta);
     dragYRef.current = clamped;
+    setIsDragging(true);
     setDragY(clamped);
   }, []);
 
   const onTouchEnd = useCallback(() => {
     if (startYRef.current === null) return;
     const elapsed = Date.now() - startTimeRef.current;
-    const shouldClose =
-      dragYRef.current >= 70 || (dragYRef.current >= 32 && elapsed <= 250);
+    const pulled = dragYRef.current;
+    const shouldClose = pulled >= 70 || (pulled >= 32 && elapsed <= 250);
     resetDrag();
     if (shouldClose) {
       onClose?.();
@@ -50,19 +71,24 @@ export function useSheetDismiss(onClose) {
   }, [onClose, resetDrag]);
 
   const panelStyle =
-    isDragging || dragY > 0
+    dragY > 0
       ? {
           transform: `translateY(${dragY}px)`,
           transition: isDragging ? 'none' : 'transform 0.2s ease-out',
-          animation: 'none',
         }
       : undefined;
 
   return {
     panelStyle,
     movedRef,
-    dragHandlers: {
-      onTouchStart,
+    handleDragHandlers: {
+      onTouchStart: onHandleTouchStart,
+      onTouchMove,
+      onTouchEnd,
+      onTouchCancel: resetDrag,
+    },
+    surfaceDragHandlers: {
+      onTouchStart: onSurfaceTouchStart,
       onTouchMove,
       onTouchEnd,
       onTouchCancel: resetDrag,

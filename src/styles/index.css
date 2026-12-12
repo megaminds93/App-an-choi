@@ -8,6 +8,11 @@ body {
   overscroll-behavior-y: contain;
 }
 
+.modal-open {
+  overflow: hidden !important;
+  overscroll-behavior: none !important;
+}
+
 body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   background-color: #FAF8F5;

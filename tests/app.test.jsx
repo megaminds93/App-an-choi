@@ -265,6 +265,54 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     expect(screen.queryByRole('button', { name: 'Đóng chi tiết' })).toBeNull();
   });
+
+  it('8. Khóa cuộn nền khi mở modal, bấm X đóng ổn định khi chạm cảm ứng và vuốt Back không thoát app đột ngột', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    expect(await screen.findByText('Hẻmm Tea & Coffee')).toBeInTheDocument();
+    expect(document.body.classList.contains('modal-open')).toBe(false);
+
+    // Open DetailModal and verify body scroll lock + tapping X (with touchStart/touchEnd) closes cleanly
+    await user.click(screen.getByText('Hẻmm Tea & Coffee'));
+    expect(document.body.classList.contains('modal-open')).toBe(true);
+
+    const closeBtn = screen.getByRole('button', { name: 'Đóng chi tiết' });
+    fireEvent.touchStart(closeBtn, { touches: [{ clientY: 80 }] });
+    fireEvent.touchEnd(closeBtn);
+    await user.click(closeBtn);
+
+    expect(screen.queryByRole('button', { name: 'Đóng chi tiết' })).toBeNull();
+    expect(document.body.classList.contains('modal-open')).toBe(false);
+
+    // Open DetailModal -> DishLightboxModal, verify layered Back closes one modal at a time
+    await user.click(screen.getByText('Hẻmm Tea & Coffee'));
+    const detailModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    await user.click(within(detailModal).getByText('[Dừa Xiêm] Sen Xanh'));
+    expect(screen.getByRole('button', { name: 'Đóng chi tiết món' })).toBeInTheDocument();
+
+    act(() => {
+      window.dispatchEvent(new PopStateEvent('popstate'));
+    });
+    expect(screen.queryByRole('button', { name: 'Đóng chi tiết món' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Đóng chi tiết' })).toBeInTheDocument();
+
+    act(() => {
+      window.dispatchEvent(new PopStateEvent('popstate'));
+    });
+    expect(screen.queryByRole('button', { name: 'Đóng chi tiết' })).toBeNull();
+
+    // Swiping Back on Home screen prompts exit confirmation instead of exiting immediately
+    act(() => {
+      window.dispatchEvent(new PopStateEvent('popstate'));
+    });
+    expect(screen.getByText('Thoát ứng dụng?')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Ở lại' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Thoát' })).toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'Ở lại' }));
+    expect(screen.queryByText('Thoát ứng dụng?')).toBeNull();
+  });
 });
 
 describe('RandomPicker component', () => {

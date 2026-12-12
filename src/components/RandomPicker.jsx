@@ -100,7 +100,7 @@ export default function RandomPicker({ isOpen, places, onClose, onViewDetail }) 
     onClose();
   }, [clearSpinTimer, onClose]);
 
-  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(handleClose);
+  const { panelStyle, handleDragHandlers, movedRef } = useSheetDismiss(handleClose);
 
   useEffect(() => {
     if (!isOpen) {
@@ -198,7 +198,7 @@ export default function RandomPicker({ isOpen, places, onClose, onViewDetail }) 
         style={panelStyle}
         className="mobile-sheet-panel bg-white rounded-t-3xl sm:rounded-3xl w-full max-w-lg max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200"
       >
-        <SheetHandle onClose={handleClose} dragHandlers={dragHandlers} movedRef={movedRef} />
+        <SheetHandle onClose={handleClose} dragHandlers={handleDragHandlers} movedRef={movedRef} />
 
         <div className="px-5 py-3.5 sm:py-4 border-b border-stone-100 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -224,7 +224,7 @@ export default function RandomPicker({ isOpen, places, onClose, onViewDetail }) 
           </button>
         </div>
 
-        <div className="p-5 overflow-y-auto space-y-4">
+        <div className="p-5 overflow-y-auto overscroll-contain space-y-4">
           <div className="grid grid-cols-2 gap-2.5">
             <div>
               <label

@@ -30,7 +30,7 @@ export default function PlaceFormModal({ isOpen, editingPlace, onClose, onSave, 
 
   const nameInputRef = useRef(null);
   const addressInputRef = useRef(null);
-  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(onClose);
+  const { panelStyle, handleDragHandlers, movedRef } = useSheetDismiss(onClose);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -179,7 +179,7 @@ export default function PlaceFormModal({ isOpen, editingPlace, onClose, onSave, 
         style={panelStyle}
         className="bg-white w-full sm:max-w-2xl max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom"
       >
-        <SheetHandle onClose={onClose} dragHandlers={dragHandlers} movedRef={movedRef} />
+        <SheetHandle onClose={onClose} dragHandlers={handleDragHandlers} movedRef={movedRef} />
         <div className="px-5 py-4 border-b border-stone-100 flex items-center justify-between shrink-0">
           <h2 className="text-lg font-extrabold text-espresso">
             {editingPlace ? 'Chỉnh sửa quán' : 'Thêm quán mới'}
@@ -194,7 +194,7 @@ export default function PlaceFormModal({ isOpen, editingPlace, onClose, onSave, 
           </button>
         </div>
 
-        <form onSubmit={handleSubmit} className="flex-1 overflow-y-auto p-5 space-y-4">
+        <form onSubmit={handleSubmit} className="flex-1 overflow-y-auto overscroll-contain p-5 space-y-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
             <div className="sm:col-span-2">
               <label htmlFor="inputName" className="block text-xs font-bold text-stone-700 mb-1">

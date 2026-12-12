@@ -3,7 +3,8 @@ import { formatDishPrice } from '../utils/format';
 import SheetHandle, { useSheetDismiss } from './SheetHandle';
 
 export default function DishLightboxModal({ dish, onClose, onQuickAdd }) {
-  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(onClose);
+  const { panelStyle, handleDragHandlers, surfaceDragHandlers, movedRef } =
+    useSheetDismiss(onClose);
 
   if (!dish) return null;
 
@@ -23,10 +24,10 @@ export default function DishLightboxModal({ dish, onClose, onQuickAdd }) {
         style={panelStyle}
         className="bg-white w-full sm:max-w-sm overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom"
       >
-        <SheetHandle onClose={onClose} dragHandlers={dragHandlers} movedRef={movedRef} />
+        <SheetHandle onClose={onClose} dragHandlers={handleDragHandlers} movedRef={movedRef} />
         <div
-          {...dragHandlers}
-          className="relative bg-stone-900/5 max-h-80 w-full flex items-center justify-center overflow-hidden min-h-[160px]"
+          {...surfaceDragHandlers}
+          className="relative bg-stone-900/5 max-h-80 w-full flex items-center justify-center overflow-hidden min-h-[160px] touch-none"
         >
           {dish.photo ? (
             <img

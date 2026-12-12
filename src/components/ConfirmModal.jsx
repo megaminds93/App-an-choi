@@ -19,14 +19,14 @@ export default function ConfirmModal({ confirmState, onCancel, onConfirm }) {
             onClick={onCancel}
             className="px-4 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 text-sm font-semibold transition cursor-pointer"
           >
-            Hủy
+            {confirmState.cancelLabel || 'Hủy'}
           </button>
           <button
             type="button"
             onClick={onConfirm}
             className="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-sm font-semibold transition cursor-pointer"
           >
-            Xác nhận
+            {confirmState.confirmLabel || 'Xác nhận'}
           </button>
         </div>
       </div>

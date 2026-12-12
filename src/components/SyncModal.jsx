@@ -16,7 +16,7 @@ export default function SyncModal({
   onCopyLink,
 }) {
   const [urlInput, setUrlInput] = useState(cloudUrl || '');
-  const { panelStyle, dragHandlers, movedRef } = useSheetDismiss(onClose);
+  const { panelStyle, handleDragHandlers, movedRef } = useSheetDismiss(onClose);
 
   useEffect(() => {
     if (isOpen) {
@@ -64,7 +64,7 @@ export default function SyncModal({
         style={panelStyle}
         className="bg-white w-full sm:max-w-lg max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border border-stone-200 mobile-sheet-panel safe-bottom"
       >
-        <SheetHandle onClose={onClose} dragHandlers={dragHandlers} movedRef={movedRef} />
+        <SheetHandle onClose={onClose} dragHandlers={handleDragHandlers} movedRef={movedRef} />
         <div className="px-5 py-4 border-b border-stone-100 flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2.5">
             <div className="w-8 h-8 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center">
@@ -87,7 +87,7 @@ export default function SyncModal({
           </button>
         </div>
 
-        <div className="p-5 overflow-y-auto space-y-4">
+        <div className="p-5 overflow-y-auto overscroll-contain space-y-4">
           <div className="rounded-2xl p-3.5 border border-stone-200 bg-stone-50 flex items-center justify-between gap-3">
             <div className="min-w-0">
               <p className="text-xs font-bold text-espresso">{statusTitle}</p>

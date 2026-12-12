@@ -134,6 +134,109 @@ export default function App() {
     };
   }, [bookId, cloudUrl, readOnlyMode]);
 
+  const modalLayerCount =
+    (activeDetailId ? 1 : 0) +
+    (activeDish ? 1 : 0) +
+    (isPickerOpen ? 1 : 0) +
+    (isFormOpen ? 1 : 0) +
+    (isSyncOpen ? 1 : 0) +
+    (confirmState ? 1 : 0);
+  const isAnyModalOpen = modalLayerCount > 0;
+
+  const modalStateRef = useRef({});
+  modalStateRef.current = {
+    activeDish,
+    confirmState,
+    isSyncOpen,
+    isFormOpen,
+    isPickerOpen,
+    activeDetailId,
+  };
+  const prevModalCountRef = useRef(0);
+  const allowExitRef = useRef(false);
+
+  // Lock background page scroll while any modal or bottom sheet is open
+  useEffect(() => {
+    document.documentElement.classList.toggle('modal-open', isAnyModalOpen);
+    document.body.classList.toggle('modal-open', isAnyModalOpen);
+    return () => {
+      document.documentElement.classList.remove('modal-open');
+      document.body.classList.remove('modal-open');
+    };
+  }, [isAnyModalOpen]);
+
+  // Seed history guard on mount & handle Android/mobile Back button cleanly
+  useEffect(() => {
+    try {
+      if (window.history.state?.appGuard !== 'home') {
+        window.history.pushState({ appGuard: 'home' }, '', window.location.href);
+      }
+    } catch (e) {}
+
+    const onPopState = () => {
+      if (allowExitRef.current) return;
+      const cur = modalStateRef.current;
+      if (cur.activeDish) {
+        setActiveDish(null);
+        return;
+      }
+      if (cur.confirmState) {
+        setConfirmState(null);
+        return;
+      }
+      if (cur.isSyncOpen) {
+        setIsSyncOpen(false);
+        return;
+      }
+      if (cur.isFormOpen) {
+        setIsFormOpen(false);
+        return;
+      }
+      if (cur.isPickerOpen) {
+        setIsPickerOpen(false);
+        return;
+      }
+      if (cur.activeDetailId) {
+        setActiveDetailId(null);
+        return;
+      }
+
+      try {
+        window.history.pushState({ appGuard: 'home' }, '', window.location.href);
+      } catch (e) {}
+
+      setConfirmState({
+        title: 'Thoát ứng dụng?',
+        message: 'Bạn có chắc muốn thoát khỏi Hôm nay ăn gìiiiiii không?',
+        cancelLabel: 'Ở lại',
+        confirmLabel: 'Thoát',
+        onConfirm: () => {
+          allowExitRef.current = true;
+          setConfirmState(null);
+          try {
+            window.history.go(-2);
+          } catch (e) {}
+          try {
+            window.close();
+          } catch (e) {}
+        },
+      });
+    };
+
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
+  // Push a history entry whenever a new modal layer opens so Back closes it instead of leaving the app
+  useEffect(() => {
+    if (modalLayerCount > prevModalCountRef.current) {
+      try {
+        window.history.pushState({ appGuard: 'modal' }, '', window.location.href);
+      } catch (e) {}
+    }
+    prevModalCountRef.current = modalLayerCount;
+  }, [modalLayerCount]);
+
   // Layered Escape key closes top-most modal
   useEffect(() => {
     const onKeyDown = (e) => {
