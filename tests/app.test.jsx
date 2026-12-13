@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 7 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 8 quán')).toBeInTheDocument();
+    expect(screen.getByText('DETIÉ The Cottage (Dulands)')).toBeInTheDocument();
     expect(screen.getByText('SUN — Tea · Cafe · Cake · Fast food')).toBeInTheDocument();
     expect(screen.getByText('Hẻmm Tea & Coffee')).toBeInTheDocument();
     expect(screen.getByText('LUSH — Matcha and Teahouse')).toBeInTheDocument();
@@ -34,7 +35,7 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     await user.click(screen.getByRole('button', { name: 'Xóa tìm kiếm' }));
     expect(screen.getByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
 
-    await user.type(searchInput, 'trung du');
+    await user.type(searchInput, 'tra sua trung du');
     expect(screen.getByText('Hiển thị 1 quán')).toBeInTheDocument();
     expect(screen.getByText('Layback — Từ vùng trà đặc sản Thái Nguyên')).toBeInTheDocument();
 
@@ -169,6 +170,12 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const myaCover = screen.getByRole('img', { name: 'Bếp MyA — Bò Nướng Phố Cổ' });
     expect(myaCover).toHaveAttribute('src', 'images/bep-mya/cover.jpg');
+
+    await user.click(screen.getByText('DETIÉ The Cottage (Dulands)'));
+    const detieModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(detieModal).getByText('[Hoa quả thanh mát] Nhãn Dừa Bông Tuyết')).toBeInTheDocument();
+    expect(within(detieModal).getAllByText('50.000đ').length).toBeGreaterThan(0);
+    await user.click(within(detieModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     await user.click(screen.getByText('SUN — Tea · Cafe · Cake · Fast food'));
     const sunModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
@@ -345,7 +352,7 @@ describe('RandomPicker component', () => {
       expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
 
       fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
-      expect(screen.getByText('Tìm thấy 7 quán phù hợp')).toBeInTheDocument();
+      expect(screen.getByText('Tìm thấy 8 quán phù hợp')).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
       expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();

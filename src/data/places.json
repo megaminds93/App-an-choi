@@ -1,5 +1,348 @@
 [
   {
+    "id": "detie-the-cottage",
+    "name": "DETIÉ The Cottage (Dulands)",
+    "category": "Cà phê / Trà",
+    "rating": 4.6,
+    "hours": "07:30 – 23:00 (Thứ 2 – CN)",
+    "address": "Số 14 Ngõ 62 Đường Minh Cầu, P. Phan Đình Phùng, TP. Thái Nguyên",
+    "direction": "Hotline: 0385 334 599 • Quán nằm trong ngõ 62 Minh Cầu (tên cũ Dulands The Cottage), không gian sân vườn thoáng đẹp phong cách cottage; có thêm cơ sở DETIÉ Café tại 271 Phan Đình Phùng.",
+    "note": "Fanpage: facebook.com/DulandsCoffee. Món tủ nổi bật (best seller): Nhãn Dừa Bông Tuyết, Xoài Bưởi Sago, Nhài Sữa Kem Dẻ Cười, Trà Sữa Shan Tuyết Kem Cheese, Trà Sữa Kem Bánh Biscoff, Matcha Kem Dẻ Cười, Trà Nho Quảng Đông & Trà Ngọc Lựu. Topping: Trân châu/Thạch dừa 8k; Kem cheese/trứng/tươi/dẻ cười 10k.",
+    "coverId": "cafe",
+    "customCover": "",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=DETIE+The+Cottage+14+Ngo+62+Minh+Cau+Thai+Nguyen",
+    "favorite": true,
+    "createdAt": 1796600010000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "dt-1",
+        "name": "[Hoa quả thanh mát] Nhãn Dừa Bông Tuyết",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Best Seller (3 trái tim): Nhãn giòn ngọt thanh kết hợp cốt dừa bông tuyết béo mát.",
+        "photo": ""
+      },
+      {
+        "id": "dt-2",
+        "name": "[Hoa quả thanh mát] Xoài Bưởi Sago",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Xoài chín thơm ngọt, tép bưởi mọng nước cùng hạt sago dẻo mịn mát lạnh.",
+        "photo": ""
+      },
+      {
+        "id": "dt-3",
+        "name": "[Hoa quả thanh mát] Xoài Sữa Dừa Hương Nhài",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Xoài tươi hòa quyện sữa dừa béo dịu và hương trà nhài thanh mát.",
+        "photo": ""
+      },
+      {
+        "id": "dt-4",
+        "name": "[Trà sữa pha máy] Nhài Sữa 7 Tầng Hương (Trân châu sợi)",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà nhài pha máy đậm hương kết hợp sữa ngậy và trân châu sợi giòn dai.",
+        "photo": ""
+      },
+      {
+        "id": "dt-5",
+        "name": "[Trà sữa pha máy] Nhài Sữa Khoai Môn Kem Trứng (Trân châu sợi)",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Nhài sữa bùi vị khoai môn, phủ lớp kem trứng béo mịn kèm trân châu sợi.",
+        "photo": ""
+      },
+      {
+        "id": "dt-6",
+        "name": "[Trà sữa pha máy] Nhài Sữa Kem Dẻ Cười (Trân châu sợi)",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Trà nhài sữa thơm dịu phủ kem hạt dẻ cười béo bùi đặc trưng, kèm trân châu sợi.",
+        "photo": ""
+      },
+      {
+        "id": "dt-7",
+        "name": "[Trà sữa pha máy] Trà Sữa Shan Tuyết Mật (Trân châu đen)",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà Shan Tuyết pha máy đậm vị ngọt thanh hương mật, kèm trân châu đen.",
+        "photo": ""
+      },
+      {
+        "id": "dt-8",
+        "name": "[Trà sữa pha máy] Trà Sữa Shan Tuyết Kem Cheese (Trân châu đen)",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà sữa Shan Tuyết đậm trà phủ lớp kem cheese mặn béo, kèm trân châu đen.",
+        "photo": ""
+      },
+      {
+        "id": "dt-9",
+        "name": "[Trà sữa pha máy] Trà Sữa Kem Bánh Biscoff (Trân châu đen)",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Trà sữa pha máy kết hợp kem bánh quy caramel Biscoff thơm ngậy và trân châu đen.",
+        "photo": ""
+      },
+      {
+        "id": "dt-10",
+        "name": "[Trà sữa pha máy] Hồng Trà Sữa Mật (Trân châu đen)",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Hồng trà sữa pha máy thơm dịu vị mật, đi kèm trân châu đen dẻo mềm.",
+        "photo": ""
+      },
+      {
+        "id": "dt-11",
+        "name": "[Trà sữa pha máy] Trà Sữa Kem Trứng Dừa Nướng (Trân châu đen)",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà sữa đậm vị phủ kem trứng béo thơm rắc dừa nướng giòn, kèm trân châu đen.",
+        "photo": ""
+      },
+      {
+        "id": "dt-12",
+        "name": "[Matcha] Matcha Latte (Sữa tươi / Sữa hạt)",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Matcha đậm vị kết hợp tùy chọn sữa tươi hoặc sữa hạt thanh béo.",
+        "photo": ""
+      },
+      {
+        "id": "dt-13",
+        "name": "[Matcha] Matcha Latte Xoài",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Matcha hòa quyện lớp sốt xoài chín ngọt thơm và sữa mịn.",
+        "photo": ""
+      },
+      {
+        "id": "dt-14",
+        "name": "[Matcha] Matcha Kem Dẻ Cười",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Matcha Nhật đậm đà phủ lớp kem hạt dẻ cười béo bùi hấp dẫn.",
+        "photo": ""
+      },
+      {
+        "id": "dt-15",
+        "name": "[Trà hoa quả] Trà Ngọc Lựu Thạch Dừa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà lựu đỏ thanh mát kết hợp thạch dừa giòn sần sật.",
+        "photo": ""
+      },
+      {
+        "id": "dt-16",
+        "name": "[Trà hoa quả] Trà Ngọc Lựu Chanh Thơm",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà lựu đỏ tươi mát điểm vị chua thơm dịu nhẹ của chanh tươi.",
+        "photo": ""
+      },
+      {
+        "id": "dt-17",
+        "name": "[Trà hoa quả] Trà Ngọc Lựu Kem Cheese",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà lựu đỏ thanh ngọt cân bằng cùng lớp kem cheese mặn ngậy.",
+        "photo": ""
+      },
+      {
+        "id": "dt-18",
+        "name": "[Trà hoa quả] Trà Nho Quảng Đông",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà nho tươi ngọt thanh kiểu Quảng Đông, giải nhiệt mát lạnh.",
+        "photo": ""
+      },
+      {
+        "id": "dt-19",
+        "name": "[Trà hoa quả] Trà Nho Mãng Cầu",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Kết hợp độc đáo giữa nho tươi ngọt dịu và mãng cầu chua thanh.",
+        "photo": ""
+      },
+      {
+        "id": "dt-20",
+        "name": "[Trà hoa quả] Trà Nho Đá Xay",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Nho tươi xay đá mịn mát lạnh, giữ trọn vị trái cây đậm đà.",
+        "photo": ""
+      },
+      {
+        "id": "dt-21",
+        "name": "[Trà hoa quả] Trà Nho Kem Cheese",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà nho tươi mát phủ lớp kem phô mai sánh mịn béo mặn.",
+        "photo": ""
+      },
+      {
+        "id": "dt-22",
+        "name": "[Trà hoa quả] Trà Mãng Cầu",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ủ tươi kết hợp mãng cầu xiêm chua ngọt thanh mát.",
+        "photo": ""
+      },
+      {
+        "id": "dt-23",
+        "name": "[Trà hoa quả] Hồng Trà Kem Cheese",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Hồng trà đậm hương phủ lớp kem cheese mặn béo mịn màng.",
+        "photo": ""
+      },
+      {
+        "id": "dt-24",
+        "name": "[Đá xay] Chanh Tuyết",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Chanh tươi đá xay mịn mát lạnh, chua ngọt sảng khoái.",
+        "photo": ""
+      },
+      {
+        "id": "dt-25",
+        "name": "[Đá xay] Matcha Đá Xay",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Matcha xay đá mịn đậm đà phủ lớp kem tươi béo nhẹ.",
+        "photo": ""
+      },
+      {
+        "id": "dt-26",
+        "name": "[Đá xay] Choco Cookie",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Socola đá xay quyện vụn bánh cookie giòn thơm và kem tươi.",
+        "photo": ""
+      },
+      {
+        "id": "dt-27",
+        "name": "[Đá xay] Xoài Kem Cheese",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Xoài chín đá xay ngọt thơm phủ lớp kem cheese mặn béo.",
+        "photo": ""
+      },
+      {
+        "id": "dt-28",
+        "name": "[Nước ép] Nước Ép Dưa Hấu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Nước ép dưa hấu tươi nguyên chất mát ngọt tự nhiên.",
+        "photo": ""
+      },
+      {
+        "id": "dt-29",
+        "name": "[Nước ép] Nước Ép Cam",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Nước cam vắt tươi nguyên chất giàu vitamin C.",
+        "photo": ""
+      },
+      {
+        "id": "dt-30",
+        "name": "[Cacao] Cacao Kem Cheese",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cacao đậm vị hơi đắng nhẹ hòa cùng lớp kem cheese béo mặn.",
+        "photo": ""
+      },
+      {
+        "id": "dt-31",
+        "name": "[Cacao] Cacao Kem Trứng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cacao thơm ngậy phủ lớp kem trứng sánh mịn hấp dẫn.",
+        "photo": ""
+      },
+      {
+        "id": "dt-32",
+        "name": "[Cà phê] Cà Phê Đen",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Cà phê đen nguyên chất đậm đà tỉnh táo.",
+        "photo": ""
+      },
+      {
+        "id": "dt-33",
+        "name": "[Cà phê] Cà Phê Nâu",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Cà phê pha sữa đặc béo ngọt cân bằng.",
+        "photo": ""
+      },
+      {
+        "id": "dt-34",
+        "name": "[Cà phê] Cà Phê Bạc Xỉu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Nhiều sữa thơm béo điểm chút hương cà phê nhẹ nhàng.",
+        "photo": ""
+      },
+      {
+        "id": "dt-35",
+        "name": "[Topping] Trân châu đen / trắng / sợi / Thạch dừa",
+        "type": "drink",
+        "price": 8000,
+        "signature": false,
+        "desc": "Gọi thêm topping 8.000đ: Trân châu đen, trân châu trắng, trân châu sợi hoặc thạch dừa.",
+        "photo": ""
+      },
+      {
+        "id": "dt-36",
+        "name": "[Topping] Kem cheese / Kem trứng / Kem tươi / Kem dẻ cười",
+        "type": "drink",
+        "price": 10000,
+        "signature": false,
+        "desc": "Gọi thêm lớp kem 10.000đ: Kem cheese, kem trứng, kem tươi hoặc kem dẻ cười.",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "sun-tea-cafe-cake",
     "name": "SUN — Tea · Cafe · Cake · Fast food",
     "category": "Cà phê / Trà",
