@@ -9,12 +9,12 @@
     "direction": "Hotline: 0385 334 599 • Quán nằm trong ngõ 62 Minh Cầu (tên cũ Dulands The Cottage), không gian sân vườn thoáng đẹp phong cách cottage; có thêm cơ sở DETIÉ Café tại 271 Phan Đình Phùng.",
     "note": "Fanpage: facebook.com/DulandsCoffee. Món tủ nổi bật (best seller): Nhãn Dừa Bông Tuyết, Xoài Bưởi Sago, Nhài Sữa Kem Dẻ Cười, Trà Sữa Shan Tuyết Kem Cheese, Trà Sữa Kem Bánh Biscoff, Matcha Kem Dẻ Cười, Trà Nho Quảng Đông & Trà Ngọc Lựu. Topping: Trân châu/Thạch dừa 8k; Kem cheese/trứng/tươi/dẻ cười 10k.",
     "coverId": "cafe",
-    "customCover": "",
+    "customCover": "images/detie/cover.jpg",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=DETIE+The+Cottage+14+Ngo+62+Minh+Cau+Thai+Nguyen",
     "favorite": true,
     "createdAt": 1796600010000,
     "isUserSeed": true,
-    "dataVersion": 1,
+    "dataVersion": 2,
     "menu": [
       {
         "id": "dt-1",
@@ -23,7 +23,7 @@
         "price": 50000,
         "signature": true,
         "desc": "Best Seller (3 trái tim): Nhãn giòn ngọt thanh kết hợp cốt dừa bông tuyết béo mát.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-1.jpg"
       },
       {
         "id": "dt-2",
@@ -149,7 +149,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Trà lựu đỏ thanh mát kết hợp thạch dừa giòn sần sật.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-15.jpg"
       },
       {
         "id": "dt-16",
