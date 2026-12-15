@@ -14,7 +14,7 @@
     "favorite": true,
     "createdAt": 1796600010000,
     "isUserSeed": true,
-    "dataVersion": 3,
+    "dataVersion": 4,
     "menu": [
       {
         "id": "dt-1",
@@ -176,7 +176,7 @@
         "price": 45000,
         "signature": true,
         "desc": "Trà nho tươi ngọt thanh kiểu Quảng Đông, giải nhiệt mát lạnh.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-18.jpg"
       },
       {
         "id": "dt-19",
@@ -212,7 +212,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Trà ủ tươi kết hợp mãng cầu xiêm chua ngọt thanh mát.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-22.jpg"
       },
       {
         "id": "dt-23",
@@ -221,7 +221,7 @@
         "price": 40000,
         "signature": false,
         "desc": "Hồng trà đậm hương phủ lớp kem cheese mặn béo mịn màng.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-23.jpg"
       },
       {
         "id": "dt-24",
@@ -230,7 +230,7 @@
         "price": 40000,
         "signature": false,
         "desc": "Chanh tươi đá xay mịn mát lạnh, chua ngọt sảng khoái.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-24.jpg"
       },
       {
         "id": "dt-25",
@@ -239,7 +239,7 @@
         "price": 55000,
         "signature": false,
         "desc": "Matcha xay đá mịn đậm đà phủ lớp kem tươi béo nhẹ.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-25.jpg"
       },
       {
         "id": "dt-26",
@@ -248,7 +248,7 @@
         "price": 55000,
         "signature": true,
         "desc": "Socola đá xay quyện vụn bánh cookie giòn thơm và kem tươi.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-26.jpg"
       },
       {
         "id": "dt-27",
@@ -257,7 +257,7 @@
         "price": 55000,
         "signature": true,
         "desc": "Xoài chín đá xay ngọt thơm phủ lớp kem cheese mặn béo.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-27.jpg"
       },
       {
         "id": "dt-28",
@@ -266,7 +266,7 @@
         "price": 40000,
         "signature": false,
         "desc": "Nước ép dưa hấu tươi nguyên chất mát ngọt tự nhiên.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-28.jpg"
       },
       {
         "id": "dt-29",
@@ -275,7 +275,7 @@
         "price": 40000,
         "signature": false,
         "desc": "Nước cam vắt tươi nguyên chất giàu vitamin C.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-29.jpg"
       },
       {
         "id": "dt-30",
@@ -284,7 +284,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Cacao đậm vị hơi đắng nhẹ hòa cùng lớp kem cheese béo mặn.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-30.jpg"
       },
       {
         "id": "dt-31",
@@ -293,7 +293,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Cacao thơm ngậy phủ lớp kem trứng sánh mịn hấp dẫn.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-31.jpg"
       },
       {
         "id": "dt-32",
@@ -302,7 +302,7 @@
         "price": 30000,
         "signature": false,
         "desc": "Cà phê đen nguyên chất đậm đà tỉnh táo.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-32.jpg"
       },
       {
         "id": "dt-33",
@@ -311,7 +311,7 @@
         "price": 30000,
         "signature": false,
         "desc": "Cà phê pha sữa đặc béo ngọt cân bằng.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-33.jpg"
       },
       {
         "id": "dt-34",
@@ -320,7 +320,7 @@
         "price": 35000,
         "signature": false,
         "desc": "Nhiều sữa thơm béo điểm chút hương cà phê nhẹ nhàng.",
-        "photo": ""
+        "photo": "images/detie/dish-dt-34.jpg"
       },
       {
         "id": "dt-35",
