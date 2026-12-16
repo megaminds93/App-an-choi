@@ -1,5 +1,438 @@
 [
   {
+    "id": "juicy-signature",
+    "name": "Juicy Signature",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "",
+    "address": "111 Bắc Sơn",
+    "direction": "Hotline: 096 6212600",
+    "note": "Hai giá = M / L, một giá = L (đơn vị nghìn đồng), đồ uống chưa bao gồm topping. Lượng đường / đá: Ít đường/đá, Đường/đá tối thiểu, Không đường/đá.",
+    "coverId": "cafe",
+    "customCover": "images/juicy/cover.jpg",
+    "mapsUrl": "",
+    "favorite": false,
+    "createdAt": 1796600012000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "js-1",
+        "name": "[Signature Thủ Công] Ôlong Sen Cốm Dẻo",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Trà gạo rang, mochi cốm, kem cốm (Size L 55k).",
+        "photo": "images/juicy/dish-js-1.jpg"
+      },
+      {
+        "id": "js-2",
+        "name": "[Signature Thủ Công] Thanh Nhài Cốm Dẻo",
+        "type": "drink",
+        "price": 60000,
+        "signature": true,
+        "desc": "Trà nhài, mochi cốm, kem cốm (Size L 60k).",
+        "photo": "images/juicy/dish-js-2.jpg"
+      },
+      {
+        "id": "js-3",
+        "name": "[Signature Thủ Công] Thanh Nhài Khoai Môn",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà nhài, sốt khoai môn tươi, trân châu khoai môn (Size M 50k / Size L 65k).",
+        "photo": "images/juicy/dish-js-3.jpg"
+      },
+      {
+        "id": "js-4",
+        "name": "[Signature Thủ Công] Sữa Dừa Khoai Môn",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Sữa dừa, sốt khoai môn tươi, trân châu khoai môn (Size M 55k / Size L 70k).",
+        "photo": "images/juicy/dish-js-4.jpg"
+      },
+      {
+        "id": "js-5",
+        "name": "[Signature Thủ Công] Nama Chocolate Hạt Phỉ",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Trà sữa chocolate, kem tiramisu (Size L 55k).",
+        "photo": "images/juicy/dish-js-5.jpg"
+      },
+      {
+        "id": "js-6",
+        "name": "[Signature Thủ Công] Caramel Coffee Tiramisu",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Trà sữa caramel, cafe, kem tiramisu (Size L 55k).",
+        "photo": "images/juicy/dish-js-6.jpg"
+      },
+      {
+        "id": "js-7",
+        "name": "[Trà Sữa Nguyên Bản] Hồng Trà Sữa Shan Mật",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Đậm trà • Size M 35k / Size L 45k.",
+        "photo": "images/juicy/dish-js-7.jpg"
+      },
+      {
+        "id": "js-8",
+        "name": "[Trà Sữa Nguyên Bản] Ôlong Sen Gạo Rang",
+        "type": "drink",
+        "price": 38000,
+        "signature": false,
+        "desc": "Đậm trà • Size M 38k / Size L 48k.",
+        "photo": "images/juicy/dish-js-8.jpg"
+      },
+      {
+        "id": "js-9",
+        "name": "[Trà Sữa Nguyên Bản] Ôlong Sữa Phong Lan",
+        "type": "drink",
+        "price": 38000,
+        "signature": false,
+        "desc": "Đậm trà • Size M 38k / Size L 48k.",
+        "photo": "images/juicy/dish-js-9.jpg"
+      },
+      {
+        "id": "js-10",
+        "name": "[Trà Sữa Nguyên Bản] Ôlong Nhài Sữa",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Đậm trà • Size M 35k / Size L 45k.",
+        "photo": "images/juicy/dish-js-10.jpg"
+      },
+      {
+        "id": "js-11",
+        "name": "[Trà Sữa Nguyên Bản] Ôlong Nếp Thơm",
+        "type": "drink",
+        "price": 38000,
+        "signature": true,
+        "desc": "Đậm trà • Size M 38k / Size L 48k.",
+        "photo": "images/juicy/dish-js-11.jpg"
+      },
+      {
+        "id": "js-12",
+        "name": "[Trà Sữa Nguyên Bản] Hồng Trà Sữa Sen Vàng",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Đậm trà • Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-12.jpg"
+      },
+      {
+        "id": "js-13",
+        "name": "[Trà Sữa Nguyên Bản] Latte Bạch Lan Sữa",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Thanh trà • Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-13.jpg"
+      },
+      {
+        "id": "js-14",
+        "name": "[Trà Sữa Nguyên Bản] Latte Dành Dành",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Thanh trà • Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-14.jpg"
+      },
+      {
+        "id": "js-15",
+        "name": "[Trà Sữa Nguyên Bản] Latte Nhãn Nhãn",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Thanh trà • Size M 45k / Size L 55k.",
+        "photo": "images/juicy/dish-js-15.jpg"
+      },
+      {
+        "id": "js-16",
+        "name": "[Đá Xay - No Caffein] Xoài Đá Xay Kem Phô Mai",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "No caffein • Size M 45k / Size L 57k.",
+        "photo": "images/juicy/dish-js-16.jpg"
+      },
+      {
+        "id": "js-17",
+        "name": "[Đá Xay - No Caffein] Nho Đen Bồng Bềnh",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "No caffein • Size M 50k / Size L 60k.",
+        "photo": "images/juicy/dish-js-17.jpg"
+      },
+      {
+        "id": "js-18",
+        "name": "[Đá Xay - No Caffein] Nho Xanh Bồng Bềnh",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "No caffein • Size M 50k / Size L 60k.",
+        "photo": "images/juicy/dish-js-18.jpg"
+      },
+      {
+        "id": "js-19",
+        "name": "[Sữa Tươi] Sữa Tươi TCDD Kem Trứng",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-19.jpg"
+      },
+      {
+        "id": "js-20",
+        "name": "[Sữa Tươi] Sữa Tươi TCDD Khoai Lang Tím Kem Trứng",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-20.jpg"
+      },
+      {
+        "id": "js-21",
+        "name": "[Trà Hoa Quả] Trà Lài Đác Thơm",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-21.jpg"
+      },
+      {
+        "id": "js-22",
+        "name": "[Trà Hoa Quả] Trà Hoa Quả Nhiệt Đới",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-22.jpg"
+      },
+      {
+        "id": "js-23",
+        "name": "[Trà Hoa Quả] Trà Cóc Đác Thơm",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-23.jpg"
+      },
+      {
+        "id": "js-24",
+        "name": "[Trà Hoa Quả] Trà Xoài Chanh Vàng",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-24.jpg"
+      },
+      {
+        "id": "js-25",
+        "name": "[Trà Hoa Quả] Trà Nho Xanh Sữa",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-25.jpg"
+      },
+      {
+        "id": "js-26",
+        "name": "[Trà Hoa Quả] Mãng Cầu Dâu Tằm",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size L 50k.",
+        "photo": "images/juicy/dish-js-26.jpg"
+      },
+      {
+        "id": "js-27",
+        "name": "[Trà Hoa Quả] Mãng Cầu Cóc Nhài",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size L 50k.",
+        "photo": "images/juicy/dish-js-27.jpg"
+      },
+      {
+        "id": "js-28",
+        "name": "[Trà Hoa Quả] Ôlong Mãng Cầu Đak Lak",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Size L 50k.",
+        "photo": "images/juicy/dish-js-28.jpg"
+      },
+      {
+        "id": "js-29",
+        "name": "[Chanh Thơm Quảng Đông] Nho Xanh Chanh Thơm",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Size L 50k.",
+        "photo": "images/juicy/dish-js-29.jpg"
+      },
+      {
+        "id": "js-30",
+        "name": "[Chanh Thơm Quảng Đông] Trà Lựu Đỏ Chanh Thơm",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Size L 50k.",
+        "photo": "images/juicy/dish-js-30.jpg"
+      },
+      {
+        "id": "js-31",
+        "name": "[Chanh Thơm Quảng Đông] Mãng Cầu Chanh Thơm",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size L 50k.",
+        "photo": "images/juicy/dish-js-31.jpg"
+      },
+      {
+        "id": "js-32",
+        "name": "[Chanh Thơm Quảng Đông] Ổi Hồng Chanh Thơm",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Size L 50k.",
+        "photo": "images/juicy/dish-js-32.jpg"
+      },
+      {
+        "id": "js-33",
+        "name": "[Chanh Thơm Quảng Đông] Dâu Tằm Chanh Thơm",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size L 50k.",
+        "photo": "images/juicy/dish-js-33.jpg"
+      },
+      {
+        "id": "js-34",
+        "name": "[Trà Sữa Kem Phủ] Trà Sữa Kem Dừa Nướng",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-34.jpg"
+      },
+      {
+        "id": "js-35",
+        "name": "[Trà Sữa Kem Phủ] Trà Sữa Than Tre Kem Trứng",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-35.jpg"
+      },
+      {
+        "id": "js-36",
+        "name": "[Trà Sữa Kem Phủ] Ôlong Sen Kem Cheese",
+        "type": "drink",
+        "price": 42000,
+        "signature": true,
+        "desc": "Size M 42k / Size L 52k.",
+        "photo": "images/juicy/dish-js-36.jpg"
+      },
+      {
+        "id": "js-37",
+        "name": "[Trà Sữa Kem Phủ] Hồng Trà Sữa Kem Biscoff",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Size M 50k / Size L 62k.",
+        "photo": "images/juicy/dish-js-37.jpg"
+      },
+      {
+        "id": "js-38",
+        "name": "[Trà Sữa Kem Phủ] Khoai Lang Tím Kem Trứng",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-38.jpg"
+      },
+      {
+        "id": "js-39",
+        "name": "[Trà Sữa Kem Phủ] Trà Sữa Kem Trứng Nướng",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size M 40k / Size L 50k.",
+        "photo": "images/juicy/dish-js-39.jpg"
+      },
+      {
+        "id": "js-40",
+        "name": "[Trà Sữa Kem Phủ] Ôlong Sen Lá Nếp",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "Size M 42k / Size L 52k.",
+        "photo": "images/juicy/dish-js-40.jpg"
+      },
+      {
+        "id": "js-41",
+        "name": "[Trà Sữa Kem Phủ] Ôlong Chuối Caramel",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Size M 50k / Size L 62k.",
+        "photo": "images/juicy/dish-js-41.jpg"
+      },
+      {
+        "id": "js-42",
+        "name": "[Topping] Thạch Dừa Giòn",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Topping gọi thêm (8k).",
+        "photo": ""
+      },
+      {
+        "id": "js-43",
+        "name": "[Topping] Trân Châu Trắng / Đen / Hoàng Kim",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "js-44",
+        "name": "[Topping] Hạt Sen Tươi / Hạt Đác Rim",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      },
+      {
+        "id": "js-45",
+        "name": "[Topping] Kem Trứng",
+        "type": "food",
+        "price": 12000,
+        "signature": false,
+        "desc": "Topping gọi thêm (12k).",
+        "photo": ""
+      },
+      {
+        "id": "js-46",
+        "name": "[Topping] Kem Phô Mai Tươi",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "aimee-matcha-and-tea",
     "name": "Aimee — Matcha & Tea",
     "category": "Cà phê / Trà",

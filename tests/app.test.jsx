@@ -146,7 +146,7 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     expect(screen.queryByText('Quán Test Đã Sửa')).not.toBeInTheDocument();
   });
 
-  it('5. Hiển thị các quán Thái Nguyên mới thêm (SUN, Hẻmm, LUSH, Phê La, Bếp MyA, November, Layback) kèm ảnh bìa tối ưu và thực đơn đầy đủ', async () => {
+  it('5. Hiển thị các quán Thái Nguyên mới thêm (Juicy Signature, SUN, Hẻmm, LUSH, Phê La, Bếp MyA, November, Layback) kèm ảnh bìa tối ưu và thực đơn đầy đủ', async () => {
     const user = userEvent.setup();
     render(<App />);
 
@@ -171,6 +171,22 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const myaCover = screen.getByRole('img', { name: 'Bếp MyA — Bò Nướng Phố Cổ' });
     expect(myaCover).toHaveAttribute('src', 'images/bep-mya/cover.jpg');
+
+    const juicyCover = screen.getByRole('img', { name: 'Juicy Signature' });
+    expect(juicyCover).toHaveAttribute('src', 'images/juicy/cover.jpg');
+
+    await user.click(screen.getByText('Juicy Signature'));
+    const juicyModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(juicyModal).getByText('111 Bắc Sơn')).toBeInTheDocument();
+    expect(within(juicyModal).getByText('Hotline: 096 6212600')).toBeInTheDocument();
+    expect(within(juicyModal).getByText('Chưa cập nhật giờ mở cửa')).toBeInTheDocument();
+    expect(
+      within(juicyModal).getByText('[Signature Thủ Công] Ôlong Sen Cốm Dẻo')
+    ).toBeInTheDocument();
+    expect(within(juicyModal).getByText('[Topping] Thạch Dừa Giòn')).toBeInTheDocument();
+    expect(within(juicyModal).getAllByText('55.000đ').length).toBeGreaterThan(0);
+    expect(within(juicyModal).getByText('8.000đ')).toBeInTheDocument();
+    await user.click(within(juicyModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     await user.click(screen.getByText('Aimee — Matcha & Tea'));
     const aimeeModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');

@@ -237,7 +237,7 @@ describe('filterAndSortPlaces', () => {
     expect(byFav[0].rating).toBe(4.8);
 
     const byNewest = filterAndSortPlaces(seedPlaces, { sort: 'newest' });
-    expect(byNewest).toHaveLength(10);
-    expect(byNewest[0].id).toBe('aimee-matcha-and-tea');
+    expect(byNewest).toHaveLength(11);
+    expect(byNewest[0].id).toBe('juicy-signature');
   });
 });
