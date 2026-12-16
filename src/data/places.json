@@ -1,5 +1,447 @@
 [
   {
+    "id": "aimee-matcha-and-tea",
+    "name": "Aimee — Matcha & Tea",
+    "category": "Cà phê / Trà",
+    "rating": 4.6,
+    "hours": "07:30 – 23:00 (Thứ 2 – CN)",
+    "address": "139 Phố Đồng Quang 2, P. Đồng Quang, TP. Thái Nguyên",
+    "direction": "Fanpage: facebook.com/20AImee.coffee • Quán nằm trên Phố Đồng Quang 2, phục vụ Matcha & Houjicha, Trà sữa Olong, Trà hoa quả, Cafe pha máy/ủ lạnh, đồ uống không caffeine và bánh ngọt.",
+    "note": "To love and be loved. Nhóm Matcha & Houjicha tùy chọn Sữa bò / Sữa hạt / Half & half. Món nổi bật: Matcha Cold Whisk Premium, Matcha Kinako, Matcha Yokohama, Matcha Miso Caramel, Cafe Dừa Kem Caramel, Cafe Muối, Hồng Trà Shan Tuyết Kem Cheese, Bơ Bơ Dừa Dừa, Coldbrew Dứa Khói & Burnt Cheesecake. Topping: Trân châu đen/trắng/olong 10k; Trân châu bánh bò / matcha phô mai 12k.",
+    "coverId": "cafe",
+    "customCover": "images/aimee/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aimee+Matcha+Tea+139+Dong+Quang+2+Thai+Nguyen",
+    "favorite": true,
+    "createdAt": 1796600011000,
+    "isUserSeed": true,
+    "dataVersion": 7,
+    "menu": [
+      {
+        "id": "am-1",
+        "name": "[Matcha & Houjicha] Matcha Cold Whisk Premium",
+        "type": "drink",
+        "price": 60000,
+        "signature": true,
+        "desc": "Matcha cao cấp đánh lạnh nguyên bản, đậm vị umami thanh mượt (chọn Sữa bò / Sữa hạt / Half & half).",
+        "photo": "images/aimee/dish-am-1.jpg"
+      },
+      {
+        "id": "am-2",
+        "name": "[Matcha & Houjicha] Matcha Kinako",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Matcha kết hợp bột đậu nành rang Kinako thơm bùi kiểu Nhật.",
+        "photo": "images/aimee/dish-am-2.jpg"
+      },
+      {
+        "id": "am-3",
+        "name": "[Matcha & Houjicha] Matcha Yokohama",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Matcha đậm vị ăn kèm viên kem matcha mát lạnh béo mịn.",
+        "photo": "images/aimee/dish-am-3.jpg"
+      },
+      {
+        "id": "am-4",
+        "name": "[Matcha & Houjicha] Matcha Miso Caramel",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Hòa quyện độc đáo giữa matcha thanh đắng và sốt miso caramel mặn ngọt.",
+        "photo": "images/aimee/dish-am-4.jpg"
+      },
+      {
+        "id": "am-5",
+        "name": "[Matcha & Houjicha] Matcha Latte",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Matcha đậm đà kết hợp sữa bò, sữa hạt hoặc half & half.",
+        "photo": "images/aimee/dish-am-5.jpg"
+      },
+      {
+        "id": "am-6",
+        "name": "[Matcha & Houjicha] Matcha Coconut",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Matcha đánh lạnh kết hợp nước dừa tươi thanh mát.",
+        "photo": "images/aimee/dish-am-6.jpg"
+      },
+      {
+        "id": "am-7",
+        "name": "[Matcha & Houjicha] Matcha Oreo",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Matcha béo mịn phủ vụn bánh quy Oreo giòn thơm.",
+        "photo": "images/aimee/dish-am-7.jpg"
+      },
+      {
+        "id": "am-8",
+        "name": "[Matcha & Houjicha] Houjicha Latte",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà xanh rang Houjicha thơm khói dịu nhẹ kết hợp sữa tươi.",
+        "photo": "images/aimee/dish-am-8.jpg"
+      },
+      {
+        "id": "am-9",
+        "name": "[Matcha & Houjicha] Houjicha Kem Muối",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Houjicha rang thơm phủ lớp kem muối mặn béo cân bằng.",
+        "photo": "images/aimee/dish-am-9.jpg"
+      },
+      {
+        "id": "am-10",
+        "name": "[Cafe pha máy] Cafe Dừa Kem Caramel",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Coconut caramel cream coffee — cà phê pha máy quyện cốt dừa và kem caramel thơm ngậy.",
+        "photo": "images/aimee/dish-am-10.jpg"
+      },
+      {
+        "id": "am-11",
+        "name": "[Cafe pha máy] Americano",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Espresso pha loãng thanh nhẹ, tỉnh táo.",
+        "photo": "images/aimee/dish-am-11.jpg"
+      },
+      {
+        "id": "am-12",
+        "name": "[Cafe pha máy] Espresso",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Cà phê chiết xuất máy đậm đặc nguyên chất.",
+        "photo": "images/aimee/dish-am-12.jpg"
+      },
+      {
+        "id": "am-13",
+        "name": "[Cafe pha máy] Nâu Pha Máy",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Cà phê pha máy kết hợp sữa đặc béo ngọt đậm vị.",
+        "photo": "images/aimee/dish-am-13.jpg"
+      },
+      {
+        "id": "am-14",
+        "name": "[Cafe phin] Cafe Muối",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Salt cream coffee — cà phê phin đậm đà phủ lớp kem muối mặn béo.",
+        "photo": "images/aimee/dish-am-14.jpg"
+      },
+      {
+        "id": "am-15",
+        "name": "[Cafe phin] Cafe Đen",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Cà phê phin truyền thống đậm vị nguyên bản.",
+        "photo": "images/aimee/dish-am-15.jpg"
+      },
+      {
+        "id": "am-16",
+        "name": "[Cafe phin] Cafe Nâu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Cà phê phin pha sữa đặc thơm béo.",
+        "photo": "images/aimee/dish-am-16.jpg"
+      },
+      {
+        "id": "am-17",
+        "name": "[Cafe phin] Bạc Xỉu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Nhiều sữa thơm ngọt điểm chút cà phê phin dịu nhẹ.",
+        "photo": "images/aimee/dish-am-17.jpg"
+      },
+      {
+        "id": "am-18",
+        "name": "[Cacao] Cacao Kem Phô Mai",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Cocoa cream cheese — cacao đậm vị phủ lớp kem phô mai mặn béo.",
+        "photo": "images/aimee/dish-am-18.jpg"
+      },
+      {
+        "id": "am-19",
+        "name": "[Cacao] Cacao Latte",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Cacao nguyên chất hòa quyện sữa tươi mịn mượt.",
+        "photo": "images/aimee/dish-am-19.jpg"
+      },
+      {
+        "id": "am-20",
+        "name": "[Bánh] Burnt Cheesecake",
+        "type": "food",
+        "price": 45000,
+        "signature": true,
+        "desc": "Bánh phô mai cháy bề mặt thơm lừng, bên trong mềm tan béo ngậy.",
+        "photo": "images/aimee/dish-am-20.jpg"
+      },
+      {
+        "id": "am-21",
+        "name": "[Bánh] Tiramisu",
+        "type": "food",
+        "price": 45000,
+        "signature": true,
+        "desc": "Bánh Tiramisu mềm mịn vị cà phê cacao thanh ngọt.",
+        "photo": "images/aimee/dish-am-21.jpg"
+      },
+      {
+        "id": "am-22",
+        "name": "[Bánh] Chocolate Hạnh Nhân",
+        "type": "food",
+        "price": 45000,
+        "signature": false,
+        "desc": "Bánh socola đậm vị phủ hạnh nhân bùi giòn.",
+        "photo": "images/aimee/dish-am-22.jpg"
+      },
+      {
+        "id": "am-23",
+        "name": "[Bánh] Sừng Bò Hạnh Nhân",
+        "type": "food",
+        "price": 45000,
+        "signature": false,
+        "desc": "Bánh croissant nướng giòn phủ kem và hạnh nhân lát thơm bùi.",
+        "photo": "images/aimee/dish-am-23.jpg"
+      },
+      {
+        "id": "am-24",
+        "name": "[Bánh] Sừng Bò Truyền Thống",
+        "type": "food",
+        "price": 40000,
+        "signature": false,
+        "desc": "Bánh croissant bơ ngàn lớp thơm giòn truyền thống.",
+        "photo": "images/aimee/dish-am-24.jpg"
+      },
+      {
+        "id": "am-25",
+        "name": "[Trà sữa] Hồng Trà Shan Tuyết Kem Cheese",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Shan Tuyet black tea with cheese foam — hồng trà Shan Tuyết đậm vị phủ kem cheese.",
+        "photo": "images/aimee/dish-am-25.jpg"
+      },
+      {
+        "id": "am-26",
+        "name": "[Trà sữa] Nhài Sữa Ngọc Lục Bảo",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Emerald jasmine milk tea — trà nhài thanh hương hòa quyện sữa béo mịn.",
+        "photo": "images/aimee/dish-am-26.jpg"
+      },
+      {
+        "id": "am-27",
+        "name": "[Trà sữa] Olong Hoa Sơn Trà",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Camellia oolong milk tea — trà sữa Olong hương hoa sơn trà tinh tế.",
+        "photo": "images/aimee/dish-am-27.jpg"
+      },
+      {
+        "id": "am-28",
+        "name": "[Trà sữa] Olong Đào Tuyết",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Snow peach oolong tea — trà Olong sữa thơm vị đào tuyết dịu ngọt.",
+        "photo": "images/aimee/dish-am-28.jpg"
+      },
+      {
+        "id": "am-29",
+        "name": "[Trà sữa] Olong Phong Lan",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Orchid oolong milk tea — trà sữa Olong hương phong lan thanh tao.",
+        "photo": "images/aimee/dish-am-29.jpg"
+      },
+      {
+        "id": "am-30",
+        "name": "[Trà sữa] Olong Nếp Thơm",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Fragrant sticky rice oolong milk tea — trà sữa Olong thoảng hương gạo nếp thơm.",
+        "photo": "images/aimee/dish-am-30.jpg"
+      },
+      {
+        "id": "am-31",
+        "name": "[Trà sữa] Olong Nhài Sữa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Jasmine oolong milk tea — trà Olong ướp nhài pha sữa dịu nhẹ.",
+        "photo": "images/aimee/dish-am-31.jpg"
+      },
+      {
+        "id": "am-32",
+        "name": "[Trà hoa quả] Trà Hibicus Ổi Hồng",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Pink guava hibiscus tea — trà hoa bụp giấm kết hợp ổi hồng chua ngọt thanh mát.",
+        "photo": "images/aimee/dish-am-32.jpg"
+      },
+      {
+        "id": "am-33",
+        "name": "[Trà hoa quả] Trà Mơ Má Đào",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Apricot & peach tea — trà trái cây vị mơ và đào tươi mát lạnh.",
+        "photo": "images/aimee/dish-am-33.jpg"
+      },
+      {
+        "id": "am-34",
+        "name": "[Trà hoa quả] Trà Táo Mật",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Honey apple tea — trà táo tươi ngọt thanh hương mật ong.",
+        "photo": "images/aimee/dish-am-34.jpg"
+      },
+      {
+        "id": "am-35",
+        "name": "[Trà hoa quả] Trà Olong Nho Đen",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Black grape oolong tea — trà Olong kết hợp nho đen mọng ngọt.",
+        "photo": "images/aimee/dish-am-35.jpg"
+      },
+      {
+        "id": "am-36",
+        "name": "[Trà hoa quả] Trà Hibicus Quả Mọng",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Berry hibiscus tea — trà hibicus chua dịu hòa quyện các loại quả mọng.",
+        "photo": "images/aimee/dish-am-36.jpg"
+      },
+      {
+        "id": "am-37",
+        "name": "[Không gây mất ngủ] Bơ Bơ Dừa Dừa",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Avocado coconut smoothie — sinh tố bơ béo mịn kết hợp dừa thơm mát, không caffeine.",
+        "photo": "images/aimee/dish-am-37.jpg"
+      },
+      {
+        "id": "am-38",
+        "name": "[Không gây mất ngủ] Cóc Mai Mơ",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Ambarella & apricot juice — nước ép cóc tươi kết hợp mơ chua ngọt giải nhiệt.",
+        "photo": "images/aimee/dish-am-38.jpg"
+      },
+      {
+        "id": "am-39",
+        "name": "[Không gây mất ngủ] Cóc Cóc Táo Táo",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Ambarella & green apple juice — nước ép cóc và táo xanh thanh mát sảng khoái.",
+        "photo": "images/aimee/dish-am-39.jpg"
+      },
+      {
+        "id": "am-40",
+        "name": "[Không gây mất ngủ] Xoài Sữa Cheese",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Mango smoothie with cheese foam — sinh tố xoài sữa phủ lớp kem cheese mặn béo.",
+        "photo": "images/aimee/dish-am-40.jpg"
+      },
+      {
+        "id": "am-41",
+        "name": "[Cafe ủ lạnh] Coldbrew Dứa Khói",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Coldbrew pineapple — cà phê ủ lạnh kết hợp dứa nướng thơm dịu.",
+        "photo": "images/aimee/dish-am-41.jpg"
+      },
+      {
+        "id": "am-42",
+        "name": "[Cafe ủ lạnh] Coldbrew Ổi Hồng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Coldbrew pink guava — cà phê ủ lạnh thanh mát điểm vị ổi hồng.",
+        "photo": "images/aimee/dish-am-42.jpg"
+      },
+      {
+        "id": "am-43",
+        "name": "[Cafe ủ lạnh] Coldbrew Nguyên Bản",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Coldbrew — cà phê ủ lạnh nguyên chất mượt dịu, ít đắng.",
+        "photo": "images/aimee/dish-am-43.jpg"
+      },
+      {
+        "id": "am-44",
+        "name": "[Cafe ủ lạnh] Coldbrew Mơ",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Coldbrew apricot — cà phê ủ lạnh cân bằng hương mơ chua ngọt.",
+        "photo": "images/aimee/dish-am-44.jpg"
+      },
+      {
+        "id": "am-45",
+        "name": "[Cafe ủ lạnh] Coldbrew Chanh Vàng Mật Ong",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Coldbrew with lemon and honey — cà phê ủ lạnh kết hợp chanh vàng và mật ong thanh dịu.",
+        "photo": "images/aimee/dish-am-45.jpg"
+      },
+      {
+        "id": "am-46",
+        "name": "[Topping] Trân châu đen / Trân châu trắng / Trân châu olong",
+        "type": "drink",
+        "price": 10000,
+        "signature": false,
+        "desc": "Gọi thêm topping 10.000đ: Trân châu đen, trân châu trắng hoặc trân châu olong.",
+        "photo": ""
+      },
+      {
+        "id": "am-47",
+        "name": "[Topping] Trân châu bánh bò / Trân châu matcha phô mai",
+        "type": "drink",
+        "price": 12000,
+        "signature": false,
+        "desc": "Gọi thêm topping 12.000đ: Trân châu bánh bò hoặc trân châu matcha phô mai.",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "detie-the-cottage",
     "name": "DETIÉ The Cottage (Dulands)",
     "category": "Cà phê / Trà",

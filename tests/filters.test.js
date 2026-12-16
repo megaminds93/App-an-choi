@@ -189,9 +189,10 @@ describe('filterAndSortPlaces', () => {
 
   it('performs accent-insensitive search across name, address, and menu items', () => {
     const matchaRes = filterAndSortPlaces(seedPlaces, { search: 'matcha' });
-    expect(matchaRes).toHaveLength(8);
+    expect(matchaRes).toHaveLength(9);
     expect(matchaRes.map((p) => p.id)).toEqual(
       expect.arrayContaining([
+        'aimee-matcha-and-tea',
         'detie-the-cottage',
         'sun-tea-cafe-cake',
         'hemm-tea-coffee',
@@ -218,7 +219,7 @@ describe('filterAndSortPlaces', () => {
       category: 'Cà phê / Trà',
       favOnly: true,
     });
-    expect(favCafe).toHaveLength(8);
+    expect(favCafe).toHaveLength(9);
   });
 
   it('sorts by rating, price_asc, price_desc, fav, and newest', () => {
@@ -236,7 +237,7 @@ describe('filterAndSortPlaces', () => {
     expect(byFav[0].rating).toBe(4.8);
 
     const byNewest = filterAndSortPlaces(seedPlaces, { sort: 'newest' });
-    expect(byNewest).toHaveLength(9);
-    expect(byNewest[0].id).toBe('detie-the-cottage');
+    expect(byNewest).toHaveLength(10);
+    expect(byNewest[0].id).toBe('aimee-matcha-and-tea');
   });
 });
