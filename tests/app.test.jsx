@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 9 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 10 quán')).toBeInTheDocument();
+    expect(screen.getByText('The O — xin chào')).toBeInTheDocument();
     expect(screen.getByText('Aimee — Matcha & Tea')).toBeInTheDocument();
     expect(screen.getByText('DETIÉ The Cottage (Dulands)')).toBeInTheDocument();
     expect(screen.getByText('SUN — Tea · Cafe · Cake · Fast food')).toBeInTheDocument();
@@ -174,6 +175,19 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const juicyCover = screen.getByRole('img', { name: 'Juicy Signature' });
     expect(juicyCover).toHaveAttribute('src', 'images/juicy/cover.jpg');
+
+    const theOCover = screen.getByRole('img', { name: 'The O — xin chào' });
+    expect(theOCover).toHaveAttribute('src', 'images/the-o/cover.jpg');
+
+    await user.click(screen.getByText('The O — xin chào'));
+    const theOModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(
+      within(theOModal).getByText('Số 1 Phan Bội Châu, P. Phan Đình Phùng, TP. Thái Nguyên')
+    ).toBeInTheDocument();
+    expect(within(theOModal).getByText('[Cà Phê] Cà Phê Mè Rang Củi')).toBeInTheDocument();
+    expect(within(theOModal).getByText('[Matcha] Coco Matcha')).toBeInTheDocument();
+    expect(within(theOModal).getByText('[Topping] Kem Muối / Kem Mè Đen')).toBeInTheDocument();
+    await user.click(within(theOModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     await user.click(screen.getByText('Juicy Signature'));
     const juicyModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
