@@ -1,5 +1,393 @@
 [
   {
+    "id": "diep-tra",
+    "name": "Diệp Trà",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "",
+    "address": "Số 66, Đường Phan Bội Châu, Phường Phan Đình Phùng, TP. Thái Nguyên",
+    "direction": "Toà nhà Rmix • Hotline: 097 275 52 22",
+    "note": "\"Ai trà đậm vị, Ai cà phê đây\". Nhóm Trà Sữa có 2 size M / L (đơn vị nghìn đồng), riêng Olong Hạt Phỉ & Kiều Mạch Kem Cốm Lá Nếp chỉ có size M. Các món gắn sao cam trên menu là món nổi bật.",
+    "coverId": "cafe",
+    "customCover": "images/diep-tra/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diep+Tra+66+Phan+Boi+Chau+Phan+Dinh+Phung+Thai+Nguyen",
+    "favorite": false,
+    "createdAt": 1796600014000,
+    "isUserSeed": true,
+    "dataVersion": 4,
+    "menu": [
+      {
+        "id": "dt-1",
+        "name": "[Cà Phê] Cà Phê Đen",
+        "type": "drink",
+        "price": 30000,
+        "signature": true,
+        "desc": "30k.",
+        "photo": "images/diep-tra/dish-dt-1.jpg"
+      },
+      {
+        "id": "dt-2",
+        "name": "[Cà Phê] Cà Phê Sữa",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/diep-tra/dish-dt-2.jpg"
+      },
+      {
+        "id": "dt-3",
+        "name": "[Cà Phê] Bạc Xỉu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/diep-tra/dish-dt-3.jpg"
+      },
+      {
+        "id": "dt-4",
+        "name": "[Cà Phê] Cà Phê Muối",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/diep-tra/dish-dt-4.jpg"
+      },
+      {
+        "id": "dt-5",
+        "name": "[Cà Phê] Cà Phê Tiramisu",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "40k.",
+        "photo": "images/diep-tra/dish-dt-5.jpg"
+      },
+      {
+        "id": "dt-6",
+        "name": "[Matcha] Matcha Kem Mây",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "55k.",
+        "photo": "images/diep-tra/dish-dt-6.jpg"
+      },
+      {
+        "id": "dt-7",
+        "name": "[Matcha] Matcha Sữa Yến Mạch",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "50k.",
+        "photo": "images/diep-tra/dish-dt-7.jpg"
+      },
+      {
+        "id": "dt-8",
+        "name": "[Matcha] Matcha Latte Premium",
+        "type": "drink",
+        "price": 58000,
+        "signature": false,
+        "desc": "58k.",
+        "photo": "images/diep-tra/dish-dt-8.jpg"
+      },
+      {
+        "id": "dt-9",
+        "name": "[Matcha] Coconut Matcha",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "50k.",
+        "photo": "images/diep-tra/dish-dt-9.jpg"
+      },
+      {
+        "id": "dt-10",
+        "name": "[Nước Ép] Trái Cây Theo Mùa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": "images/diep-tra/dish-dt-10.jpg"
+      },
+      {
+        "id": "dt-11",
+        "name": "[Sinh Tố] Trái Cây Theo Mùa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": "images/diep-tra/dish-dt-11.jpg"
+      },
+      {
+        "id": "dt-12",
+        "name": "[Trà Sữa] Diệp Trà Cổ",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Size M 50k / Size L 65k.",
+        "photo": "images/diep-tra/dish-dt-12.jpg"
+      },
+      {
+        "id": "dt-13",
+        "name": "[Trà Sữa] Trà Đại Thụ",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Size M 55k / Size L 69k.",
+        "photo": "images/diep-tra/dish-dt-13.jpg"
+      },
+      {
+        "id": "dt-14",
+        "name": "[Trà Sữa] Olong Kha Túc",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Size M 55k / Size L 69k.",
+        "photo": "images/diep-tra/dish-dt-14.jpg"
+      },
+      {
+        "id": "dt-15",
+        "name": "[Trà Sữa] Olong Kem Cốm Lá Nếp",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 65k.",
+        "photo": "images/diep-tra/dish-dt-15.jpg"
+      },
+      {
+        "id": "dt-16",
+        "name": "[Trà Sữa] Olong Hạt Phỉ",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Size M 55k.",
+        "photo": "images/diep-tra/dish-dt-16.jpg"
+      },
+      {
+        "id": "dt-17",
+        "name": "[Trà Sữa] Kiều Mạch Kem Cốm Lá Nếp",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Size M 55k.",
+        "photo": "images/diep-tra/dish-dt-17.jpg"
+      },
+      {
+        "id": "dt-18",
+        "name": "[Trà Sữa] Olong Nhãn",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Size M 55k / Size L 69k.",
+        "photo": "images/diep-tra/dish-dt-18.jpg"
+      },
+      {
+        "id": "dt-19",
+        "name": "[Trà Sữa] Trà Tuyết Liên",
+        "type": "drink",
+        "price": 52000,
+        "signature": false,
+        "desc": "Size M 52k / Size L 69k.",
+        "photo": "images/diep-tra/dish-dt-19.jpg"
+      },
+      {
+        "id": "dt-20",
+        "name": "[Trà Sữa] Trà Phong Lan",
+        "type": "drink",
+        "price": 52000,
+        "signature": false,
+        "desc": "Size M 52k / Size L 69k.",
+        "photo": "images/diep-tra/dish-dt-20.jpg"
+      },
+      {
+        "id": "dt-21",
+        "name": "[Trà Sữa] Trà Nhài Lục Tiên",
+        "type": "drink",
+        "price": 52000,
+        "signature": false,
+        "desc": "Size M 52k / Size L 69k.",
+        "photo": "images/diep-tra/dish-dt-21.jpg"
+      },
+      {
+        "id": "dt-22",
+        "name": "[Trà Sữa] Tiramisu Choco",
+        "type": "drink",
+        "price": 52000,
+        "signature": false,
+        "desc": "Size M 52k / Size L 69k.",
+        "photo": "images/diep-tra/dish-dt-22.jpg"
+      },
+      {
+        "id": "dt-23",
+        "name": "[Trà Sữa] Olong Kim Tuyên",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 65k.",
+        "photo": "images/diep-tra/dish-dt-23.jpg"
+      },
+      {
+        "id": "dt-24",
+        "name": "[Trà Sữa] Olong Đại Ngàn",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 65k.",
+        "photo": "images/diep-tra/dish-dt-24.jpg"
+      },
+      {
+        "id": "dt-25",
+        "name": "[Trà Sữa] Olong Cỏ Xuân",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 65k.",
+        "photo": "images/diep-tra/dish-dt-25.jpg"
+      },
+      {
+        "id": "dt-39",
+        "name": "[Trà Sữa] Olong Khoai Mật",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Món mới (chưa cập nhật giá).",
+        "photo": "images/diep-tra/dish-dt-39.jpg"
+      },
+      {
+        "id": "dt-40",
+        "name": "[Trà Sữa] Caramel Biscoff",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Món mới (chưa cập nhật giá).",
+        "photo": "images/diep-tra/dish-dt-40.jpg"
+      },
+      {
+        "id": "dt-41",
+        "name": "[Trà Sữa] Choco Meow",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Bánh sừng bò mini giòn rụm, kem phô mai béo ngậy, vụn sô-cô-la giòn tan, sữa sô-cô-la đá đậm vị (món mới, chưa cập nhật giá).",
+        "photo": "images/diep-tra/dish-dt-41.jpg"
+      },
+      {
+        "id": "dt-26",
+        "name": "[Trà Trái Cây] Trà Đào Quả Mọng",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "50k.",
+        "photo": "images/diep-tra/dish-dt-26.jpg"
+      },
+      {
+        "id": "dt-27",
+        "name": "[Trà Trái Cây] Trà Xoài Tứ Quý",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "50k.",
+        "photo": "images/diep-tra/dish-dt-27.jpg"
+      },
+      {
+        "id": "dt-28",
+        "name": "[Trà Trái Cây] Trà Dâu",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "50k.",
+        "photo": "images/diep-tra/dish-dt-28.jpg"
+      },
+      {
+        "id": "dt-29",
+        "name": "[Trà Trái Cây] Trà Lựu Berry",
+        "type": "drink",
+        "price": 52000,
+        "signature": false,
+        "desc": "52k.",
+        "photo": "images/diep-tra/dish-dt-29.jpg"
+      },
+      {
+        "id": "dt-30",
+        "name": "[Trà Trái Cây] Trà Mãng Cầu",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "50k.",
+        "photo": "images/diep-tra/dish-dt-30.jpg"
+      },
+      {
+        "id": "dt-31",
+        "name": "[Topping] Trân Châu Phô Mai (5 Viên)",
+        "type": "food",
+        "price": 20000,
+        "signature": false,
+        "desc": "Topping gọi thêm (20k).",
+        "photo": ""
+      },
+      {
+        "id": "dt-32",
+        "name": "[Topping] Trân Châu Đen",
+        "type": "food",
+        "price": 12000,
+        "signature": false,
+        "desc": "Topping gọi thêm (12k).",
+        "photo": ""
+      },
+      {
+        "id": "dt-33",
+        "name": "[Topping] Thạch Trà Đào",
+        "type": "food",
+        "price": 12000,
+        "signature": false,
+        "desc": "Topping gọi thêm (12k).",
+        "photo": ""
+      },
+      {
+        "id": "dt-34",
+        "name": "[Topping] Kem Tiramisu",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Topping gọi thêm (8k).",
+        "photo": ""
+      },
+      {
+        "id": "dt-35",
+        "name": "[Topping] Kem Cốm Lá Nếp",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      },
+      {
+        "id": "dt-36",
+        "name": "[Topping] Kem Mặn",
+        "type": "food",
+        "price": 12000,
+        "signature": false,
+        "desc": "Topping gọi thêm (12k).",
+        "photo": ""
+      },
+      {
+        "id": "dt-37",
+        "name": "[Topping] Trân Châu Trắng",
+        "type": "food",
+        "price": 12000,
+        "signature": false,
+        "desc": "Topping gọi thêm (12k).",
+        "photo": ""
+      },
+      {
+        "id": "dt-38",
+        "name": "[Topping] Kem Matcha",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "the-o-xin-chao",
     "name": "The O — xin chào",
     "category": "Cà phê / Trà",

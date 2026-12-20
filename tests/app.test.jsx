@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 10 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 11 quán')).toBeInTheDocument();
+    expect(screen.getByText('Diệp Trà')).toBeInTheDocument();
     expect(screen.getByText('The O — xin chào')).toBeInTheDocument();
     expect(screen.getByText('Aimee — Matcha & Tea')).toBeInTheDocument();
     expect(screen.getByText('DETIÉ The Cottage (Dulands)')).toBeInTheDocument();
@@ -178,6 +179,23 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const theOCover = screen.getByRole('img', { name: 'The O — xin chào' });
     expect(theOCover).toHaveAttribute('src', 'images/the-o/cover.jpg');
+
+    const diepTraCover = screen.getByRole('img', { name: 'Diệp Trà' });
+    expect(diepTraCover).toHaveAttribute('src', 'images/diep-tra/cover.jpg');
+
+    await user.click(screen.getByText('Diệp Trà'));
+    const diepTraModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(
+      within(diepTraModal).getByText(
+        'Số 66, Đường Phan Bội Châu, Phường Phan Đình Phùng, TP. Thái Nguyên'
+      )
+    ).toBeInTheDocument();
+    expect(within(diepTraModal).getByText('[Cà Phê] Cà Phê Tiramisu')).toBeInTheDocument();
+    expect(within(diepTraModal).getByText('[Trà Sữa] Diệp Trà Cổ')).toBeInTheDocument();
+    expect(
+      within(diepTraModal).getByText('[Topping] Trân Châu Phô Mai (5 Viên)')
+    ).toBeInTheDocument();
+    await user.click(within(diepTraModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     await user.click(screen.getByText('The O — xin chào'));
     const theOModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
