@@ -189,9 +189,10 @@ describe('filterAndSortPlaces', () => {
 
   it('performs accent-insensitive search across name, address, and menu items', () => {
     const matchaRes = filterAndSortPlaces(seedPlaces, { search: 'matcha' });
-    expect(matchaRes).toHaveLength(11);
+    expect(matchaRes).toHaveLength(12);
     expect(matchaRes.map((p) => p.id)).toEqual(
       expect.arrayContaining([
+        'la-charm',
         'diep-tra',
         'the-o-xin-chao',
         'aimee-matcha-and-tea',
@@ -239,7 +240,7 @@ describe('filterAndSortPlaces', () => {
     expect(byFav[0].rating).toBe(4.8);
 
     const byNewest = filterAndSortPlaces(seedPlaces, { sort: 'newest' });
-    expect(byNewest).toHaveLength(13);
-    expect(byNewest[0].id).toBe('diep-tra');
+    expect(byNewest).toHaveLength(14);
+    expect(byNewest[0].id).toBe('la-charm');
   });
 });

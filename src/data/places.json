@@ -1,5 +1,591 @@
 [
   {
+    "id": "la-charm",
+    "name": "La Charm",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "",
+    "address": "Số nhà 65A, Phố Đồng Quang, P. Đồng Quang, TP. Thái Nguyên",
+    "direction": "Cạnh cổng phụ Bệnh viện Quốc tế Thái Nguyên • Hotline: 0921.129.111 • Fanpage: facebook.com/profile.php?id=61582873807446",
+    "note": "Cà phê hạt nguyên chất, Cà phê ủ lạnh (Cold Brew), Trà hoa quả tươi, Nước ép & Matcha Fuji hương \"nutty\" đậm đà, hậu vị umami rõ. Upsize +10k (Thứ 5 Free Upsize). Tiệm có nhận ship. Các món gắn nhãn Best / Must Try trên menu là món nổi bật.",
+    "coverId": "cafe",
+    "customCover": "images/la-charm/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.58641,105.82889",
+    "favorite": false,
+    "createdAt": 1796600015000,
+    "isUserSeed": true,
+    "dataVersion": 3,
+    "menu": [
+      {
+        "id": "lc-1",
+        "name": "[Ca Fé] Đen / Nâu",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "25k.",
+        "photo": "images/la-charm/dish-lc-1.jpg"
+      },
+      {
+        "id": "lc-2",
+        "name": "[Ca Fé] Cafe Kem Muối / Bạc Sỉu",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/la-charm/dish-lc-2.jpg"
+      },
+      {
+        "id": "lc-3",
+        "name": "[Ca Fé] Cacao Nóng / Cacao Đá",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/la-charm/dish-lc-3.jpg"
+      },
+      {
+        "id": "lc-4",
+        "name": "[Ca Fé] Cacao Kem Cheese",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "40k.",
+        "photo": "images/la-charm/dish-lc-4.jpg"
+      },
+      {
+        "id": "lc-5",
+        "name": "[Ca Fé] Cafe Kem Buôn Mê",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Best • 35k.",
+        "photo": "images/la-charm/dish-lc-5.jpg"
+      },
+      {
+        "id": "lc-6",
+        "name": "[Ca Fé] Cafe Caramel",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Must Try • 35k.",
+        "photo": "images/la-charm/dish-lc-6.jpg"
+      },
+      {
+        "id": "lc-7",
+        "name": "[Ca Fé] PhinDi Hạnh Nhân",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Best • 35k.",
+        "photo": "images/la-charm/dish-lc-7.jpg"
+      },
+      {
+        "id": "lc-8",
+        "name": "[Ca Fé] Cafe Kem Béo",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/la-charm/dish-lc-8.jpg"
+      },
+      {
+        "id": "lc-9",
+        "name": "[Ca Fé] Cafe Cốt Dừa",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "40k.",
+        "photo": "images/la-charm/dish-lc-9.jpg"
+      },
+      {
+        "id": "lc-10",
+        "name": "[Cold Brew] Cold Brew Chanh Bưởi",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Must Try • 35k.",
+        "photo": "images/la-charm/dish-lc-10.jpg"
+      },
+      {
+        "id": "lc-11",
+        "name": "[Cold Brew] Cold Brew Bưởi Hồng Bì",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "New • Must Try • 40k.",
+        "photo": "images/la-charm/dish-lc-11.jpg"
+      },
+      {
+        "id": "lc-12",
+        "name": "[Cold Brew] Cold Brew Mơ Màng",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Must Try • 35k.",
+        "photo": "images/la-charm/dish-lc-12.jpg"
+      },
+      {
+        "id": "lc-13",
+        "name": "[Cold Brew] Cold Brew Dâu Tằm",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/la-charm/dish-lc-13.jpg"
+      },
+      {
+        "id": "lc-14",
+        "name": "[Cold Brew] Cold Brew Cam Quế",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/la-charm/dish-lc-14.jpg"
+      },
+      {
+        "id": "lc-15",
+        "name": "[Cold Brew] Cold Brew Khế",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Must Try • 35k.",
+        "photo": "images/la-charm/dish-lc-15.jpg"
+      },
+      {
+        "id": "lc-16",
+        "name": "[Cold Brew] Cold Brew Nước Dừa",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Fresh • 35k.",
+        "photo": "images/la-charm/dish-lc-16.jpg"
+      },
+      {
+        "id": "lc-17",
+        "name": "[Trà Hoa Quả] Chanh Quế Hoa",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "25k / 500ml.",
+        "photo": "images/la-charm/dish-lc-17.jpg"
+      },
+      {
+        "id": "lc-18",
+        "name": "[Trà Hoa Quả] Trà Dâu Tằm",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-18.jpg"
+      },
+      {
+        "id": "lc-19",
+        "name": "[Trà Hoa Quả] Trà Ổi Hồng Chanh Thơm",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-19.jpg"
+      },
+      {
+        "id": "lc-20",
+        "name": "[Trà Hoa Quả] Trà Me Đào",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-20.jpg"
+      },
+      {
+        "id": "lc-21",
+        "name": "[Trà Hoa Quả] Trà Si Mơ Muội",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-21.jpg"
+      },
+      {
+        "id": "lc-22",
+        "name": "[Trà Hoa Quả] Trà Vải Hoa Hồng",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-22.jpg"
+      },
+      {
+        "id": "lc-23",
+        "name": "[Trà Hoa Quả] Trà Xoài Leo",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-23.jpg"
+      },
+      {
+        "id": "lc-24",
+        "name": "[Trà Hoa Quả] Xanh Lài / Lài Dừa Kem Cheese",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-24.jpg"
+      },
+      {
+        "id": "lc-25",
+        "name": "[Trà Hoa Quả] Trà Khế Vàng Xí Muội",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-25.jpg"
+      },
+      {
+        "id": "lc-26",
+        "name": "[Trà Hoa Quả] Trà Quýt Nhài Chùm Ruột",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-26.jpg"
+      },
+      {
+        "id": "lc-27",
+        "name": "[Trà Hoa Quả] Trà Dứa Nhiệt Đới",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k / 500ml.",
+        "photo": "images/la-charm/dish-lc-27.jpg"
+      },
+      {
+        "id": "lc-28",
+        "name": "[Trà Hoa Quả] Sữa Chua Hoa Quả",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Sốt sữa chua + hoa quả + kem tươi • 40k.",
+        "photo": "images/la-charm/dish-lc-28.jpg"
+      },
+      {
+        "id": "lc-29",
+        "name": "[Nước Ép] Nước Chanh Vàng",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "25k.",
+        "photo": "images/la-charm/dish-lc-29.jpg"
+      },
+      {
+        "id": "lc-30",
+        "name": "[Nước Ép] Ép Cóc Xí Muội",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/la-charm/dish-lc-30.jpg"
+      },
+      {
+        "id": "lc-31",
+        "name": "[Nước Ép] Ép Dưa Hấu",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/la-charm/dish-lc-31.jpg"
+      },
+      {
+        "id": "lc-32",
+        "name": "[Nước Ép] Ép Dứa",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/la-charm/dish-lc-32.jpg"
+      },
+      {
+        "id": "lc-33",
+        "name": "[Nước Ép] Ép Cam",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/la-charm/dish-lc-33.jpg"
+      },
+      {
+        "id": "lc-34",
+        "name": "[Đá Xay] Oreo Cream",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": "images/la-charm/dish-lc-34.jpg"
+      },
+      {
+        "id": "lc-35",
+        "name": "[Đá Xay] Matcha Cream",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": "images/la-charm/dish-lc-35.jpg"
+      },
+      {
+        "id": "lc-36",
+        "name": "[Đá Xay] Chanh Mây",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/la-charm/dish-lc-36.jpg"
+      },
+      {
+        "id": "lc-37",
+        "name": "[Trà Sữa] Olong Nhài",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/la-charm/dish-lc-37.jpg"
+      },
+      {
+        "id": "lc-38",
+        "name": "[Trà Sữa] Olong Xoài",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/la-charm/dish-lc-38.jpg"
+      },
+      {
+        "id": "lc-39",
+        "name": "[Trà Sữa] Olong Quế Hoa",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/la-charm/dish-lc-39.jpg"
+      },
+      {
+        "id": "lc-40",
+        "name": "[Trà Sữa] Olong Hạnh Nhân",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/la-charm/dish-lc-40.jpg"
+      },
+      {
+        "id": "lc-41",
+        "name": "[Trà Sữa] Olong Dẻ Mật Biscoff",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "40k.",
+        "photo": "images/la-charm/dish-lc-41.jpg"
+      },
+      {
+        "id": "lc-42",
+        "name": "[Trà Sữa] Nhài Sữa",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/la-charm/dish-lc-42.jpg"
+      },
+      {
+        "id": "lc-43",
+        "name": "[Trà Sữa] Nhài Mật Vân",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": "images/la-charm/dish-lc-43.jpg"
+      },
+      {
+        "id": "lc-44",
+        "name": "[Matcha] Matcha Latte",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Sữa Tươi / Sữa Hạt • Size S 35k / Size M 45k.",
+        "photo": "images/la-charm/dish-lc-44.jpg"
+      },
+      {
+        "id": "lc-45",
+        "name": "[Matcha] Matcha Coldwhisk",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Matcha đánh cùng sữa lạnh • Must Try • Size S 35k / Size M 45k.",
+        "photo": "images/la-charm/dish-lc-45.jpg"
+      },
+      {
+        "id": "lc-46",
+        "name": "[Matcha] Matcha Cheese",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Must Try • Size S 40k / Size M 50k.",
+        "photo": "images/la-charm/dish-lc-46.jpg"
+      },
+      {
+        "id": "lc-47",
+        "name": "[Matcha] Matcha Caramel",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "Must Try • Size S 40k / Size M 50k.",
+        "photo": "images/la-charm/dish-lc-47.jpg"
+      },
+      {
+        "id": "lc-48",
+        "name": "[Matcha] Matcha Biscoff",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": "images/la-charm/dish-lc-48.jpg"
+      },
+      {
+        "id": "lc-49",
+        "name": "[Matcha] Matcha Oreo",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size S 40k / Size M 50k.",
+        "photo": "images/la-charm/dish-lc-49.jpg"
+      },
+      {
+        "id": "lc-50",
+        "name": "[Matcha] Matcha Strawberry",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size S 40k / Size M 50k.",
+        "photo": "images/la-charm/dish-lc-50.jpg"
+      },
+      {
+        "id": "lc-51",
+        "name": "[Matcha] Matcha Xoài",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Size S 40k / Size M 50k.",
+        "photo": "images/la-charm/dish-lc-51.jpg"
+      },
+      {
+        "id": "lc-52",
+        "name": "[Matcha] Matcha Coco Creamy",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Nước dừa + Kem matcha • Fresh • Size M 40k / Size L 50k.",
+        "photo": "images/la-charm/dish-lc-52.jpg"
+      },
+      {
+        "id": "lc-53",
+        "name": "[Đồ Nóng] Trà Hoa Cúc Táo Đỏ",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Trà Dưỡng Nhan (Đồ nóng) • 30k.",
+        "photo": "images/la-charm/dish-lc-53.jpg"
+      },
+      {
+        "id": "lc-54",
+        "name": "[Đồ Nóng] Trà Cam Quế",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Trà Dưỡng Nhan (Đồ nóng) • 30k.",
+        "photo": "images/la-charm/dish-lc-54.jpg"
+      },
+      {
+        "id": "lc-55",
+        "name": "[Đồ Nóng] Trà Gừng Đường Nâu",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Trà Dưỡng Nhan (Đồ nóng) • 30k.",
+        "photo": "images/la-charm/dish-lc-55.jpg"
+      },
+      {
+        "id": "lc-56",
+        "name": "[Đồ Nóng] Trà Gừng Mật Ong",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "Trà Dưỡng Nhan (Đồ nóng) • 30k.",
+        "photo": "images/la-charm/dish-lc-56.jpg"
+      },
+      {
+        "id": "lc-57",
+        "name": "[Topping] Hạt Nổ Củ Năng",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Topping gọi thêm (5k).",
+        "photo": ""
+      },
+      {
+        "id": "lc-58",
+        "name": "[Topping] Trân Châu Olong Giòn",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Topping gọi thêm (5k).",
+        "photo": ""
+      },
+      {
+        "id": "lc-59",
+        "name": "[Topping] Trân Châu Trắng",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Topping gọi thêm (5k).",
+        "photo": ""
+      },
+      {
+        "id": "lc-60",
+        "name": "[Topping] Trân Châu Đen",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Topping gọi thêm (5k).",
+        "photo": ""
+      },
+      {
+        "id": "lc-61",
+        "name": "[Topping] Thạch Dừa",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Topping gọi thêm (5k).",
+        "photo": ""
+      },
+      {
+        "id": "lc-62",
+        "name": "[Topping] Kem Cheese",
+        "type": "food",
+        "price": 7000,
+        "signature": false,
+        "desc": "Topping gọi thêm (7k).",
+        "photo": ""
+      },
+      {
+        "id": "lc-63",
+        "name": "[Topping] Kem Dẻo Buôn Mê",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "diep-tra",
     "name": "Diệp Trà",
     "category": "Cà phê / Trà",
@@ -392,7 +978,7 @@
     "name": "The O — xin chào",
     "category": "Cà phê / Trà",
     "rating": 4.5,
-    "hours": "",
+    "hours": "08:00 – 22:00 (Thứ 2 – CN)",
     "address": "Số 1 Phan Bội Châu, P. Phan Đình Phùng, TP. Thái Nguyên",
     "direction": "ĐT: 086 772 84 86 • Pass Wifi: xinchaotheo",
     "note": "Cà phê (Size S), Cà phê Coldbrew & Trà sữa (Size M), Trà hoa quả (Size L), Matcha & Hojicha (Size S / M). Các món có nơ đỏ trên menu là món nổi bật.",
@@ -402,7 +988,7 @@
     "favorite": false,
     "createdAt": 1796600013000,
     "isUserSeed": true,
-    "dataVersion": 1,
+    "dataVersion": 7,
     "menu": [
       {
         "id": "to-1",
@@ -637,6 +1223,33 @@
         "signature": true,
         "desc": "Size M 45k.",
         "photo": "images/the-o/dish-to-26.jpg"
+      },
+      {
+        "id": "to-31",
+        "name": "[Món Mới] Nhãn Dừa Tuyết",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Nhãn tươi & dừa tuyết thủ công (món mới, chưa cập nhật giá).",
+        "photo": "images/the-o/dish-to-31.jpg"
+      },
+      {
+        "id": "to-32",
+        "name": "[Món Mới] Xoài Dừa Phô Mai",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Xoài chín ngọt, nước dừa thanh mát và lớp phô mai béo mịn (món mới, chưa cập nhật giá).",
+        "photo": "images/the-o/dish-to-32.jpg"
+      },
+      {
+        "id": "to-33",
+        "name": "[Món Mới] Nước Ép Cóc",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Nước ép cóc tươi kèm muối ớt & xí muội (món mới, chưa cập nhật giá).",
+        "photo": "images/the-o/dish-to-33.jpg"
       },
       {
         "id": "to-27",

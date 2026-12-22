@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 11 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 12 quán')).toBeInTheDocument();
+    expect(screen.getByText('La Charm')).toBeInTheDocument();
     expect(screen.getByText('Diệp Trà')).toBeInTheDocument();
     expect(screen.getByText('The O — xin chào')).toBeInTheDocument();
     expect(screen.getByText('Aimee — Matcha & Tea')).toBeInTheDocument();
@@ -182,6 +183,20 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const diepTraCover = screen.getByRole('img', { name: 'Diệp Trà' });
     expect(diepTraCover).toHaveAttribute('src', 'images/diep-tra/cover.jpg');
+
+    const laCharmCover = screen.getByRole('img', { name: 'La Charm' });
+    expect(laCharmCover).toHaveAttribute('src', 'images/la-charm/cover.jpg');
+
+    await user.click(screen.getByText('La Charm'));
+    const laCharmModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(
+      within(laCharmModal).getByText('Số nhà 65A, Phố Đồng Quang, P. Đồng Quang, TP. Thái Nguyên')
+    ).toBeInTheDocument();
+    expect(within(laCharmModal).getByText(/Hotline: 0921\.129\.111/)).toBeInTheDocument();
+    expect(within(laCharmModal).getByText('[Ca Fé] Cafe Kem Buôn Mê')).toBeInTheDocument();
+    expect(within(laCharmModal).getByText('[Cold Brew] Cold Brew Bưởi Hồng Bì')).toBeInTheDocument();
+    expect(within(laCharmModal).getByText('[Topping] Hạt Nổ Củ Năng')).toBeInTheDocument();
+    await user.click(within(laCharmModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     await user.click(screen.getByText('Diệp Trà'));
     const diepTraModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
@@ -409,7 +424,7 @@ describe('RandomPicker component', () => {
       expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
 
       fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
-      expect(screen.getByText('Tìm thấy 9 quán phù hợp')).toBeInTheDocument();
+      expect(screen.getByText('Tìm thấy 10 quán phù hợp')).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
       expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();
