@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles/index.css';
 import './styles/lucian-tokens.css';
+import './styles/christmas-theme.css';
 import App from './App';
 
 createRoot(document.getElementById('root')).render(

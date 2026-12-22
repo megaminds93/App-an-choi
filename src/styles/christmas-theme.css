@@ -1,0 +1,271 @@
+/* Giao diện Giáng sinh — Cozy Café (Phương án 1)
+   Chỉ kích hoạt khi :root[data-season="christmas"], không ảnh hưởng giao diện mặc định hay Lucian UX/UI scopes. */
+
+:root[data-season="christmas"] {
+  --ux-page: #FAF7F2;
+  --ux-accent: #B91C1C;
+  --ux-accent-2: #991B1B;
+  --ux-accent-soft: rgba(185, 28, 28, 0.12);
+  --ux-accent-ink: #FFFFFF;
+  --ux-mint: #166534;
+  --ux-warn: #D97706;
+  --ux-grad: linear-gradient(120deg, #B91C1C, #D97706 58%, #166534);
+}
+
+:root[data-season="christmas"][data-theme="dark"] {
+  --ux-page: #111614;
+  --ux-surface: #1A211E;
+  --ux-surface-2: #222B27;
+  --ux-surface-3: #2C3732;
+  --ux-ink: #F7F2EA;
+  --ux-ink-2: rgba(247, 242, 234, 0.76);
+  --ux-ink-3: rgba(247, 242, 234, 0.52);
+  --ux-line: rgba(254, 243, 199, 0.10);
+  --ux-line-2: rgba(254, 243, 199, 0.18);
+  --ux-accent: #EF4444;
+  --ux-accent-2: #F87171;
+  --ux-accent-soft: rgba(239, 68, 68, 0.16);
+  --ux-accent-ink: #FFFFFF;
+  --ux-mint: #34D399;
+  --ux-warn: #FBBF24;
+  --ux-glass: rgba(26, 33, 30, 0.80);
+  --ux-glass-line: rgba(254, 243, 199, 0.14);
+  --ux-grad: linear-gradient(120deg, #EF4444, #FBBF24 58%, #34D399);
+}
+
+/* Override tinh tế các lớp nhấn chính khi bật Giáng sinh */
+:root[data-season="christmas"] body,
+:root[data-season="christmas"] .bg-cream {
+  background-color: var(--ux-page);
+}
+
+:root[data-season="christmas"] .bg-terracotta-500 {
+  background-color: #B91C1C !important;
+}
+
+:root[data-season="christmas"] .hover\:bg-terracotta-600:hover {
+  background-color: #991B1B !important;
+}
+
+:root[data-season="christmas"] .text-terracotta-500,
+:root[data-season="christmas"] .text-terracotta-600 {
+  color: #B91C1C !important;
+}
+
+:root[data-season="christmas"] .bg-terracotta-50 {
+  background-color: rgba(185, 28, 28, 0.08) !important;
+}
+
+:root[data-season="christmas"] .border-terracotta-200\/80 {
+  border-color: rgba(185, 28, 28, 0.24) !important;
+}
+
+:root[data-season="christmas"] .card-hover:hover {
+  border-color: rgba(217, 119, 6, 0.42) !important;
+  box-shadow: 0 12px 28px -8px rgba(185, 28, 28, 0.14);
+}
+
+:root[data-season="christmas"][data-theme="dark"] header {
+  background-color: rgba(17, 22, 20, 0.90) !important;
+  border-color: var(--ux-line) !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] nav {
+  background-color: rgba(17, 22, 20, 0.94) !important;
+  border-color: var(--ux-line) !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .bg-terracotta-500 {
+  background-color: #DC2626 !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .hover\:bg-terracotta-600:hover {
+  background-color: #B91C1C !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .text-terracotta-500,
+:root[data-season="christmas"][data-theme="dark"] .text-terracotta-600 {
+  color: #F87171 !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .bg-terracotta-50 {
+  background-color: rgba(239, 68, 68, 0.14) !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .border-terracotta-200\/80 {
+  border-color: rgba(239, 68, 68, 0.28) !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .card-hover:hover {
+  border-color: rgba(251, 191, 36, 0.45) !important;
+  box-shadow: 0 14px 30px -10px rgba(0, 0, 0, 0.58);
+}
+
+/* Nút bật/tắt chế độ Giáng sinh */
+.xmas-toggle {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(31, 25, 22, 0.12);
+  background: var(--ux-surface-2, #F5F1EC);
+  color: var(--ux-ink-2, #574E47);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.xmas-toggle:hover {
+  transform: translateY(-1px);
+}
+
+.xmas-toggle.is-active {
+  background: rgba(185, 28, 28, 0.11);
+  border-color: rgba(185, 28, 28, 0.34);
+  color: #B91C1C;
+}
+
+:root[data-theme="dark"] .xmas-toggle {
+  border-color: rgba(255, 245, 235, 0.14);
+}
+
+:root[data-theme="dark"] .xmas-toggle.is-active {
+  background: rgba(239, 68, 68, 0.18);
+  border-color: rgba(251, 191, 36, 0.38);
+  color: #FCD34D;
+}
+
+/* Mũ ông già Noel đội trên logo */
+.xmas-santa-hat {
+  position: absolute;
+  top: -10px;
+  right: -8px;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  transform: rotate(16deg);
+  filter: drop-shadow(0 2px 3px rgba(31, 25, 22, 0.22));
+  z-index: 2;
+}
+
+/* Dây đèn nháy ấm áp dưới mép Header */
+.xmas-lights {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 12px;
+  pointer-events: none;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 8px;
+}
+
+.xmas-lights::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 4px;
+  height: 2px;
+  background: rgba(22, 101, 52, 0.35);
+}
+
+:root[data-theme="dark"] .xmas-lights::before {
+  background: rgba(52, 211, 153, 0.28);
+}
+
+.xmas-bulb {
+  position: relative;
+  width: 6px;
+  height: 8px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: var(--bulb-color, #FBBF24);
+  box-shadow: 0 0 6px 1px var(--bulb-glow, rgba(251, 191, 36, 0.65));
+  animation: xmasTwinkle var(--bulb-dur, 2.2s) ease-in-out var(--bulb-delay, 0s) infinite alternate;
+  transform-origin: top center;
+}
+
+.xmas-bulb::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 1.5px;
+  width: 3px;
+  height: 2.5px;
+  border-radius: 1px;
+  background: #166534;
+}
+
+@keyframes xmasTwinkle {
+  0% {
+    opacity: 0.45;
+    filter: brightness(0.85);
+    box-shadow: 0 0 2px 0 var(--bulb-glow, rgba(251, 191, 36, 0.35));
+  }
+  100% {
+    opacity: 1;
+    filter: brightness(1.18);
+    box-shadow: 0 0 8px 2px var(--bulb-glow, rgba(251, 191, 36, 0.78));
+  }
+}
+
+/* Tuyết rơi dịu nhẹ toàn màn hình (không cản vuốt/chạm, dưới Header z-30 và Modal z-50) */
+.xmas-snow-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 25;
+  overflow: hidden;
+}
+
+.xmas-flake {
+  position: absolute;
+  top: -12px;
+  left: var(--x, 50%);
+  width: var(--size, 5px);
+  height: var(--size, 5px);
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 4px rgba(148, 163, 184, 0.45), 0 0 1px rgba(100, 116, 139, 0.35);
+  opacity: var(--op, 0.75);
+  will-change: transform;
+  animation: xmasFall var(--dur, 14s) linear var(--delay, 0s) infinite;
+}
+
+:root[data-theme="dark"] .xmas-flake {
+  background: rgba(255, 252, 245, 0.90);
+  box-shadow: 0 0 6px rgba(255, 250, 235, 0.55);
+}
+
+@keyframes xmasFall {
+  0% {
+    transform: translate3d(0, -5vh, 0);
+  }
+  25% {
+    transform: translate3d(var(--drift, 18px), 24vh, 0);
+  }
+  50% {
+    transform: translate3d(calc(var(--drift, 18px) * -0.7), 52vh, 0);
+  }
+  75% {
+    transform: translate3d(calc(var(--drift, 18px) * 0.6), 78vh, 0);
+  }
+  100% {
+    transform: translate3d(0, 108vh, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-snow-layer {
+    display: none !important;
+  }
+  .xmas-bulb {
+    animation: none !important;
+    opacity: 0.92 !important;
+  }
+}

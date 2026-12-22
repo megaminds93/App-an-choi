@@ -1,5 +1,10 @@
 import { Cloud, Dices, Plus, UtensilsCrossed } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
+import {
+  ChristmasFairyLights,
+  ChristmasSantaHat,
+  ChristmasToggle,
+} from './ChristmasDecor';
 
 export default function Header({
   isCloudConnected,
@@ -7,25 +12,33 @@ export default function Header({
   onOpenSync,
   onOpenPicker,
   onOpenAdd,
+  isChristmas = false,
+  onToggleChristmas,
 }) {
   return (
     <header className="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-stone-200/80 safe-top">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="w-9 h-9 rounded-xl bg-terracotta-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+          <div className="relative w-9 h-9 rounded-xl bg-terracotta-500 text-white flex items-center justify-center shrink-0 shadow-sm">
             <UtensilsCrossed className="w-5 h-5" />
+            {isChristmas && <ChristmasSantaHat />}
           </div>
           <div className="min-w-0">
             <h1 className="text-base sm:text-lg font-extrabold tracking-tight text-espresso truncate leading-tight">
               Hôm nay ăn gìiiiiii
             </h1>
             <p className="text-[11px] sm:text-xs text-stone-500 truncate leading-tight">
-              Lưu menu, giá món &amp; địa chỉ — không còn đắn đo ăn gì
+              {isChristmas
+                ? 'Giáng sinh ấm áp — lưu menu, giá món & địa chỉ'
+                : 'Lưu menu, giá món & địa chỉ — không còn đắn đo ăn gì'}
             </p>
           </div>
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
+          {onToggleChristmas && (
+            <ChristmasToggle enabled={isChristmas} onToggle={onToggleChristmas} />
+          )}
           <ThemeToggle />
 
           {!readOnlyMode && (
@@ -67,6 +80,7 @@ export default function Header({
           )}
         </div>
       </div>
+      {isChristmas && <ChristmasFairyLights />}
     </header>
   );
 }
