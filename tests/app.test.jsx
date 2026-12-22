@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 12 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 13 quán')).toBeInTheDocument();
+    expect(screen.getByText('À Lôi Tea & Coffee')).toBeInTheDocument();
     expect(screen.getByText('La Charm')).toBeInTheDocument();
     expect(screen.getByText('Diệp Trà')).toBeInTheDocument();
     expect(screen.getByText('The O — xin chào')).toBeInTheDocument();
@@ -186,6 +187,18 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const laCharmCover = screen.getByRole('img', { name: 'La Charm' });
     expect(laCharmCover).toHaveAttribute('src', 'images/la-charm/cover.jpg');
+
+    const aLoiCover = screen.getByRole('img', { name: 'À Lôi Tea & Coffee' });
+    expect(aLoiCover).toHaveAttribute('src', 'images/a-loi/cover.jpg');
+
+    await user.click(screen.getByText('À Lôi Tea & Coffee'));
+    const aLoiModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(aLoiModal).getByText(/0964 969 313/)).toBeInTheDocument();
+    expect(within(aLoiModal).getByText('[Bingsu] Bingsu Dâu Tây')).toBeInTheDocument();
+    expect(
+      within(aLoiModal).getByText('[Bánh & Đặc Biệt] Chocobomb Mùa Giáng Sinh')
+    ).toBeInTheDocument();
+    await user.click(within(aLoiModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     await user.click(screen.getByText('La Charm'));
     const laCharmModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
@@ -402,6 +415,35 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     await user.click(screen.getByRole('button', { name: 'Ở lại' }));
     expect(screen.queryByText('Thoát ứng dụng?')).toBeNull();
   });
+
+  it('9. Đổi chế độ xem Thẻ lớn / Lưới / Gọn (lưu localStorage) và lọc nhanh theo tuyến đường', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    expect(await screen.findByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
+
+    const gridBtn = screen.getByRole('button', { name: 'Xem kiểu Lưới' });
+    await user.click(gridBtn);
+    expect(gridBtn).toHaveAttribute('aria-pressed', 'true');
+    expect(localStorage.getItem('hom-nay-an-gi-view-mode')).toBe('grid');
+
+    const compactBtn = screen.getByRole('button', { name: 'Xem kiểu Gọn' });
+    await user.click(compactBtn);
+    expect(compactBtn).toHaveAttribute('aria-pressed', 'true');
+    expect(localStorage.getItem('hom-nay-an-gi-view-mode')).toBe('compact');
+
+    const quickBar = screen.getByLabelText('Lọc nhanh theo tuyến đường và gu món');
+    const pbcChip = within(quickBar).getByRole('button', { name: /Phan Bội Châu/i });
+    await user.click(pbcChip);
+
+    expect(screen.getByText('Hiển thị 4 quán')).toBeInTheDocument();
+    expect(screen.getByText('Diệp Trà')).toBeInTheDocument();
+    expect(screen.getByText('The O — xin chào')).toBeInTheDocument();
+
+    // Toggling the active street chip off restores all places
+    await user.click(pbcChip);
+    expect(screen.getByText(`Hiển thị ${TOTAL_SEED} quán`)).toBeInTheDocument();
+  });
 });
 
 describe('RandomPicker component', () => {
@@ -424,7 +466,7 @@ describe('RandomPicker component', () => {
       expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
 
       fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
-      expect(screen.getByText('Tìm thấy 10 quán phù hợp')).toBeInTheDocument();
+      expect(screen.getByText('Tìm thấy 11 quán phù hợp')).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
       expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();

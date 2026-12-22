@@ -150,67 +150,132 @@
   z-index: 2;
 }
 
-/* Dây đèn nháy ấm áp dưới mép Header */
-.xmas-lights {
+/* Dây micro fairy-light ánh vàng champagne tối giản (hiện đại, tinh tế) */
+.xmas-garland {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -6px;
-  height: 12px;
+  bottom: -16px;
+  height: 18px;
   pointer-events: none;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-  padding: 0 8px;
+  overflow: visible;
 }
 
-.xmas-lights::before {
-  content: '';
+.xmas-hairline {
   position: absolute;
   left: 0;
   right: 0;
-  top: 4px;
-  height: 2px;
-  background: rgba(22, 101, 52, 0.35);
+  top: 0;
+  height: 1.5px;
+  background: linear-gradient(
+    90deg,
+    rgba(185, 28, 28, 0.08) 0%,
+    rgba(217, 119, 6, 0.45) 28%,
+    rgba(251, 191, 36, 0.75) 50%,
+    rgba(217, 119, 6, 0.45) 72%,
+    rgba(22, 101, 52, 0.12) 100%
+  );
+  background-size: 200% 100%;
+  animation: xmasShimmer 9s ease-in-out infinite alternate;
 }
 
-:root[data-theme="dark"] .xmas-lights::before {
-  background: rgba(52, 211, 153, 0.28);
+:root[data-theme="dark"] .xmas-hairline {
+  background: linear-gradient(
+    90deg,
+    rgba(239, 68, 68, 0.12) 0%,
+    rgba(245, 158, 11, 0.45) 28%,
+    rgba(254, 243, 199, 0.75) 50%,
+    rgba(245, 158, 11, 0.45) 72%,
+    rgba(52, 211, 153, 0.14) 100%
+  );
+  background-size: 200% 100%;
 }
 
-.xmas-bulb {
-  position: relative;
-  width: 6px;
-  height: 8px;
-  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
-  background: var(--bulb-color, #FBBF24);
-  box-shadow: 0 0 6px 1px var(--bulb-glow, rgba(251, 191, 36, 0.65));
-  animation: xmasTwinkle var(--bulb-dur, 2.2s) ease-in-out var(--bulb-delay, 0s) infinite alternate;
-  transform-origin: top center;
-}
-
-.xmas-bulb::before {
-  content: '';
+.xmas-wire {
   position: absolute;
-  top: -2px;
-  left: 1.5px;
-  width: 3px;
-  height: 2.5px;
-  border-radius: 1px;
-  background: #166534;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
 }
 
-@keyframes xmasTwinkle {
+.xmas-wire path {
+  stroke: rgba(180, 130, 70, 0.28);
+  stroke-width: 0.9px;
+}
+
+:root[data-theme="dark"] .xmas-wire path {
+  stroke: rgba(253, 230, 138, 0.22);
+}
+
+.xmas-spark {
+  position: absolute;
+  width: var(--spark-size, 4px);
+  height: var(--spark-size, 4px);
+  border-radius: 9999px;
+  transform: translate(-50%, -50%);
+  animation: xmasBreathe var(--spark-dur, 4s) cubic-bezier(0.4, 0, 0.2, 1) var(--spark-delay, 0s) infinite alternate;
+}
+
+.xmas-spark.is-gold {
+  background: #F59E0B;
+  box-shadow:
+    0 0 0 2px rgba(251, 191, 36, 0.16),
+    0 0 8px 2px rgba(245, 158, 11, 0.48);
+}
+
+.xmas-spark.is-amber {
+  background: #D97706;
+  box-shadow:
+    0 0 0 2px rgba(217, 119, 6, 0.14),
+    0 0 7px 1.5px rgba(217, 119, 6, 0.42);
+}
+
+.xmas-spark.is-pearl {
+  background: #FFFBEB;
+  box-shadow:
+    0 0 0 1.5px rgba(217, 119, 6, 0.30),
+    0 0 9px 2px rgba(251, 191, 36, 0.55);
+}
+
+:root[data-theme="dark"] .xmas-spark.is-gold {
+  background: #FDE68A;
+  box-shadow:
+    0 0 0 2.5px rgba(251, 191, 36, 0.18),
+    0 0 11px 3px rgba(251, 191, 36, 0.65);
+}
+
+:root[data-theme="dark"] .xmas-spark.is-amber {
+  background: #FBBF24;
+  box-shadow:
+    0 0 0 2px rgba(245, 158, 11, 0.16),
+    0 0 10px 2.5px rgba(245, 158, 11, 0.58);
+}
+
+:root[data-theme="dark"] .xmas-spark.is-pearl {
+  background: #FFFBEB;
+  box-shadow:
+    0 0 0 2px rgba(254, 243, 199, 0.22),
+    0 0 12px 3px rgba(254, 243, 199, 0.70);
+}
+
+@keyframes xmasBreathe {
   0% {
-    opacity: 0.45;
-    filter: brightness(0.85);
-    box-shadow: 0 0 2px 0 var(--bulb-glow, rgba(251, 191, 36, 0.35));
+    opacity: 0.38;
+    transform: translate(-50%, -50%) scale(0.84);
   }
   100% {
     opacity: 1;
-    filter: brightness(1.18);
-    box-shadow: 0 0 8px 2px var(--bulb-glow, rgba(251, 191, 36, 0.78));
+    transform: translate(-50%, -50%) scale(1.12);
+  }
+}
+
+@keyframes xmasShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
   }
 }
 
@@ -264,8 +329,9 @@
   .xmas-snow-layer {
     display: none !important;
   }
-  .xmas-bulb {
+  .xmas-spark,
+  .xmas-hairline {
     animation: none !important;
-    opacity: 0.92 !important;
+    opacity: 0.85 !important;
   }
 }

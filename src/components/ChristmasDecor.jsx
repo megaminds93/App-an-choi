@@ -70,39 +70,46 @@ export function ChristmasSantaHat() {
   );
 }
 
-const BULBS = [
-  { color: '#FBBF24', glow: 'rgba(251, 191, 36, 0.72)', dur: '2.1s', delay: '0s' },
-  { color: '#EF4444', glow: 'rgba(239, 68, 68, 0.72)', dur: '2.6s', delay: '0.4s' },
-  { color: '#22C55E', glow: 'rgba(34, 197, 94, 0.72)', dur: '2.3s', delay: '0.9s' },
-  { color: '#FEF3C7', glow: 'rgba(254, 243, 199, 0.80)', dur: '1.9s', delay: '0.2s' },
-  { color: '#FBBF24', glow: 'rgba(251, 191, 36, 0.72)', dur: '2.8s', delay: '0.7s' },
-  { color: '#EF4444', glow: 'rgba(239, 68, 68, 0.72)', dur: '2.2s', delay: '1.1s' },
-  { color: '#22C55E', glow: 'rgba(34, 197, 94, 0.72)', dur: '2.5s', delay: '0.3s' },
-  { color: '#FEF3C7', glow: 'rgba(254, 243, 199, 0.80)', dur: '2.0s', delay: '0.8s' },
-  { color: '#FBBF24', glow: 'rgba(251, 191, 36, 0.72)', dur: '2.4s', delay: '0.1s' },
-  { color: '#EF4444', glow: 'rgba(239, 68, 68, 0.72)', dur: '2.7s', delay: '0.6s' },
-  { color: '#22C55E', glow: 'rgba(34, 197, 94, 0.72)', dur: '2.1s', delay: '1.0s' },
-  { color: '#FEF3C7', glow: 'rgba(254, 243, 199, 0.80)', dur: '2.3s', delay: '0.5s' },
-  { color: '#FBBF24', glow: 'rgba(251, 191, 36, 0.72)', dur: '2.5s', delay: '0.25s' },
-  { color: '#EF4444', glow: 'rgba(239, 68, 68, 0.72)', dur: '2.0s', delay: '0.85s' },
-  { color: '#22C55E', glow: 'rgba(34, 197, 94, 0.72)', dur: '2.6s', delay: '0.15s' },
-  { color: '#FEF3C7', glow: 'rgba(254, 243, 199, 0.80)', dur: '2.2s', delay: '0.65s' },
-  { color: '#FBBF24', glow: 'rgba(251, 191, 36, 0.72)', dur: '2.4s', delay: '0.95s' },
-  { color: '#EF4444', glow: 'rgba(239, 68, 68, 0.72)', dur: '2.1s', delay: '0.35s' },
+const FAIRY_SPARKS = [
+  { left: '5%', top: '5.5px', tone: 'gold', dur: '3.6s', delay: '0s', size: '4px' },
+  { left: '12.5%', top: '8px', tone: 'pearl', dur: '4.4s', delay: '0.8s', size: '5px' },
+  { left: '20%', top: '5.5px', tone: 'amber', dur: '3.9s', delay: '1.6s', size: '4px' },
+  { left: '30%', top: '5.5px', tone: 'pearl', dur: '4.8s', delay: '0.4s', size: '4px' },
+  { left: '37.5%', top: '8px', tone: 'gold', dur: '3.5s', delay: '1.3s', size: '5px' },
+  { left: '45%', top: '5.5px', tone: 'amber', dur: '4.2s', delay: '2.1s', size: '4px' },
+  { left: '55%', top: '5.5px', tone: 'gold', dur: '4.6s', delay: '0.6s', size: '4px' },
+  { left: '62.5%', top: '8px', tone: 'pearl', dur: '3.7s', delay: '1.8s', size: '5px' },
+  { left: '70%', top: '5.5px', tone: 'amber', dur: '4.3s', delay: '0.2s', size: '4px' },
+  { left: '80%', top: '5.5px', tone: 'pearl', dur: '3.8s', delay: '1.1s', size: '4px' },
+  { left: '87.5%', top: '8px', tone: 'gold', dur: '4.7s', delay: '2.4s', size: '5px' },
+  { left: '95%', top: '5.5px', tone: 'amber', dur: '4.0s', delay: '0.9s', size: '4px' },
 ];
 
 export function ChristmasFairyLights() {
   return (
-    <div className="xmas-lights" aria-hidden="true">
-      {BULBS.map((b, i) => (
+    <div className="xmas-garland" aria-hidden="true">
+      <div className="xmas-hairline" />
+      <svg
+        className="xmas-wire"
+        viewBox="0 0 1200 18"
+        preserveAspectRatio="none"
+        fill="none"
+      >
+        <path
+          d="M0,1 Q150,15 300,1 Q450,15 600,1 Q750,15 900,1 Q1050,15 1200,1"
+          vectorEffect="non-scaling-stroke"
+        />
+      </svg>
+      {FAIRY_SPARKS.map((s, i) => (
         <span
           key={i}
-          className="xmas-bulb"
+          className={`xmas-spark is-${s.tone}`}
           style={{
-            '--bulb-color': b.color,
-            '--bulb-glow': b.glow,
-            '--bulb-dur': b.dur,
-            '--bulb-delay': b.delay,
+            left: s.left,
+            top: s.top,
+            '--spark-size': s.size,
+            '--spark-dur': s.dur,
+            '--spark-delay': s.delay,
           }}
         />
       ))}

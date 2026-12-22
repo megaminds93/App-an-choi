@@ -81,8 +81,207 @@ export function isPlaceOpenNow(place, now = new Date()) {
   return getOpenStatus(place?.hours, now).isOpen === true;
 }
 
+const KNOWN_STREET_PATTERNS = [
+  { key: 'phan boi chau', label: 'Phan Bội Châu' },
+  { key: 'bac son', label: 'Bắc Sơn' },
+  { key: 'minh cau', label: 'Minh Cầu' },
+  { key: 'dong quang', label: 'Đồng Quang' },
+  { key: 'luong ngoc quyen', label: 'Lương Ngọc Quyến' },
+  { key: 'hoang van thu', label: 'Hoàng Văn Thụ' },
+  { key: 'viet bac', label: 'Việt Bắc' },
+  { key: 'van cao', label: 'Văn Cao' },
+  { key: 'bac kan', label: 'Bắc Kạn' },
+  { key: 'cach mang thang 8', label: 'CMT8' },
+  { key: 'ho xuong rong', label: 'Hồ Xương Rồng' },
+  { key: 'quang trung', label: 'Quang Trung' },
+  { key: 'thinh dan', label: 'Thịnh Đán' },
+  { key: 'z115', label: 'Z115' },
+  { key: 'ga thai nguyen', label: 'Ga Thái Nguyên' },
+];
+
 /**
- * Filter and sort places using search, category, favorite, open-now, budget, and sort criteria.
+ * Extract clean street/area labels from a place's address string (supports multi-branch "•" addresses).
+ * Strips ward/city prefixes so "P. Hoàng Văn Thụ" does not get mistaken for "Đường Hoàng Văn Thụ".
+ */
+export function extractStreetsFromAddress(address) {
+  if (!address || typeof address !== 'string') return [];
+
+  const branches = address.split(/\s*[•;|]\s*/);
+  const found = [];
+  const seen = new Set();
+
+  for (const rawBranch of branches) {
+    const clean = rawBranch
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/\b(?:CS|CN)\s*\d+\s*:/gi, ' ')
+      .replace(/,\s*(?:P\.|Phường|Q\.|Quận|TP\.|Thành phố|Tỉnh)\b[^,]*/gi, ' ')
+      .trim();
+
+    if (!clean) continue;
+
+    // Prefer explicit "Đường / Phố / KĐT ..." segment first
+    const explicitMatch = clean.match(
+      /(?:Đường|Phố|KĐT)\s+([^,]+?)(?=\s*(?:,|$))/i
+    );
+    const candidate = explicitMatch ? explicitMatch[1] : clean.split(',')[0];
+    const normCandidate = normalizeText(candidate);
+
+    let matchedKnown = false;
+    for (const s of KNOWN_STREET_PATTERNS) {
+      if (normCandidate.includes(s.key)) {
+        if (!seen.has(s.label)) {
+          seen.add(s.label);
+          found.push(s.label);
+        }
+        matchedKnown = true;
+        break;
+      }
+    }
+
+    if (!matchedKnown) {
+      // Fallback: check known patterns against cleaned string (still ward-stripped)
+      const normClean = normalizeText(clean);
+      for (const s of KNOWN_STREET_PATTERNS) {
+        if (normClean.includes(s.key)) {
+          if (!seen.has(s.label)) {
+            seen.add(s.label);
+            found.push(s.label);
+          }
+          matchedKnown = true;
+          break;
+        }
+      }
+    }
+
+    if (!matchedKnown && explicitMatch) {
+      const label = explicitMatch[1]
+        .replace(/\s+\d+[A-Za-z]?$/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (label.length >= 3 && !seen.has(label)) {
+        seen.add(label);
+        found.push(label);
+      }
+    }
+  }
+
+  return found;
+}
+
+/**
+ * Extract street/area filter chips with counts from the current places list.
+ */
+export function extractStreetOptions(places) {
+  if (!Array.isArray(places)) return [];
+  const counts = new Map();
+
+  for (const place of places) {
+    const streets = extractStreetsFromAddress(place?.address);
+    for (const street of streets) {
+      counts.set(street, (counts.get(street) || 0) + 1);
+    }
+  }
+
+  return Array.from(counts.entries())
+    .map(([label, count]) => ({ label, count }))
+    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'vi'));
+}
+
+export const VIBE_TAGS = [
+  {
+    key: 'matcha',
+    label: 'Matcha',
+    match: (p, text) => text.includes('matcha'),
+  },
+  {
+    key: 'coldbrew',
+    label: 'Cold Brew',
+    match: (p, text) => text.includes('cold brew') || text.includes('coldbrew'),
+  },
+  {
+    key: 'tra_hoa_qua',
+    label: 'Trà hoa quả',
+    match: (p, text) =>
+      text.includes('tra hoa qua') ||
+      text.includes('tra trai cay') ||
+      text.includes('trai cay') ||
+      text.includes('hoa qua'),
+  },
+  {
+    key: 'tra_sua',
+    label: 'Trà sữa',
+    match: (p, text) =>
+      text.includes('tra sua') || text.includes('o long') || text.includes('olong'),
+  },
+  {
+    key: 'banh_ngot',
+    label: 'Bánh ngọt',
+    match: (p, text) =>
+      text.includes('cheesecake') ||
+      text.includes('tiramisu') ||
+      text.includes('croissant') ||
+      text.includes('cake') ||
+      text.includes('banh ngot'),
+  },
+  {
+    key: 'ca_phe',
+    label: 'Cà phê',
+    match: (p, text) =>
+      text.includes('ca phe') ||
+      text.includes('cafe') ||
+      text.includes('coffee') ||
+      text.includes('espresso'),
+  },
+  {
+    key: 'an_no',
+    label: 'Đồ ăn / Nướng',
+    match: (p, text) =>
+      ['Nướng / Lẩu', 'Cơm / Trưa', 'Món nước', 'Ăn sáng', 'Ăn vặt'].includes(p.category) ||
+      text.includes('bo nuong') ||
+      text.includes('fast food'),
+  },
+  {
+    key: 'open_247',
+    label: 'Mở 24/7',
+    match: (p) => parseOpeningHours(p?.hours).isAlwaysOpen,
+  },
+];
+
+function buildPlaceSearchBlob(place) {
+  const menuNames = (place?.menu || []).map((m) => m?.name || '').join(' ');
+  return normalizeText(
+    `${place?.name || ''} ${place?.note || ''} ${place?.direction || ''} ${menuNames}`
+  );
+}
+
+/**
+ * Check if a place matches the selected vibe/taste tag key.
+ */
+export function placeMatchesVibe(place, vibeKey) {
+  if (!vibeKey) return true;
+  const tag = VIBE_TAGS.find((t) => t.key === vibeKey);
+  if (!tag) return true;
+  return tag.match(place, buildPlaceSearchBlob(place));
+}
+
+/**
+ * Extract vibe/taste filter chips with counts from the current places list.
+ */
+export function extractVibeOptions(places) {
+  if (!Array.isArray(places)) return [];
+  const blobs = places.map((p) => ({ place: p, blob: buildPlaceSearchBlob(p) }));
+
+  return VIBE_TAGS.map((tag) => ({
+    key: tag.key,
+    label: tag.label,
+    count: blobs.filter(({ place, blob }) => tag.match(place, blob)).length,
+  }))
+    .filter((item) => item.count > 0)
+    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'vi'));
+}
+
+/**
+ * Filter and sort places using search, category, favorite, open-now, budget, street, vibe, and sort criteria.
  */
 export function filterAndSortPlaces(
   places,
@@ -92,6 +291,8 @@ export function filterAndSortPlaces(
     favOnly = false,
     openNowOnly = false,
     budget = 'all',
+    street = '',
+    vibe = '',
     sort = 'newest',
   } = {},
   now = new Date()
@@ -107,6 +308,8 @@ export function filterAndSortPlaces(
     if (favOnly && !p.favorite) return false;
     if (openNowOnly && !isPlaceOpenNow(p, now)) return false;
     if (!matchesBudget(p, budget)) return false;
+    if (street && !extractStreetsFromAddress(p.address).includes(street)) return false;
+    if (vibe && !placeMatchesVibe(p, vibe)) return false;
 
     if (q) {
       const inName = normalizeText(p.name).includes(q);

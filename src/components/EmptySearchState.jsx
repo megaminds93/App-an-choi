@@ -13,6 +13,8 @@ export default function EmptySearchState({
   favOnly,
   openNowOnly,
   budget,
+  street = '',
+  vibe = '',
   sort,
   readOnlyMode,
   onClearSearch,
@@ -20,12 +22,14 @@ export default function EmptySearchState({
   onClearFavOnly,
   onClearOpenNowOnly,
   onResetBudget,
+  onClearStreet,
+  onClearVibe,
   onPickSuggestion,
   onResetAll,
   onOpenAdd,
 }) {
   const suggestions = useMemo(() => {
-    const base = { search, category, favOnly, openNowOnly, budget, sort };
+    const base = { search, category, favOnly, openNowOnly, budget, street, vibe, sort };
     const candidates = [];
 
     if (search.trim()) {
@@ -89,6 +93,30 @@ export default function EmptySearchState({
       }
     }
 
+    if (street && onClearStreet) {
+      const count = filterAndSortPlaces(places, { ...base, street: '' }).length;
+      if (count > 0) {
+        candidates.push({
+          key: 'street',
+          label: `Đường ${street}`,
+          count,
+          action: onClearStreet,
+        });
+      }
+    }
+
+    if (vibe && onClearVibe) {
+      const count = filterAndSortPlaces(places, { ...base, vibe: '' }).length;
+      if (count > 0) {
+        candidates.push({
+          key: 'vibe',
+          label: 'Gu món đã chọn',
+          count,
+          action: onClearVibe,
+        });
+      }
+    }
+
     return candidates.sort((a, b) => b.count - a.count).slice(0, 3);
   }, [
     places,
@@ -97,12 +125,16 @@ export default function EmptySearchState({
     favOnly,
     openNowOnly,
     budget,
+    street,
+    vibe,
     sort,
     onClearSearch,
     onResetCategory,
     onClearFavOnly,
     onClearOpenNowOnly,
     onResetBudget,
+    onClearStreet,
+    onClearVibe,
   ]);
 
   const title = search.trim()

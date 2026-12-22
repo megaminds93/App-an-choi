@@ -1,5 +1,636 @@
 [
   {
+    "id": "a-loi-tea-coffee",
+    "name": "À Lôi Tea & Coffee",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "08:00 – 22:00 (Thứ 2 – CN)",
+    "address": "Lô 2 Đường Bắc Sơn (Ngõ 100 Hoàng Văn Thụ, tổ 93, P. Phan Đình Phùng), TP. Thái Nguyên",
+    "direction": "Ngõ 100 Hoàng Văn Thụ (đối diện Hyundai Bắc Sơn, Gang Kitchen, gần Buffet Time) • Hotline: 0964 969 313 • Fanpage: facebook.com/profile.php?id=61553643707744",
+    "note": "Mỗi ngày là một món quà mà cuộc sống đã ban tặng cho chúng ta. Chuyên Bingsu, Trà Sữa, Cốm - Khoai Môn, Trà Trái Cây, Trà Nướng Vân Nam, Kem - Sữa Chua, Bánh Trứng Gà Non, Trend Ăn Cả Cốc & Chocobomb mùa Giáng Sinh.",
+    "coverId": "cafe",
+    "customCover": "images/a-loi/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=A+Loi+Tea+Coffee+Lo+2+Bac+Son+Thai+Nguyen",
+    "favorite": false,
+    "createdAt": 1796600016000,
+    "isUserSeed": true,
+    "dataVersion": 2,
+    "menu": [
+      {
+        "id": "al-1",
+        "name": "[Bingsu] Bingsu Dâu Tây",
+        "type": "food",
+        "price": 65000,
+        "signature": true,
+        "desc": "Mát lạnh, ngọt ngào • 65k.",
+        "photo": "images/a-loi/dish-al-1.jpg"
+      },
+      {
+        "id": "al-2",
+        "name": "[Bingsu] Bingsu Matcha Đậu Đỏ",
+        "type": "food",
+        "price": 55000,
+        "signature": true,
+        "desc": "Mát lạnh, ngọt ngào • 55k.",
+        "photo": "images/a-loi/dish-al-2.jpg"
+      },
+      {
+        "id": "al-3",
+        "name": "[Bingsu] Bingsu Oreo Socola",
+        "type": "food",
+        "price": 55000,
+        "signature": true,
+        "desc": "Mát lạnh, ngọt ngào • 55k.",
+        "photo": "images/a-loi/dish-al-3.jpg"
+      },
+      {
+        "id": "al-4",
+        "name": "[Bingsu] Bingsu Dưa Lưới",
+        "type": "food",
+        "price": 65000,
+        "signature": true,
+        "desc": "Mát lạnh, ngọt ngào • 65k.",
+        "photo": "images/a-loi/dish-al-4.jpg"
+      },
+      {
+        "id": "al-5",
+        "name": "[Bingsu] Bingsu Xoài Nhiệt Đới",
+        "type": "food",
+        "price": 65000,
+        "signature": true,
+        "desc": "Mát lạnh, ngọt ngào • 65k.",
+        "photo": "images/a-loi/dish-al-5.jpg"
+      },
+      {
+        "id": "al-6",
+        "name": "[Bingsu] Bingsu Đậu Đỏ Hoàng Kim",
+        "type": "food",
+        "price": 55000,
+        "signature": false,
+        "desc": "Mát lạnh, ngọt ngào • 55k.",
+        "photo": "images/a-loi/dish-al-6.jpg"
+      },
+      {
+        "id": "al-7",
+        "name": "[Bingsu] Bingsu Tiramisu",
+        "type": "food",
+        "price": 75000,
+        "signature": true,
+        "desc": "Mát lạnh, ngọt ngào • 75k.",
+        "photo": "images/a-loi/dish-al-7.jpg"
+      },
+      {
+        "id": "al-8",
+        "name": "[Cafe] Cafe Máy",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "25k.",
+        "photo": ""
+      },
+      {
+        "id": "al-9",
+        "name": "[Cafe] Cafe Kem Muối",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": ""
+      },
+      {
+        "id": "al-10",
+        "name": "[Cafe] Cafe Kem Trứng",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": ""
+      },
+      {
+        "id": "al-11",
+        "name": "[Cafe] Bạc Sỉu",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": ""
+      },
+      {
+        "id": "al-12",
+        "name": "[Cafe] Cafe Kem Tiramisu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": ""
+      },
+      {
+        "id": "al-13",
+        "name": "[Cafe] Coldbrew Mơ Má Đào",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": ""
+      },
+      {
+        "id": "al-14",
+        "name": "[Trà Sữa] Hồng Trà Tiramisu",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-15",
+        "name": "[Trà Sữa] Nhài Kem Dẻ Cười",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-16",
+        "name": "[Trà Sữa] Oolong Lài Thơm",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-17",
+        "name": "[Trà Sữa] Trà Sữa Gạo Rang",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-18",
+        "name": "[Trà Sữa] Hồng Trà Shan Mật",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-19",
+        "name": "[Trà Sữa] Sữa Tươi TCDD",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-20",
+        "name": "[Trà Sữa] Sữa Tươi TCDD Kem Trứng",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-21",
+        "name": "[Trà Trái Cây] Dâu Rừng Mơ Má Đào",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-22",
+        "name": "[Trà Trái Cây] Hồng Bì Mơ Muội",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-23",
+        "name": "[Trà Trái Cây] Mãng Cầu Tươi",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-24",
+        "name": "[Trà Trái Cây] Xoài Vàng Chanh Leo",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-25",
+        "name": "[Trà Trái Cây] Lài Vải Nha Đam",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-26",
+        "name": "[Trà Trái Cây] Trà Đào Cam Sả",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-27",
+        "name": "[Trà Trái Cây] Olong Sen Vàng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-28",
+        "name": "[Trà Trái Cây] Chanh Thơm Quảng Đông",
+        "type": "drink",
+        "price": 39000,
+        "signature": false,
+        "desc": "Size M 39k / Size L 45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-29",
+        "name": "[Cốm - Khoai Môn] Nhài Cốm Dẻo",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-30",
+        "name": "[Cốm - Khoai Môn] Sữa Chua Cốm Dẻo",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-31",
+        "name": "[Cốm - Khoai Môn] Cốm Cốt Dừa",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-32",
+        "name": "[Cốm - Khoai Môn] Kiều Mạch Khoai Môn",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-33",
+        "name": "[Cốm - Khoai Môn] Hồng Trà Khoai Môn",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-34",
+        "name": "[Cốm - Khoai Môn] Khoai Môn Cốt Dừa",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Size M 49k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "al-35",
+        "name": "[Kem - Sữa Chua] Sữa Chua Mãng Cầu",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-36",
+        "name": "[Kem - Sữa Chua] Sữa Chua Yến Mạch Hạt Chia",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-37",
+        "name": "[Kem - Sữa Chua] Sữa Chua Trân Châu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "40k.",
+        "photo": ""
+      },
+      {
+        "id": "al-38",
+        "name": "[Kem - Sữa Chua] Sữa Chua Cafe",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "40k.",
+        "photo": ""
+      },
+      {
+        "id": "al-39",
+        "name": "[Kem - Sữa Chua] Sữa Chua Đá",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": ""
+      },
+      {
+        "id": "al-40",
+        "name": "[Kem - Sữa Chua] Kem Ly",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "35k.",
+        "photo": ""
+      },
+      {
+        "id": "al-41",
+        "name": "[Nước Ép] Nước Cam",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-42",
+        "name": "[Nước Ép] Nước Dứa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-43",
+        "name": "[Nước Ép] Nước Cam Dứa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "50k.",
+        "photo": ""
+      },
+      {
+        "id": "al-44",
+        "name": "[Nước Ép] Nước Dưa Hấu",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-45",
+        "name": "[Nước Ép] Nước Chanh Leo",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-46",
+        "name": "[Sinh Tố] Bơ Già Dừa Non",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-47",
+        "name": "[Sinh Tố] Xoài Dừa Non",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-48",
+        "name": "[Sinh Tố] Olong Nhãn Dừa",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-49",
+        "name": "[Sinh Tố] Dâu Machiato",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-50",
+        "name": "[Sinh Tố] Xoài Machiato",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-51",
+        "name": "[Trà Nướng Vân Nam] Shan Mật Táo Đỏ",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Hương trà ấm nồng, vị thảo mộc tự nhiên • Cốc 45k / Ấm 65k.",
+        "photo": "images/a-loi/dish-al-51.jpg"
+      },
+      {
+        "id": "al-52",
+        "name": "[Trà Nướng Vân Nam] Trà Gạo Thảo Mộc",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cốc 45k / Ấm 65k.",
+        "photo": ""
+      },
+      {
+        "id": "al-53",
+        "name": "[Trà Nướng Vân Nam] Shan Mật Gừng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cốc 45k / Ấm 65k.",
+        "photo": ""
+      },
+      {
+        "id": "al-54",
+        "name": "[Trà Nướng Vân Nam] Trà Cúc Thảo Mộc",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cốc 45k / Ấm 65k.",
+        "photo": ""
+      },
+      {
+        "id": "al-55",
+        "name": "[Trà Nướng Vân Nam] Trà Đào Cam Quế",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Cốc 45k / Ấm 65k.",
+        "photo": ""
+      },
+      {
+        "id": "al-56",
+        "name": "[Cacao - Matcha] Matcha Latte",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-57",
+        "name": "[Cacao - Matcha] Matcha Latte Kem Cheese",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-58",
+        "name": "[Cacao - Matcha] Cacao",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "45k.",
+        "photo": ""
+      },
+      {
+        "id": "al-59",
+        "name": "[Cacao - Matcha] Cacao Kem Muối",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-60",
+        "name": "[Cacao - Matcha] Cacao Kem Trứng",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-61",
+        "name": "[Cacao - Matcha] Cacao Kem Tiramisu",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "49k.",
+        "photo": ""
+      },
+      {
+        "id": "al-62",
+        "name": "[Trend Ăn Cả Cốc] Matcha Latte Kem Cheese",
+        "type": "drink",
+        "price": 59000,
+        "signature": true,
+        "desc": "Uống xong ăn cả cốc ốc quế giòn • 59k.",
+        "photo": "images/a-loi/dish-al-62.jpg"
+      },
+      {
+        "id": "al-63",
+        "name": "[Trend Ăn Cả Cốc] Nhài Kem Dẻ Cười",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Uống xong ăn cả cốc ốc quế giòn • 59k.",
+        "photo": ""
+      },
+      {
+        "id": "al-64",
+        "name": "[Trend Ăn Cả Cốc] Hồng Trà Tiramisu",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Uống xong ăn cả cốc ốc quế giòn • 59k.",
+        "photo": ""
+      },
+      {
+        "id": "al-65",
+        "name": "[Trend Ăn Cả Cốc] Cacao Kem Trứng",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Uống xong ăn cả cốc ốc quế giòn • 59k.",
+        "photo": ""
+      },
+      {
+        "id": "al-66",
+        "name": "[Bánh & Đặc Biệt] Bánh Trứng Gà Non",
+        "type": "food",
+        "price": 30000,
+        "signature": false,
+        "desc": "30k.",
+        "photo": "images/a-loi/dish-al-66.jpg"
+      },
+      {
+        "id": "al-67",
+        "name": "[Bánh & Đặc Biệt] Bánh Trứng Mix Kem",
+        "type": "food",
+        "price": 49000,
+        "signature": true,
+        "desc": "49k.",
+        "photo": "images/a-loi/dish-al-67.jpg"
+      },
+      {
+        "id": "al-68",
+        "name": "[Bánh & Đặc Biệt] Chocobomb Mùa Giáng Sinh",
+        "type": "drink",
+        "price": 59000,
+        "signature": true,
+        "desc": "Chocobomb ấm ngọt mùa Giáng Sinh • 59k.",
+        "photo": "images/a-loi/dish-al-68.jpg"
+      }
+    ]
+  },
+  {
     "id": "la-charm",
     "name": "La Charm",
     "category": "Cà phê / Trà",

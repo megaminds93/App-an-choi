@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import seedPlaces from '../src/data/places.json';
 import {
+  extractStreetOptions,
+  extractStreetsFromAddress,
+  extractVibeOptions,
   filterAndSortPlaces,
   getOpenStatus,
   isPlaceOpenNow,
@@ -189,9 +192,10 @@ describe('filterAndSortPlaces', () => {
 
   it('performs accent-insensitive search across name, address, and menu items', () => {
     const matchaRes = filterAndSortPlaces(seedPlaces, { search: 'matcha' });
-    expect(matchaRes).toHaveLength(12);
+    expect(matchaRes).toHaveLength(13);
     expect(matchaRes.map((p) => p.id)).toEqual(
       expect.arrayContaining([
+        'a-loi-tea-coffee',
         'la-charm',
         'diep-tra',
         'the-o-xin-chao',
@@ -240,7 +244,41 @@ describe('filterAndSortPlaces', () => {
     expect(byFav[0].rating).toBe(4.8);
 
     const byNewest = filterAndSortPlaces(seedPlaces, { sort: 'newest' });
-    expect(byNewest).toHaveLength(14);
-    expect(byNewest[0].id).toBe('la-charm');
+    expect(byNewest).toHaveLength(15);
+    expect(byNewest[0].id).toBe('a-loi-tea-coffee');
+  });
+
+  it('extracts streets accurately without matching ward names and filters by street & vibe', () => {
+    expect(
+      extractStreetsFromAddress(
+        'Số 204 Đường Bắc Sơn, P. Hoàng Văn Thụ, TP. Thái Nguyên (Đối diện The King Hotel)'
+      )
+    ).toEqual(['Bắc Sơn']);
+
+    expect(
+      extractStreetsFromAddress(
+        'CS1: 106 Đường Bắc Sơn, Phan Đình Phùng, Thái Nguyên • CS2: KĐT Hồ Xương Rồng (HRJR+47Q), Phan Đình Phùng, Thái Nguyên'
+      )
+    ).toEqual(['Bắc Sơn', 'Hồ Xương Rồng']);
+
+    const streets = extractStreetOptions(seedPlaces);
+    expect(streets.find((s) => s.label === 'Phan Bội Châu')?.count).toBe(4);
+    expect(streets.find((s) => s.label === 'Bắc Sơn')?.count).toBe(4);
+
+    const pbcPlaces = filterAndSortPlaces(seedPlaces, { street: 'Phan Bội Châu' });
+    expect(pbcPlaces.map((p) => p.id)).toEqual(
+      expect.arrayContaining([
+        'diep-tra',
+        'the-o-xin-chao',
+        'bep-mya-bo-nuong-pho-co',
+        'november-thai-nguyen',
+      ])
+    );
+
+    const vibes = extractVibeOptions(seedPlaces);
+    expect(vibes.find((v) => v.key === 'open_247')?.count).toBe(1);
+
+    const open247 = filterAndSortPlaces(seedPlaces, { vibe: 'open_247' });
+    expect(open247.map((p) => p.id)).toEqual(['sun-tea-cafe-cake']);
   });
 });

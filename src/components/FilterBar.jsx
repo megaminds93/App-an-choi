@@ -1,6 +1,6 @@
 /* Lucian UX/UI Prompt #039 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#039 */
 import { useCallback, useEffect, useLayoutEffect, useRef } from 'react';
-import { Clock, Heart, Search, XCircle } from 'lucide-react';
+import { Clock, Heart, MapPin, Search, Sparkles, XCircle } from 'lucide-react';
 import { BUDGET_OPTIONS, CATEGORIES, SORT_OPTIONS } from '../data/constants';
 import '../styles/lucian-039.css';
 
@@ -19,6 +19,13 @@ export default function FilterBar({
   openNowOnly = false,
   onToggleOpenNowOnly,
   openCount = 0,
+  street = '',
+  onStreetChange,
+  streetOptions = [],
+  vibe = '',
+  onVibeChange,
+  vibeOptions = [],
+  searchInputRef,
 }) {
   const tabsTrackRef = useRef(null);
   const pillRef = useRef(null);
@@ -81,6 +88,8 @@ export default function FilterBar({
         <div className="relative flex-1">
           <Search className="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
           <input
+            ref={searchInputRef}
+            id="placeSearchInput"
             type="text"
             value={search}
             onChange={(e) => onSearchChange(e.target.value)}
@@ -194,6 +203,59 @@ export default function FilterBar({
           })}
         </div>
       </div>
+
+      {(streetOptions.length > 0 || vibeOptions.length > 0) && (
+        <div
+          className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1 border-t border-stone-100"
+          aria-label="Lọc nhanh theo tuyến đường và gu món"
+        >
+          {vibeOptions.map((item) => {
+            const active = vibe === item.key;
+            return (
+              <button
+                key={`vibe-${item.key}`}
+                type="button"
+                aria-pressed={active}
+                onClick={() => onVibeChange?.(active ? '' : item.key)}
+                className={`shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold border transition cursor-pointer ${
+                  active
+                    ? 'bg-terracotta-500 text-white border-transparent shadow-xs'
+                    : 'bg-amber-50/70 text-amber-800 border-amber-200/80 hover:bg-amber-100'
+                }`}
+              >
+                <Sparkles className="w-3 h-3 shrink-0" />
+                <span>{item.label}</span>
+                <span className={active ? 'opacity-85' : 'opacity-65'}>({item.count})</span>
+              </button>
+            );
+          })}
+
+          {vibeOptions.length > 0 && streetOptions.length > 0 && (
+            <span className="h-4 w-px bg-stone-200 shrink-0 mx-0.5" aria-hidden="true" />
+          )}
+
+          {streetOptions.map((item) => {
+            const active = street === item.label;
+            return (
+              <button
+                key={`street-${item.label}`}
+                type="button"
+                aria-pressed={active}
+                onClick={() => onStreetChange?.(active ? '' : item.label)}
+                className={`shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold border transition cursor-pointer ${
+                  active
+                    ? 'bg-espresso text-white border-transparent shadow-xs'
+                    : 'bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100'
+                }`}
+              >
+                <MapPin className="w-3 h-3 shrink-0" />
+                <span>{item.label}</span>
+                <span className={active ? 'opacity-80' : 'opacity-60'}>({item.count})</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
     </section>
   );
 }

@@ -1,9 +1,25 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Download, RotateCcw, Sparkles, Upload, X } from 'lucide-react';
+import {
+  ArrowUp,
+  Download,
+  LayoutGrid,
+  List,
+  RotateCcw,
+  Search,
+  Sparkles,
+  Square,
+  Upload,
+  X,
+} from 'lucide-react';
 import seedPlaces from './data/places.json';
 import { BANNER_KEY, CLOUD_URL_KEY } from './data/constants';
 import { normalizeCloudUrl } from './utils/format';
-import { filterAndSortPlaces, isPlaceOpenNow } from './utils/filters';
+import {
+  extractStreetOptions,
+  extractVibeOptions,
+  filterAndSortPlaces,
+  isPlaceOpenNow,
+} from './utils/filters';
 import {
   exportPlacesJson,
   parseImportedPlacesJson,
@@ -32,6 +48,21 @@ import ToastContainer from './components/ToastContainer';
 import EmptySearchState from './components/EmptySearchState';
 import { ChristmasSnowfall, useChristmasSeason } from './components/ChristmasDecor';
 
+const VIEW_MODE_KEY = 'hom-nay-an-gi-view-mode';
+const VIEW_MODES = [
+  { key: 'cards', label: 'Thẻ lớn', icon: Square },
+  { key: 'grid', label: 'Lưới', icon: LayoutGrid },
+  { key: 'compact', label: 'Gọn', icon: List },
+];
+
+function getInitialViewMode() {
+  try {
+    const saved = localStorage.getItem(VIEW_MODE_KEY);
+    if (saved === 'cards' || saved === 'grid' || saved === 'compact') return saved;
+  } catch (e) {}
+  return 'cards';
+}
+
 export default function App() {
   const initialCtx = useMemo(() => getShareContext(), []);
 
@@ -41,7 +72,12 @@ export default function App() {
   const [favOnly, setFavOnly] = useState(false);
   const [openNowOnly, setOpenNowOnly] = useState(false);
   const [budget, setBudget] = useState('all');
+  const [street, setStreet] = useState('');
+  const [vibe, setVibe] = useState('');
   const [sort, setSort] = useState('newest');
+  const [viewMode, setViewMode] = useState(getInitialViewMode);
+  const [showScrollTools, setShowScrollTools] = useState(false);
+  const searchInputRef = useRef(null);
 
   const [bannerDismissed, setBannerDismissed] = useState(() => {
     try {
@@ -279,6 +315,35 @@ export default function App() {
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [activeDish, confirmState, isSyncOpen, isFormOpen, isPickerOpen, activeDetailId]);
 
+  useEffect(() => {
+    try {
+      localStorage.setItem(VIEW_MODE_KEY, viewMode);
+    } catch (e) {}
+  }, [viewMode]);
+
+  useEffect(() => {
+    const onScroll = () => {
+      setShowScrollTools(window.scrollY > 360);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  const handleScrollToTop = useCallback(() => {
+    window.scrollTo?.({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const handleQuickSearch = useCallback(() => {
+    window.scrollTo?.({ top: 0, behavior: 'smooth' });
+    setTimeout(() => {
+      searchInputRef.current?.focus({ preventScroll: true });
+    }, 180);
+  }, []);
+
+  const streetOptions = useMemo(() => extractStreetOptions(places), [places]);
+  const vibeOptions = useMemo(() => extractVibeOptions(places), [places]);
+
   const filteredPlaces = useMemo(
     () =>
       filterAndSortPlaces(places, {
@@ -287,9 +352,11 @@ export default function App() {
         favOnly,
         openNowOnly,
         budget,
+        street,
+        vibe,
         sort,
       }),
-    [places, search, category, favOnly, openNowOnly, budget, sort]
+    [places, search, category, favOnly, openNowOnly, budget, street, vibe, sort]
   );
 
   const favCount = useMemo(() => places.filter((p) => p.favorite).length, [places]);
@@ -379,6 +446,8 @@ export default function App() {
     setFavOnly(false);
     setOpenNowOnly(false);
     setBudget('all');
+    setStreet('');
+    setVibe('');
   };
 
   const handleExportJson = () => {
@@ -578,55 +647,118 @@ export default function App() {
         openNowOnly={openNowOnly}
         onToggleOpenNowOnly={() => setOpenNowOnly((prev) => !prev)}
         openCount={openCount}
+        street={street}
+        onStreetChange={setStreet}
+        streetOptions={streetOptions}
+        vibe={vibe}
+        onVibeChange={setVibe}
+        vibeOptions={vibeOptions}
+        searchInputRef={searchInputRef}
       />
 
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-stone-600 px-0.5">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 flex-wrap">
           <span className="font-semibold text-espresso">Hiển thị {filteredPlaces.length} quán</span>
           <span className="text-stone-300">•</span>
           <span>{totalDishesCount} món trong thực đơn</span>
+          {(street || vibe) && (
+            <button
+              type="button"
+              onClick={() => {
+                setStreet('');
+                setVibe('');
+              }}
+              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-terracotta-50 text-terracotta-600 text-[11px] font-semibold hover:opacity-85 transition cursor-pointer"
+            >
+              <span>
+                {[street && `Đường ${street}`, vibe && vibeOptions.find((v) => v.key === vibe)?.label]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </span>
+              <X className="w-3 h-3" />
+            </button>
+          )}
         </div>
 
-        {!readOnlyMode && (
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={handleExportJson}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer"
-            >
-              <Download className="w-3.5 h-3.5" />
-              <span>Sao lưu JSON</span>
-            </button>
-
-            <label className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer">
-              <Upload className="w-3.5 h-3.5" />
-              <span>Nhập JSON</span>
-              <input
-                type="file"
-                accept=".json,application/json"
-                onChange={handleImportJson}
-                className="hidden"
-              />
-            </label>
-
-            <button
-              type="button"
-              onClick={handleResetSample}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-500 hover:text-terracotta-600 hover:bg-terracotta-50 transition cursor-pointer"
-            >
-              <RotateCcw className="w-3.5 h-3.5" />
-              <span>Khôi phục mẫu</span>
-            </button>
+        <div className="flex items-center gap-2 flex-wrap">
+          <div
+            role="group"
+            aria-label="Chế độ hiển thị danh sách"
+            className="inline-flex items-center p-0.5 rounded-xl bg-stone-100 border border-stone-200/80"
+          >
+            {VIEW_MODES.map(({ key, label, icon: Icon }) => {
+              const active = viewMode === key;
+              return (
+                <button
+                  key={key}
+                  type="button"
+                  aria-label={`Xem kiểu ${label}`}
+                  aria-pressed={active}
+                  title={`Xem kiểu ${label}`}
+                  onClick={() => setViewMode(key)}
+                  className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-semibold transition cursor-pointer ${
+                    active
+                      ? 'bg-white text-espresso shadow-xs'
+                      : 'text-stone-500 hover:text-espresso'
+                  }`}
+                >
+                  <Icon className="w-3.5 h-3.5" />
+                  <span className="hidden sm:inline">{label}</span>
+                </button>
+              );
+            })}
           </div>
-        )}
+
+          {!readOnlyMode && (
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={handleExportJson}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Sao lưu JSON</span>
+              </button>
+
+              <label className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-600 hover:text-espresso hover:bg-stone-200/60 transition cursor-pointer">
+                <Upload className="w-3.5 h-3.5" />
+                <span>Nhập JSON</span>
+                <input
+                  type="file"
+                  accept=".json,application/json"
+                  onChange={handleImportJson}
+                  className="hidden"
+                />
+              </label>
+
+              <button
+                type="button"
+                onClick={handleResetSample}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-stone-500 hover:text-terracotta-600 hover:bg-terracotta-50 transition cursor-pointer"
+              >
+                <RotateCcw className="w-3.5 h-3.5" />
+                <span>Khôi phục mẫu</span>
+              </button>
+            </div>
+          )}
+        </div>
       </div>
 
       {filteredPlaces.length > 0 ? (
-        <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <section
+          className={
+            viewMode === 'compact'
+              ? 'grid grid-cols-1 md:grid-cols-2 gap-2.5'
+              : viewMode === 'grid'
+                ? 'grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-4'
+                : 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5'
+          }
+        >
           {filteredPlaces.map((place) => (
             <PlaceCard
               key={place.id}
               place={place}
+              viewMode={viewMode}
               onSelect={handleOpenDetail}
               onToggleFavorite={handleToggleFavorite}
             />
@@ -640,6 +772,8 @@ export default function App() {
           favOnly={favOnly}
           openNowOnly={openNowOnly}
           budget={budget}
+          street={street}
+          vibe={vibe}
           sort={sort}
           readOnlyMode={readOnlyMode}
           onClearSearch={() => setSearch('')}
@@ -647,6 +781,8 @@ export default function App() {
           onClearFavOnly={() => setFavOnly(false)}
           onClearOpenNowOnly={() => setOpenNowOnly(false)}
           onResetBudget={() => setBudget('all')}
+          onClearStreet={() => setStreet('')}
+          onClearVibe={() => setVibe('')}
           onPickSuggestion={(q) => setSearch(q)}
           onResetAll={handleResetFilters}
           onOpenAdd={() => {
@@ -654,6 +790,29 @@ export default function App() {
             setIsFormOpen(true);
           }}
         />
+      )}
+
+      {showScrollTools && !isAnyModalOpen && (
+        <div className="fixed right-4 bottom-20 sm:bottom-6 z-30 flex flex-col gap-2">
+          <button
+            type="button"
+            onClick={handleQuickSearch}
+            aria-label="Tìm nhanh"
+            title="Tìm nhanh"
+            className="w-10 h-10 rounded-full bg-white text-espresso border border-stone-200/90 shadow-lg hover:scale-105 active:scale-95 flex items-center justify-center transition cursor-pointer"
+          >
+            <Search className="w-4 h-4 text-terracotta-500" />
+          </button>
+          <button
+            type="button"
+            onClick={handleScrollToTop}
+            aria-label="Lên đầu trang"
+            title="Lên đầu trang"
+            className="w-10 h-10 rounded-full bg-terracotta-500 hover:bg-terracotta-600 text-white shadow-lg hover:scale-105 active:scale-95 flex items-center justify-center transition cursor-pointer"
+          >
+            <ArrowUp className="w-4 h-4" />
+          </button>
+        </div>
       )}
 
       <DetailModal
