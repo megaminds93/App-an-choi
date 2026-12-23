@@ -1,5 +1,510 @@
 [
   {
+    "id": "cello-tra-sua-matcha",
+    "name": "CELLO — Trà sữa, Matcha",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "07:30 – 22:30 (Thứ 2 – CN)",
+    "address": "476 Đường Lương Ngọc Quyến, TP. Thái Nguyên",
+    "direction": "Hotline: 0333.822.595 • Fanpage: facebook.com/profile.php?id=61584732156870",
+    "note": "Bảng giá áp dụng từ 21/03/2026 (đơn vị nghìn đồng). Nhóm Hồng Trà, Olong, Trà Đậm Vị có sẵn topping trân châu (trừ Caramel tiramisu). Nhóm Matcha dùng sữa Meiji, Oatside (M 500ml / L 700ml).",
+    "coverId": "cafe",
+    "customCover": "images/cello/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.5853,105.8326",
+    "favorite": false,
+    "createdAt": 1796600017000,
+    "isUserSeed": true,
+    "dataVersion": 4,
+    "menu": [
+      {
+        "id": "cl-1",
+        "name": "[Hồng Trà] Phấn trà sương thu",
+        "type": "drink",
+        "price": 38000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 38k / Size L 43k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-2",
+        "name": "[Hồng Trà] Hồng trà sữa vị hạt dẻ/hạnh nhân",
+        "type": "drink",
+        "price": 33000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 33k / Size L 38k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-3",
+        "name": "[Hồng Trà] Latte coffee sữa",
+        "type": "drink",
+        "price": 33000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 33k / Size L 38k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-4",
+        "name": "[Hồng Trà] Caramel tiramisu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Không topping • Size M 40k / Size L 50k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-5",
+        "name": "[Olong] Phong lan sữa nướng",
+        "type": "drink",
+        "price": 33000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 33k / Size L 38k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-6",
+        "name": "[Olong] Olong Amon",
+        "type": "drink",
+        "price": 33000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 33k / Size L 38k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-7",
+        "name": "[Olong] Phong lan hoàng kim cheese",
+        "type": "drink",
+        "price": 38000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 38k / Size L 43k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-8",
+        "name": "[Olong] Olong mộc nhài sữa",
+        "type": "drink",
+        "price": 33000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 33k / Size L 38k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-9",
+        "name": "[Olong] Mộc li cheese",
+        "type": "drink",
+        "price": 38000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 38k / Size L 43k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-10",
+        "name": "[Trà Đậm Vị] Shan tuyết mật",
+        "type": "drink",
+        "price": 38000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 38k / Size L 43k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-11",
+        "name": "[Trà Đậm Vị] Phong lan xanh",
+        "type": "drink",
+        "price": 38000,
+        "signature": false,
+        "desc": "Sẵn topping trân châu • Size M 38k / Size L 43k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-12",
+        "name": "[Matcha] Matcha Latte",
+        "type": "drink",
+        "price": 43000,
+        "signature": true,
+        "desc": "Dùng sữa Meiji, Oatside • Size M (500ml) 43k / Size L (700ml) 57k.",
+        "photo": "images/cello/dish-cl-12.jpg"
+      },
+      {
+        "id": "cl-13",
+        "name": "[Matcha] Matcha Caramel",
+        "type": "drink",
+        "price": 47000,
+        "signature": false,
+        "desc": "Dùng sữa Meiji, Oatside • Size M (500ml) 47k / Size L (700ml) 62k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-14",
+        "name": "[Matcha] CoCo Matcha",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "Dùng sữa Meiji, Oatside • Size M (500ml) 42k / Size L (700ml) 52k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-15",
+        "name": "[Matcha] Matcha kem dâu",
+        "type": "drink",
+        "price": 53000,
+        "signature": true,
+        "desc": "Dùng sữa Meiji, Oatside • Size M (500ml) 53k / Size L (700ml) 67k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-16",
+        "name": "[Matcha] Phú Sĩ (kem mặn/kem cheese)",
+        "type": "drink",
+        "price": 53000,
+        "signature": false,
+        "desc": "Dùng sữa Meiji, Oatside • Size M (500ml) 53k / Size L (700ml) 67k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-17",
+        "name": "[Matcha] Bồng bềnh",
+        "type": "drink",
+        "price": 53000,
+        "signature": false,
+        "desc": "Dùng sữa Meiji, Oatside • Size M (500ml) 53k / Size L (700ml) 67k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-18",
+        "name": "[Matcha] Coco Hạnh Phúc",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Dùng sữa Meiji, Oatside • Size M (500ml) 35k / Size L (700ml) 40k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-19",
+        "name": "[Choco] Choco tiramisu",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Size M 45k.",
+        "photo": "images/cello/dish-cl-19.jpg"
+      },
+      {
+        "id": "cl-20",
+        "name": "[Choco] Choco Bana",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-21",
+        "name": "[Choco] Black forest Chocolate",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-22",
+        "name": "[Nóng] Matcha latte",
+        "type": "drink",
+        "price": 43000,
+        "signature": false,
+        "desc": "Đồ nóng • Size M 43k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-23",
+        "name": "[Nóng] Choco Bana",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Đồ nóng • Size M 45k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-24",
+        "name": "[Nóng] Choco yến mạch",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Đồ nóng • Size M 40k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-25",
+        "name": "[Trà Hoa Quả] Trà Tropical",
+        "type": "drink",
+        "price": 33000,
+        "signature": true,
+        "desc": "Size M 33k / Size L 37k.",
+        "photo": "images/cello/dish-cl-25.jpg"
+      },
+      {
+        "id": "cl-26",
+        "name": "[Trà Hoa Quả] Trà xoài Hawaii",
+        "type": "drink",
+        "price": 33000,
+        "signature": false,
+        "desc": "Size M 33k / Size L 37k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-27",
+        "name": "[Trà Hoa Quả] Trà mộng cam hồng",
+        "type": "drink",
+        "price": 33000,
+        "signature": false,
+        "desc": "Size M 33k / Size L 37k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-28",
+        "name": "[Trà Hoa Quả] Trà tứ quý",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Size M 35k / Size L 39k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-29",
+        "name": "[Trà Hoa Quả] Trà lài vải hoa hồng",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Size M 35k / Size L 39k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-30",
+        "name": "[Trà Hoa Quả] Trà olong me đác",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Size M 35k / Size L 39k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-31",
+        "name": "[Sữa Chua] Sữa chua Kiều mạch",
+        "type": "drink",
+        "price": 43000,
+        "signature": false,
+        "desc": "Size L 43k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-32",
+        "name": "[Sữa Chua] Sữa chua trân châu sợi",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "Size L 35k.",
+        "photo": ""
+      },
+      {
+        "id": "cl-40",
+        "name": "[Món Mới] Matcha Biscoff",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Matcha Nhật Bản, trà sữa caramel, sữa tươi, kem sữa và vụn bánh Biscoff giòn (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-40.jpg"
+      },
+      {
+        "id": "cl-41",
+        "name": "[Món Mới] Matcha Kem Khoai Môn",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Matcha kết hợp sữa tươi và lớp kem khoai môn tím béo mịn (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-41.jpg"
+      },
+      {
+        "id": "cl-42",
+        "name": "[Món Mới] Trà Bưởi Mật Ong",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà đậm vị thanh mát cùng tép bưởi hồng mật ong (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-42.jpg"
+      },
+      {
+        "id": "cl-43",
+        "name": "[Món Mới] Trà Sữa Bánh Quy Biscoff",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà sữa caramel Biscoff kèm trân châu và vụn bánh quy Biscoff (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-43.jpg"
+      },
+      {
+        "id": "cl-44",
+        "name": "[Món Mới] Sữa Dừa Khoai Môn",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Sữa dừa béo thơm kết hợp lớp kem khoai môn tím (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-44.jpg"
+      },
+      {
+        "id": "cl-45",
+        "name": "[Món Mới] Ô Long Kem Sen Nhãn",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà sữa ô long phủ kem béo và topping hạt sen nhãn (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-45.jpg"
+      },
+      {
+        "id": "cl-46",
+        "name": "[Món Mới] Houjicha Creamy",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà gạo rang Houjicha đậm vị phủ lớp kem béo mịn (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-46.jpg"
+      },
+      {
+        "id": "cl-47",
+        "name": "[Món Mới] Houjicha Latte",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà gạo rang Houjicha hòa quyện sữa tươi mát lạnh (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-47.jpg"
+      },
+      {
+        "id": "cl-48",
+        "name": "[Món Mới] Coco Taro",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Nước dừa tươi thanh mát kết hợp lớp kem khoai môn tím béo mịn (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-48.jpg"
+      },
+      {
+        "id": "cl-49",
+        "name": "[Món Mới] Ô Long Dẻo Kem Cốm",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Bán vào Thứ 2 & Thứ 6 • Trà ô long dẻo thơm hương cốm kết hợp lớp kem cốm béo mịn (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-49.jpg"
+      },
+      {
+        "id": "cl-50",
+        "name": "[Món Mới] Lục Trà Khoai Môn",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Bán vào Thứ 5 & Chủ Nhật • Lục trà thanh mát kết hợp khoai môn nghiền dẻo bùi (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-50.jpg"
+      },
+      {
+        "id": "cl-51",
+        "name": "[Món Mới] Trà Nho Xanh Sữa",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà nho xanh tươi mát cùng nho xanh tươi và lát chanh vàng (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-51.jpg"
+      },
+      {
+        "id": "cl-52",
+        "name": "[Món Mới] Trà Lựu Nho Xanh",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà lựu đỏ tươi mát kết hợp nho xanh tươi và lát chanh vàng (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-52.jpg"
+      },
+      {
+        "id": "cl-53",
+        "name": "[Món Mới] Hồng Trà Kem Tiramisu",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Hồng trà sữa kèm trân châu đen, xốt sô cô la và lớp kem tiramisu rắc bột ca cao (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-53.jpg"
+      },
+      {
+        "id": "cl-54",
+        "name": "[Món Mới] Trà Xoài Kem Cheese",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà xoài vàng đậm vị hòa quyện lớp kem cheese béo mịn và topping xoài tươi cắt hạt lựu (món mới, chưa cập nhật giá).",
+        "photo": "images/cello/dish-cl-54.jpg"
+      },
+      {
+        "id": "cl-33",
+        "name": "[Topping] Trân châu đen",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Topping gọi thêm (8k).",
+        "photo": ""
+      },
+      {
+        "id": "cl-34",
+        "name": "[Topping] Trân châu hoàng kim",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Topping gọi thêm (8k).",
+        "photo": ""
+      },
+      {
+        "id": "cl-35",
+        "name": "[Topping] Trân châu trắng 3Q",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "Topping gọi thêm (8k).",
+        "photo": ""
+      },
+      {
+        "id": "cl-36",
+        "name": "[Topping] Nha đam",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "Topping gọi thêm (5k).",
+        "photo": ""
+      },
+      {
+        "id": "cl-37",
+        "name": "[Topping] Kem mặn",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "cl-38",
+        "name": "[Topping] Kem cheese",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "cl-39",
+        "name": "[Topping] Kem hạt dẻ cười",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "a-loi-tea-coffee",
     "name": "À Lôi Tea & Coffee",
     "category": "Cà phê / Trà",

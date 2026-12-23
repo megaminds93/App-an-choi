@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 13 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 14 quán')).toBeInTheDocument();
+    expect(screen.getByText('CELLO — Trà sữa, Matcha')).toBeInTheDocument();
     expect(screen.getByText('À Lôi Tea & Coffee')).toBeInTheDocument();
     expect(screen.getByText('La Charm')).toBeInTheDocument();
     expect(screen.getByText('Diệp Trà')).toBeInTheDocument();
@@ -190,6 +191,16 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const aLoiCover = screen.getByRole('img', { name: 'À Lôi Tea & Coffee' });
     expect(aLoiCover).toHaveAttribute('src', 'images/a-loi/cover.jpg');
+
+    const celloCover = screen.getByRole('img', { name: 'CELLO — Trà sữa, Matcha' });
+    expect(celloCover).toHaveAttribute('src', 'images/cello/cover.jpg');
+
+    await user.click(screen.getByText('CELLO — Trà sữa, Matcha'));
+    const celloModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(within(celloModal).getByText('476 Đường Lương Ngọc Quyến, TP. Thái Nguyên')).toBeInTheDocument();
+    expect(within(celloModal).getByText('[Matcha] Matcha Latte')).toBeInTheDocument();
+    expect(within(celloModal).getByText('[Topping] Kem hạt dẻ cười')).toBeInTheDocument();
+    await user.click(within(celloModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     await user.click(screen.getByText('À Lôi Tea & Coffee'));
     const aLoiModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
@@ -466,7 +477,7 @@ describe('RandomPicker component', () => {
       expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
 
       fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
-      expect(screen.getByText('Tìm thấy 11 quán phù hợp')).toBeInTheDocument();
+      expect(screen.getByText('Tìm thấy 12 quán phù hợp')).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
       expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();
