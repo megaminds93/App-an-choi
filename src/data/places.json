@@ -1,5 +1,321 @@
 [
   {
+    "id": "khau-may",
+    "name": "Khau Mây — Hương trong Nếp Trà",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "07:30 – 22:30 (Thứ 2 – CN)",
+    "address": "65 Hoàng Văn Thụ, TP. Thái Nguyên",
+    "direction": "Hotline: 091 951 09 55 • Fanpage: facebook.com/khaumay.thainguyen",
+    "note": "Khau Mây khởi nguồn từ gốc núi Quân Chu — cốt trà Shan nguyên bản (Trà sữa Shan, Cold brew Shan, Matcha & Bánh). Hai cỡ ly: Size Mây / Size Lên Mây. Tùy chọn Đường (100% / 50% / 30%) & Đá (100% / 50%). Có giao hàng GrabFood & ShopeeFood.",
+    "coverId": "cafe",
+    "customCover": "images/khau-may/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.59217,105.8345",
+    "favorite": false,
+    "createdAt": 1796600018000,
+    "isUserSeed": true,
+    "dataVersion": 5,
+    "menu": [
+      {
+        "id": "km-1",
+        "name": "[Nếp Hương] Shan Mơ Màng",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Hồng trà Shan · mơ Tây Bắc • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-1.jpg"
+      },
+      {
+        "id": "km-2",
+        "name": "[Nếp Hương] Shan Cam Đào",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Hồng trà Shan · cam · đào • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-2.jpg"
+      },
+      {
+        "id": "km-3",
+        "name": "[Nếp Hương] Shan Đào Lạc Tiên",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Hồng trà Shan · đào · chanh dây • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-3.jpg"
+      },
+      {
+        "id": "km-4",
+        "name": "[Nếp Hương] Shan Thanh Vải",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Hồng trà Shan · vải · chanh vàng • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-4.jpg"
+      },
+      {
+        "id": "km-5",
+        "name": "[Nếp Xanh] Shan Xanh Chanh Vàng",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "Cold brew Shan Xanh · chanh vàng • Size Mây 49k / Size Lên Mây 59k.",
+        "photo": "images/khau-may/dish-km-5.jpg"
+      },
+      {
+        "id": "km-6",
+        "name": "[Nếp Xanh] Hồng Shan Liên Nhãn",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Cold brew Shan Hồng · nhãn · hạt sen · thạch hoa mộc • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-6.jpg"
+      },
+      {
+        "id": "km-7",
+        "name": "[Nếp Xanh] Hồng Shan Mộc Hương",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Cold brew Shan Hồng ủ hoa mộc · thạch hoa mộc • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-7.jpg"
+      },
+      {
+        "id": "km-8",
+        "name": "[Nếp Xanh] Shan Khế Đồng Xanh",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Cold brew Shan Hồng · cốt chanh leo · khế · thạch xí muội • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-8.jpg"
+      },
+      {
+        "id": "km-9",
+        "name": "[Nếp Xanh] Shan Xí Muội Dâu Tằm",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Cold brew Shan Xanh · dâu tằm · thạch xí muội · hạt nổ • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-9.jpg"
+      },
+      {
+        "id": "km-10",
+        "name": "[Nếp Xanh] Shan Chanh Gừng Ấm",
+        "type": "drink",
+        "price": 39000,
+        "signature": false,
+        "desc": "Cold brew Shan Xanh · chanh · gừng • Size Mây 39k.",
+        "photo": "images/khau-may/dish-km-10.jpg"
+      },
+      {
+        "id": "km-32",
+        "name": "[Nếp Xanh] Shan Mật Dừa",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà Shan Tuyết, mật dừa thanh dịu và hạt sen bùi ngọt (món mới, chưa cập nhật giá).",
+        "photo": "images/khau-may/dish-km-32.jpg"
+      },
+      {
+        "id": "km-33",
+        "name": "[Nếp Xanh] Hồng Shan Quýt Mật",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Hồng trà Shan Tuyết kết hợp mật quýt ngọt dịu và múi quýt mật mọng nước (món mới, chưa cập nhật giá).",
+        "photo": "images/khau-may/dish-km-33.jpg"
+      },
+      {
+        "id": "km-11",
+        "name": "[Nếp Mây] Shan Khau Mây",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Hồng trà Shan · vị sữa • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-11.jpg"
+      },
+      {
+        "id": "km-12",
+        "name": "[Nếp Mây] Shan Cốm Nếp",
+        "type": "drink",
+        "price": 69000,
+        "signature": true,
+        "desc": "Hồng trà Shan · cốm · kem cheese • Size Mây 69k / Size Lên Mây 74k.",
+        "photo": "images/khau-may/dish-km-12.jpg"
+      },
+      {
+        "id": "km-13",
+        "name": "[Nếp Mây] Shan Hồng Vân",
+        "type": "drink",
+        "price": 69000,
+        "signature": true,
+        "desc": "Hồng trà Shan · mứt hồng · kem cheese • Size Mây 69k / Size Lên Mây 74k.",
+        "photo": "images/khau-may/dish-km-13.jpg"
+      },
+      {
+        "id": "km-14",
+        "name": "[Nếp Mây] Shan Latte",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Hồng trà Shan · sữa tươi • Size Mây 59k / Size Lên Mây 69k.",
+        "photo": "images/khau-may/dish-km-14.jpg"
+      },
+      {
+        "id": "km-15",
+        "name": "[Nếp Mây] Shan Mây Nhàn Nhã",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Hồng trà Shan · nhãn • Size Mây 55k / Size Lên Mây 65k.",
+        "photo": "images/khau-may/dish-km-15.jpg"
+      },
+      {
+        "id": "km-16",
+        "name": "[Nếp Mây] Shan Hồng Nhan",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Hồng trà Shan · mứt hồng · hạt sen · kem cheese • Size Mây 59k / Size Lên Mây 69k.",
+        "photo": "images/khau-may/dish-km-16.jpg"
+      },
+      {
+        "id": "km-31",
+        "name": "[Nếp Mây] Shan Nếp Sương",
+        "type": "drink",
+        "price": 0,
+        "signature": true,
+        "desc": "Trà Shan Tuyết, sữa béo ngậy và lớp kem nếp sương mịn (món mới, chưa cập nhật giá).",
+        "photo": "images/khau-may/dish-km-31.jpg"
+      },
+      {
+        "id": "km-17",
+        "name": "[Du Trà] Matcha Latte",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Matcha · sữa tươi • Size Mây 55k.",
+        "photo": "images/khau-may/dish-km-17.jpg"
+      },
+      {
+        "id": "km-18",
+        "name": "[Du Trà] Matcha Tam Vân Hồng Trà",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Matcha · mứt hồng · sữa • Size Mây 59k.",
+        "photo": "images/khau-may/dish-km-18.jpg"
+      },
+      {
+        "id": "km-19",
+        "name": "[Du Trà] Matcha Cốm Nếp",
+        "type": "drink",
+        "price": 59000,
+        "signature": false,
+        "desc": "Matcha · sữa · cốm • Size Mây 59k.",
+        "photo": "images/khau-may/dish-km-19.jpg"
+      },
+      {
+        "id": "km-20",
+        "name": "[Bánh] Croissant",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "Bánh sừng bò nướng thơm bơ (35k).",
+        "photo": ""
+      },
+      {
+        "id": "km-21",
+        "name": "[Bánh] Pain au chocolat",
+        "type": "food",
+        "price": 40000,
+        "signature": false,
+        "desc": "Bánh ngàn lớp nhân sô cô la (40k).",
+        "photo": ""
+      },
+      {
+        "id": "km-22",
+        "name": "[Bánh] Cannelles matcha",
+        "type": "food",
+        "price": 40000,
+        "signature": false,
+        "desc": "Bánh Canelé vị trà xanh matcha (40k).",
+        "photo": ""
+      },
+      {
+        "id": "km-23",
+        "name": "[Bánh] Tiramisu matcha",
+        "type": "food",
+        "price": 43000,
+        "signature": false,
+        "desc": "Bánh Tiramisu vị trà xanh matcha (43k).",
+        "photo": ""
+      },
+      {
+        "id": "km-24",
+        "name": "[Bánh] Mousse chanh leo",
+        "type": "food",
+        "price": 43000,
+        "signature": false,
+        "desc": "Bánh Mousse chanh leo chua ngọt thanh mát (43k).",
+        "photo": ""
+      },
+      {
+        "id": "km-25",
+        "name": "[Bánh] Red velvet",
+        "type": "food",
+        "price": 49000,
+        "signature": false,
+        "desc": "Bánh Red Velvet kem phô mai (49k).",
+        "photo": ""
+      },
+      {
+        "id": "km-26",
+        "name": "[Topping] Trân Châu Shan Trà",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      },
+      {
+        "id": "km-27",
+        "name": "[Topping] Mộc Hoa Thạch",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "km-28",
+        "name": "[Topping] Xí Muội Thạch",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "km-29",
+        "name": "[Topping] Hạt nổ",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "km-30",
+        "name": "[Topping] Kem cheese",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "cello-tra-sua-matcha",
     "name": "CELLO — Trà sữa, Matcha",
     "category": "Cà phê / Trà",
