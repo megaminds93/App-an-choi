@@ -1,5 +1,429 @@
 [
   {
+    "id": "the-an",
+    "name": "The An — Tea · Coffee · Seasonal Drinks",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "",
+    "address": "Số nhà 68, Lô 02 Đường Bắc Sơn, P. Phan Đình Phùng, TP. Thái Nguyên",
+    "direction": "Ngõ SPA Thuỳ Dung đi xuống ngã tư thứ 02 • Hotline: 0563.767.777 • Fanpage: facebook.com/profile.php?id=61592050745714",
+    "note": "Trà thủ công Thái Nguyên (Trà hoa quả, Trà sữa đậm vị/đậm hương, Matcha & Cacao, Môn tươi, Cà phê/Cold Brew, Đá xay & Không cafein). Nhóm Trà hoa quả, Đá xay, Không cafein phục vụ Size L; các nhóm khác có Size M & L.",
+    "coverId": "cafe",
+    "customCover": "images/the-an/cover.jpg",
+    "mapsUrl": "https://maps.app.goo.gl/g93tQpB4PJwQawqF7",
+    "favorite": false,
+    "createdAt": 1796600019000,
+    "isUserSeed": true,
+    "dataVersion": 1,
+    "menu": [
+      {
+        "id": "ta-1",
+        "name": "[Trà Hoa Quả] Trà Lựu Hồng Ngọc",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-2",
+        "name": "[Trà Hoa Quả] Olong Nho Xanh",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-3",
+        "name": "[Trà Hoa Quả] Mãng Cầu Khế Chanh Dây",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-4",
+        "name": "[Trà Hoa Quả] Chanh Giã Tay",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size L 50k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-5",
+        "name": "[Trà Hoa Quả] Mãng Cầu Ổi Hồng",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-6",
+        "name": "[Trà Hoa Quả] Mãng Cầu Me",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-7",
+        "name": "[Trà Hoa Quả] Xoài Xanh Mãng Cầu",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-8",
+        "name": "[Matcha & Cacao] Matcha Latte",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 60k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-9",
+        "name": "[Matcha & Cacao] Matcha Latte Tàu Hũ",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size M 55k / Size L 65k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-10",
+        "name": "[Matcha & Cacao] Matcha Latte Kem Cheese",
+        "type": "drink",
+        "price": 60000,
+        "signature": false,
+        "desc": "Size M 60k / Size L 70k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-11",
+        "name": "[Matcha & Cacao] Cacao Latte Sữa Yến",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-12",
+        "name": "[Matcha & Cacao] Cacao Latte Tàu Hũ",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 60k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-13",
+        "name": "[Matcha & Cacao] Cacao Latte Kem Cheese",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size M 55k / Size L 65k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-14",
+        "name": "[Matcha & Cacao] Chocomint",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size M 55k / Size L 65k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-15",
+        "name": "[Môn Tươi] Môn Trà Mochi",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size M 55k / Size L 65k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-16",
+        "name": "[Môn Tươi] Khoai Môn Sữa Dừa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-17",
+        "name": "[Môn Tươi] Khoai Môn Oatside",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-18",
+        "name": "[Trà Sữa Đậm Vị] Ô Long Nhài Thơm",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-19",
+        "name": "[Trà Sữa Đậm Vị] Ô Long Khói Sữa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-20",
+        "name": "[Trà Sữa Đậm Vị] Ô Long Nếp Sữa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 60k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-21",
+        "name": "[Trà Sữa Đậm Vị] San Tuyết Cổ Thụ",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà Shan tuyết cổ thụ • Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-22",
+        "name": "[Trà Sữa Đậm Hương] Ô Long Nhãn Bạch Lan Hoa",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size M 55k / Size L 65k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-23",
+        "name": "[Trà Sữa Đậm Hương] Ô Long Gạo Rang Mochi",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 60k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-24",
+        "name": "[Trà Sữa Đậm Hương] Ô Long Trúc Hoa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Size M 50k / Size L 60k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-25",
+        "name": "[Cà Phê] Café Muối",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-26",
+        "name": "[Cà Phê] Café Kem Sữa Hạnh Nhân",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size M 55k / Size L 65k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-27",
+        "name": "[Cà Phê] Cold Brew Me Muội",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-28",
+        "name": "[Cà Phê] Cold Brew Khế Muội",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-29",
+        "name": "[Cà Phê] Cold Brew Bưởi Hồng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size M 45k / Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-30",
+        "name": "[Đá Xay] Lựu Hồng Nho Xanh Kem Cheese",
+        "type": "drink",
+        "price": 60000,
+        "signature": false,
+        "desc": "Size L 60k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-31",
+        "name": "[Đá Xay] Nho Ngọc Kem Mây",
+        "type": "drink",
+        "price": 60000,
+        "signature": false,
+        "desc": "Size L 60k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-32",
+        "name": "[Đá Xay] Nhãn Dừa Bông Tuyết",
+        "type": "drink",
+        "price": 60000,
+        "signature": false,
+        "desc": "Size L 60k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-33",
+        "name": "[Không Cafein] Bơ Già Dừa Non",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-34",
+        "name": "[Không Cafein] Xoài Thơm Dừa Non",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Size L 55k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-35",
+        "name": "[Không Cafein] Sữa Chua Yến Mạch Hạt Chia",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Size L 45k.",
+        "photo": ""
+      },
+      {
+        "id": "ta-36",
+        "name": "[Topping] Trân Châu Trắng",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-37",
+        "name": "[Topping] Trân Châu Hoàng Kim",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-38",
+        "name": "[Topping] Trân Châu Bánh Bò",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-39",
+        "name": "[Topping] Trân Châu Giòn",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-40",
+        "name": "[Topping] Hạt Nổ",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-41",
+        "name": "[Topping] Hạt Sen",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-42",
+        "name": "[Topping] Đậu Đỏ",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "Topping gọi thêm (10k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-43",
+        "name": "[Topping] Kem Cheese",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-44",
+        "name": "[Topping] Tàu Hũ",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      },
+      {
+        "id": "ta-45",
+        "name": "[Topping] Mochi",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "Topping gọi thêm (15k).",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "khau-may",
     "name": "Khau Mây — Hương trong Nếp Trà",
     "category": "Cà phê / Trà",

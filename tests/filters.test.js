@@ -192,9 +192,10 @@ describe('filterAndSortPlaces', () => {
 
   it('performs accent-insensitive search across name, address, and menu items', () => {
     const matchaRes = filterAndSortPlaces(seedPlaces, { search: 'matcha' });
-    expect(matchaRes).toHaveLength(15);
+    expect(matchaRes).toHaveLength(16);
     expect(matchaRes.map((p) => p.id)).toEqual(
       expect.arrayContaining([
+        'the-an',
         'khau-may',
         'cello-tra-sua-matcha',
         'a-loi-tea-coffee',
@@ -246,8 +247,8 @@ describe('filterAndSortPlaces', () => {
     expect(byFav[0].rating).toBe(4.8);
 
     const byNewest = filterAndSortPlaces(seedPlaces, { sort: 'newest' });
-    expect(byNewest).toHaveLength(17);
-    expect(byNewest[0].id).toBe('khau-may');
+    expect(byNewest).toHaveLength(18);
+    expect(byNewest[0].id).toBe('the-an');
   });
 
   it('extracts streets accurately without matching ward names and filters by street & vibe', () => {
@@ -265,7 +266,7 @@ describe('filterAndSortPlaces', () => {
 
     const streets = extractStreetOptions(seedPlaces);
     expect(streets.find((s) => s.label === 'Phan Bội Châu')?.count).toBe(4);
-    expect(streets.find((s) => s.label === 'Bắc Sơn')?.count).toBe(4);
+    expect(streets.find((s) => s.label === 'Bắc Sơn')?.count).toBe(5);
 
     const pbcPlaces = filterAndSortPlaces(seedPlaces, { street: 'Phan Bội Châu' });
     expect(pbcPlaces.map((p) => p.id)).toEqual(

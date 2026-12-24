@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 15 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 16 quán')).toBeInTheDocument();
+    expect(screen.getByText('The An — Tea · Coffee · Seasonal Drinks')).toBeInTheDocument();
     expect(screen.getByText('Khau Mây — Hương trong Nếp Trà')).toBeInTheDocument();
     expect(screen.getByText('CELLO — Trà sữa, Matcha')).toBeInTheDocument();
     expect(screen.getByText('À Lôi Tea & Coffee')).toBeInTheDocument();
@@ -192,6 +193,21 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const aLoiCover = screen.getByRole('img', { name: 'À Lôi Tea & Coffee' });
     expect(aLoiCover).toHaveAttribute('src', 'images/a-loi/cover.jpg');
+
+    const theAnCover = screen.getByRole('img', { name: 'The An — Tea · Coffee · Seasonal Drinks' });
+    expect(theAnCover).toHaveAttribute('src', 'images/the-an/cover.jpg');
+
+    await user.click(screen.getByText('The An — Tea · Coffee · Seasonal Drinks'));
+    const theAnModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(
+      within(theAnModal).getByText(
+        'Số nhà 68, Lô 02 Đường Bắc Sơn, P. Phan Đình Phùng, TP. Thái Nguyên'
+      )
+    ).toBeInTheDocument();
+    expect(within(theAnModal).getByText('Chưa cập nhật giờ mở cửa')).toBeInTheDocument();
+    expect(within(theAnModal).getByText('[Matcha & Cacao] Matcha Latte')).toBeInTheDocument();
+    expect(within(theAnModal).getByText('[Topping] Trân Châu Bánh Bò')).toBeInTheDocument();
+    await user.click(within(theAnModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     const khauMayCover = screen.getByRole('img', { name: 'Khau Mây — Hương trong Nếp Trà' });
     expect(khauMayCover).toHaveAttribute('src', 'images/khau-may/cover.jpg');
