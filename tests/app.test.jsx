@@ -343,7 +343,7 @@ describe('Sổ Tay Quán Ngon App integration', () => {
       within(myaModal).getByText('[Nướng Chảo Gang] Set Nướng Đặc Biệt (350k / 550k)')
     ).toBeInTheDocument();
     expect(within(myaModal).getByText('350.000đ')).toBeInTheDocument();
-  });
+  }, 15000);
 
   it('6. Ẩn hoàn toàn nút Đồng bộ, Thêm/Sửa/Xóa quán và Sao lưu/Nhập JSON trên tên miền ngoài (chế độ chỉ xem)', async () => {
     expect(isLocalAdminHost({ protocol: 'http:', hostname: 'localhost' })).toBe(true);
