@@ -14,7 +14,7 @@
     "favorite": false,
     "createdAt": 1796600019000,
     "isUserSeed": true,
-    "dataVersion": 5,
+    "dataVersion": 9,
     "menu": [
       {
         "id": "ta-1",
@@ -50,7 +50,7 @@
         "price": 50000,
         "signature": false,
         "desc": "Size L 50k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-4.jpg"
       },
       {
         "id": "ta-5",
@@ -131,7 +131,7 @@
         "price": 55000,
         "signature": false,
         "desc": "Size M 55k / Size L 65k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-13.jpg"
       },
       {
         "id": "ta-14",
@@ -149,7 +149,7 @@
         "price": 55000,
         "signature": false,
         "desc": "Size M 55k / Size L 65k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-15.jpg"
       },
       {
         "id": "ta-16",
@@ -176,7 +176,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Size M 45k / Size L 55k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-18.jpg"
       },
       {
         "id": "ta-19",
@@ -185,7 +185,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Size M 45k / Size L 55k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-19.jpg"
       },
       {
         "id": "ta-20",
@@ -311,7 +311,7 @@
         "price": 55000,
         "signature": false,
         "desc": "Size L 55k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-33.jpg"
       },
       {
         "id": "ta-34",
@@ -320,7 +320,7 @@
         "price": 55000,
         "signature": false,
         "desc": "Size L 55k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-34.jpg"
       },
       {
         "id": "ta-35",
