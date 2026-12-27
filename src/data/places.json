@@ -14,7 +14,7 @@
     "favorite": false,
     "createdAt": 1796600019000,
     "isUserSeed": true,
-    "dataVersion": 9,
+    "dataVersion": 11,
     "menu": [
       {
         "id": "ta-1",
@@ -194,7 +194,7 @@
         "price": 50000,
         "signature": false,
         "desc": "Size M 50k / Size L 60k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-20.jpg"
       },
       {
         "id": "ta-21",
@@ -203,7 +203,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Trà Shan tuyết cổ thụ • Size M 45k / Size L 55k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-21.jpg"
       },
       {
         "id": "ta-22",
