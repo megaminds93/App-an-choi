@@ -192,9 +192,10 @@ describe('filterAndSortPlaces', () => {
 
   it('performs accent-insensitive search across name, address, and menu items', () => {
     const matchaRes = filterAndSortPlaces(seedPlaces, { search: 'matcha' });
-    expect(matchaRes).toHaveLength(16);
+    expect(matchaRes).toHaveLength(17);
     expect(matchaRes.map((p) => p.id)).toEqual(
       expect.arrayContaining([
+        'liti-house',
         'the-an',
         'khau-may',
         'cello-tra-sua-matcha',
@@ -247,8 +248,8 @@ describe('filterAndSortPlaces', () => {
     expect(byFav[0].rating).toBe(4.8);
 
     const byNewest = filterAndSortPlaces(seedPlaces, { sort: 'newest' });
-    expect(byNewest).toHaveLength(18);
-    expect(byNewest[0].id).toBe('the-an');
+    expect(byNewest).toHaveLength(19);
+    expect(byNewest[0].id).toBe('liti-house');
   });
 
   it('extracts streets accurately without matching ward names and filters by street & vibe', () => {

@@ -1,5 +1,564 @@
 [
   {
+    "id": "liti-house",
+    "name": "LiTi House — Coffee & Tea",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "08:00 – 23:00",
+    "address": "Đường số 4 (Làn 4), KĐT Hồ Xương Rồng, TP. Thái Nguyên",
+    "direction": "KĐT Hồ Xương Rồng • Hotline: 0866.737.065 • Fanpage: facebook.com/profile.php?id=61593964092070",
+    "note": "Coffee and chill tại KĐT Hồ Xương Rồng — Cà phê, Coldbrew, Matcha, Sữa chua, Trà đá xay, Nước ép, Trà sữa trân châu, Trà trái cây, Trà sữa kem, Topping & Ăn vặt. Giá từ 10k – 50k.",
+    "coverId": "cafe",
+    "customCover": "images/liti-house/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.58474,105.84771",
+    "favorite": false,
+    "createdAt": 1796600020000,
+    "isUserSeed": true,
+    "dataVersion": 9,
+    "menu": [
+      {
+        "id": "lt-1",
+        "name": "[Cà Phê] Cafe Nâu",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-1.jpg"
+      },
+      {
+        "id": "lt-2",
+        "name": "[Cà Phê] Đen Đá",
+        "type": "drink",
+        "price": 25000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-2.jpg"
+      },
+      {
+        "id": "lt-3",
+        "name": "[Cà Phê] Bạc Sỉu",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-3.jpg"
+      },
+      {
+        "id": "lt-4",
+        "name": "[Cà Phê] Cafe Muối",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-4.jpg"
+      },
+      {
+        "id": "lt-5",
+        "name": "[Cà Phê] Cafe Kem Trứng",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-5.jpg"
+      },
+      {
+        "id": "lt-6",
+        "name": "[Cà Phê] Sữa Chua Cafe",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-6.jpg"
+      },
+      {
+        "id": "lt-7",
+        "name": "[Cà Phê] Cafe Kem Bánh Biscoff",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-7.jpg"
+      },
+      {
+        "id": "lt-8",
+        "name": "[Cà Phê] Cafe Kem Ngậy",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-8.jpg"
+      },
+      {
+        "id": "lt-9",
+        "name": "[Cà Phê] Coldbrew Cam Tươi",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-9.jpg"
+      },
+      {
+        "id": "lt-10",
+        "name": "[Cà Phê] Coldbrew Chanh Vàng",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-10.jpg"
+      },
+      {
+        "id": "lt-11",
+        "name": "[Cà Phê] Coldbrew Cam Đào",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-11.jpg"
+      },
+      {
+        "id": "lt-12",
+        "name": "[Matcha] Matcha Latte",
+        "type": "drink",
+        "price": 40000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-12.jpg"
+      },
+      {
+        "id": "lt-13",
+        "name": "[Matcha] Matcha Kem Mặn",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-13.jpg"
+      },
+      {
+        "id": "lt-14",
+        "name": "[Matcha] Matcha Caramel",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-14.jpg"
+      },
+      {
+        "id": "lt-15",
+        "name": "[Matcha] Matcha Kem Cốm",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-15.jpg"
+      },
+      {
+        "id": "lt-16",
+        "name": "[Matcha] Matcha Kem Bánh Biscoff",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-16.jpg"
+      },
+      {
+        "id": "lt-17",
+        "name": "[Sữa Chua] Sữa Chua Đánh Đá",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-17.jpg"
+      },
+      {
+        "id": "lt-18",
+        "name": "[Sữa Chua] Sữa Chua Nha Đam",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-18.jpg"
+      },
+      {
+        "id": "lt-19",
+        "name": "[Sữa Chua] Sữa Chua Trân Châu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-19.jpg"
+      },
+      {
+        "id": "lt-20",
+        "name": "[Sữa Chua] Sữa Chua Man Gồ",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-20.jpg"
+      },
+      {
+        "id": "lt-21",
+        "name": "[Sữa Chua] Sữa Chua Hạt Chia Hạt Nổ",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-21.jpg"
+      },
+      {
+        "id": "lt-22",
+        "name": "[Trà Đá Xay] Xoài Chanh Leo",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-22.jpg"
+      },
+      {
+        "id": "lt-23",
+        "name": "[Trà Đá Xay] Ổi Đá Tuyết Yêu Thương",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-23.jpg"
+      },
+      {
+        "id": "lt-24",
+        "name": "[Trà Đá Xay] Đào Lựu Đạn",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-24.jpg"
+      },
+      {
+        "id": "lt-25",
+        "name": "[Trà Đá Xay] Khế Nho Xanh",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-25.jpg"
+      },
+      {
+        "id": "lt-26",
+        "name": "[Nước Ép] Nước Ép Dưa Hấu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-26.jpg"
+      },
+      {
+        "id": "lt-27",
+        "name": "[Nước Ép] Nước Ép Cam / Lựu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-27.jpg"
+      },
+      {
+        "id": "lt-28",
+        "name": "[Trà Sữa Trân Châu] Olong Quế Hoa",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-28.jpg"
+      },
+      {
+        "id": "lt-29",
+        "name": "[Trà Sữa Trân Châu] Trà Hoa Dành Dành",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-29.jpg"
+      },
+      {
+        "id": "lt-30",
+        "name": "[Trà Sữa Trân Châu] Hồng Trà Sữa",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-30.jpg"
+      },
+      {
+        "id": "lt-31",
+        "name": "[Trà Sữa Trân Châu] Sữa Tươi TCDD",
+        "type": "drink",
+        "price": 35000,
+        "signature": true,
+        "desc": "Sữa tươi trân châu đường đen.",
+        "photo": "images/liti-house/dish-lt-31.jpg"
+      },
+      {
+        "id": "lt-32",
+        "name": "[Trà Sữa Trân Châu] Trà Ô Long Sữa",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-32.jpg"
+      },
+      {
+        "id": "lt-33",
+        "name": "[Trà Trái Cây] Trà Chanh Liti",
+        "type": "drink",
+        "price": 30000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-33.jpg"
+      },
+      {
+        "id": "lt-34",
+        "name": "[Trà Trái Cây] Xoài Đào Bay Xả",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-34.jpg"
+      },
+      {
+        "id": "lt-35",
+        "name": "[Trà Trái Cây] Ổi Hồng Chanh Thơm",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-35.jpg"
+      },
+      {
+        "id": "lt-36",
+        "name": "[Trà Trái Cây] Khế Chanh Leo",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-36.jpg"
+      },
+      {
+        "id": "lt-37",
+        "name": "[Trà Trái Cây] Lựu Đào Chanh Thơm",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-37.jpg"
+      },
+      {
+        "id": "lt-38",
+        "name": "[Trà Trái Cây] Nho Đen Chanh Leo",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-38.jpg"
+      },
+      {
+        "id": "lt-39",
+        "name": "[Trà Trái Cây] Trà Sen Vàng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-39.jpg"
+      },
+      {
+        "id": "lt-40",
+        "name": "[Trà Sữa Kem] Hồng Trà Mật Kem Phomai",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-40.jpg"
+      },
+      {
+        "id": "lt-41",
+        "name": "[Trà Sữa Kem] Hồng Trà Sữa Kem Bánh Biscoff",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-41.jpg"
+      },
+      {
+        "id": "lt-42",
+        "name": "[Trà Sữa Kem] Quế Hoa Kem Phomai Nhài",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-42.jpg"
+      },
+      {
+        "id": "lt-43",
+        "name": "[Trà Sữa Kem] Cacao Kem Bánh Biscoff",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-43.jpg"
+      },
+      {
+        "id": "lt-44",
+        "name": "[Trà Sữa Kem] Dành Dành Kem Cốm",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-44.jpg"
+      },
+      {
+        "id": "lt-45",
+        "name": "[Trà Sữa Kem] Hồng Trà Sữa Kem Trứng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-45.jpg"
+      },
+      {
+        "id": "lt-46",
+        "name": "[Trà Sữa Kem] Sữa Tươi Kem Trứng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-46.jpg"
+      },
+      {
+        "id": "lt-47",
+        "name": "[Trà Sữa Kem] Ô Long Kem Phô Mai Nhài",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/liti-house/dish-lt-47.jpg"
+      },
+      {
+        "id": "lt-48",
+        "name": "[Topping] Trân Châu Trắng",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "lt-49",
+        "name": "[Topping] Thạch Dừa",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "lt-50",
+        "name": "[Topping] Nha Đam",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "lt-51",
+        "name": "[Topping] Hạt Nổ",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "lt-52",
+        "name": "[Ăn Vặt] Hướng Dương Không Vị / Có Vị",
+        "type": "food",
+        "price": 15000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "lt-53",
+        "name": "[Ăn Vặt] Bỏng Ngô Caramel / Cheese",
+        "type": "food",
+        "price": 20000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "lt-54",
+        "name": "[Trà Trái Cây] Hồng Bì Mắc Kham",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới theo mùa — Hồng bì dẻo ngọt, mắc kham giòn chua, trà hoa quả thanh nhẹ (chưa cập nhật giá).",
+        "photo": "images/liti-house/dish-lt-54.jpg"
+      },
+      {
+        "id": "lt-55",
+        "name": "[Trà Đá Xay] Hồng Bì Xoài Vàng",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới theo mùa — Sinh tố hồng bì xoài vàng, xoài chín cắt hạt lựu mọng nước (chưa cập nhật giá).",
+        "photo": "images/liti-house/dish-lt-55.jpg"
+      },
+      {
+        "id": "lt-56",
+        "name": "[Trà Trái Cây] Lục Trà Cam Quýt",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới theo mùa — Lục trà thanh mát kết hợp cam vàng tươi mọng và quýt tươi chua ngọt (chưa cập nhật giá).",
+        "photo": "images/liti-house/dish-lt-56.jpg"
+      },
+      {
+        "id": "lt-57",
+        "name": "[Nước Ép] Ép Quýt",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới theo mùa — Nước ép quýt nguyên chất 100% giàu vitamin C (chưa cập nhật giá).",
+        "photo": "images/liti-house/dish-lt-57.jpg"
+      },
+      {
+        "id": "lt-58",
+        "name": "[Trà Nóng] Trà Cam Quế Hồng Mật",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới theo mùa — Bộ đôi trà nóng gồm cam vàng tươi mọng, táo đỏ, cánh hoa hồng, quế thanh và mật ong ngọt dịu (chưa cập nhật giá).",
+        "photo": "images/liti-house/dish-lt-58.jpg"
+      },
+      {
+        "id": "lt-59",
+        "name": "[Trà Nóng] Trà Táo Đỏ Long Nhãn",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới theo mùa — Bộ đôi trà nóng thảo mộc ấm nồng với táo đỏ cắt lát, long nhãn dẻo ngọt và cánh hoa hồng (chưa cập nhật giá).",
+        "photo": "images/liti-house/dish-lt-59.jpg"
+      },
+      {
+        "id": "lt-60",
+        "name": "[Trà Sữa Kem] Cacao Kem Mặn",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Cacao đá đậm đà phủ lớp kem mặn béo ngậy và bột cacao thơm (chưa cập nhật giá).",
+        "photo": "images/liti-house/dish-lt-60.jpg"
+      }
+    ]
+  },
+  {
     "id": "the-an",
     "name": "The An — Tea · Coffee · Seasonal Drinks",
     "category": "Cà phê / Trà",
@@ -14,7 +573,7 @@
     "favorite": false,
     "createdAt": 1796600019000,
     "isUserSeed": true,
-    "dataVersion": 11,
+    "dataVersion": 14,
     "menu": [
       {
         "id": "ta-1",
@@ -230,7 +789,7 @@
         "price": 50000,
         "signature": false,
         "desc": "Size M 50k / Size L 60k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-24.jpg"
       },
       {
         "id": "ta-25",
@@ -239,7 +798,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Size M 45k / Size L 55k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-25.jpg"
       },
       {
         "id": "ta-26",
@@ -248,7 +807,7 @@
         "price": 55000,
         "signature": false,
         "desc": "Size M 55k / Size L 65k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-26.jpg"
       },
       {
         "id": "ta-27",
@@ -257,7 +816,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Size M 45k / Size L 55k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-27.jpg"
       },
       {
         "id": "ta-28",
@@ -266,7 +825,7 @@
         "price": 45000,
         "signature": false,
         "desc": "Size M 45k / Size L 55k.",
-        "photo": ""
+        "photo": "images/the-an/dish-ta-28.jpg"
       },
       {
         "id": "ta-29",

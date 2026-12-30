@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 16 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 17 quán')).toBeInTheDocument();
+    expect(screen.getByText('LiTi House — Coffee & Tea')).toBeInTheDocument();
     expect(screen.getByText('The An — Tea · Coffee · Seasonal Drinks')).toBeInTheDocument();
     expect(screen.getByText('Khau Mây — Hương trong Nếp Trà')).toBeInTheDocument();
     expect(screen.getByText('CELLO — Trà sữa, Matcha')).toBeInTheDocument();
@@ -194,6 +195,20 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const aLoiCover = screen.getByRole('img', { name: 'À Lôi Tea & Coffee' });
     expect(aLoiCover).toHaveAttribute('src', 'images/a-loi/cover.jpg');
 
+    const litiCover = screen.getByRole('img', { name: 'LiTi House — Coffee & Tea' });
+    expect(litiCover).toHaveAttribute('src', 'images/liti-house/cover.jpg');
+
+    await user.click(screen.getByText('LiTi House — Coffee & Tea'));
+    const litiModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(
+      within(litiModal).getByText('Đường số 4 (Làn 4), KĐT Hồ Xương Rồng, TP. Thái Nguyên')
+    ).toBeInTheDocument();
+    expect(within(litiModal).getByText('08:00 – 23:00')).toBeInTheDocument();
+    expect(within(litiModal).getByText('[Cà Phê] Cafe Kem Bánh Biscoff')).toBeInTheDocument();
+    expect(within(litiModal).getByText('[Trà Đá Xay] Ổi Đá Tuyết Yêu Thương')).toBeInTheDocument();
+    expect(within(litiModal).getByText('[Topping] Trân Châu Trắng')).toBeInTheDocument();
+    await user.click(within(litiModal).getByRole('button', { name: 'Đóng chi tiết' }));
+
     const theAnCover = screen.getByRole('img', { name: 'The An — Tea · Coffee · Seasonal Drinks' });
     expect(theAnCover).toHaveAttribute('src', 'images/the-an/cover.jpg');
 
@@ -343,7 +358,7 @@ describe('Sổ Tay Quán Ngon App integration', () => {
       within(myaModal).getByText('[Nướng Chảo Gang] Set Nướng Đặc Biệt (350k / 550k)')
     ).toBeInTheDocument();
     expect(within(myaModal).getByText('350.000đ')).toBeInTheDocument();
-  }, 15000);
+  }, 20000);
 
   it('6. Ẩn hoàn toàn nút Đồng bộ, Thêm/Sửa/Xóa quán và Sao lưu/Nhập JSON trên tên miền ngoài (chế độ chỉ xem)', async () => {
     expect(isLocalAdminHost({ protocol: 'http:', hostname: 'localhost' })).toBe(true);
@@ -505,7 +520,7 @@ describe('RandomPicker component', () => {
       expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
 
       fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
-      expect(screen.getByText('Tìm thấy 13 quán phù hợp')).toBeInTheDocument();
+      expect(screen.getByText('Tìm thấy 14 quán phù hợp')).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
       expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();
