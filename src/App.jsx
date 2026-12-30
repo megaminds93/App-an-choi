@@ -46,7 +46,7 @@ import SyncModal from './components/SyncModal';
 import ConfirmModal from './components/ConfirmModal';
 import ToastContainer from './components/ToastContainer';
 import EmptySearchState from './components/EmptySearchState';
-import { ChristmasSnowfall, useChristmasSeason } from './components/ChristmasDecor';
+import { TetPetalFall, useTetSeason } from './components/TetDecor';
 
 const VIEW_MODE_KEY = 'hom-nay-an-gi-view-mode';
 const VIEW_MODES = [
@@ -109,7 +109,7 @@ export default function App() {
   const [lastSyncedAt, setLastSyncedAt] = useState(null);
 
   const { canInstall: canInstallPwa, promptInstall } = usePwaInstall();
-  const { isChristmas, toggleChristmas } = useChristmasSeason();
+  const { isTet, toggleTet } = useTetSeason();
 
   const isFormOpenRef = useRef(isFormOpen);
   isFormOpenRef.current = isFormOpen;
@@ -584,8 +584,8 @@ export default function App() {
             setEditingPlaceId(null);
             setIsFormOpen(true);
           }}
-          isChristmas={isChristmas}
-          onToggleChristmas={toggleChristmas}
+          isTet={isTet}
+          onToggleTet={toggleTet}
         />
       }
       activeTab={favOnly ? 'favorites' : 'explore'}
@@ -600,7 +600,7 @@ export default function App() {
       canInstallPwa={canInstallPwa}
       onInstallPwa={handleInstallPwa}
     >
-      {isChristmas && <ChristmasSnowfall />}
+      {isTet && <TetPetalFall />}
       {!bannerDismissed && (
         <div className="bg-terracotta-50 border border-terracotta-200/80 rounded-2xl px-4 py-3 flex items-start sm:items-center justify-between gap-3">
           <div className="flex items-start sm:items-center gap-2.5 text-xs sm:text-sm text-stone-700">

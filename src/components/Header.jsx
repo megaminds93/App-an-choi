@@ -1,10 +1,10 @@
 import { Cloud, Dices, Plus, UtensilsCrossed } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
 import {
-  ChristmasFairyLights,
-  ChristmasSantaHat,
-  ChristmasToggle,
-} from './ChristmasDecor';
+  TetBlossomSprig,
+  TetHeaderFrieze,
+  TetToggle,
+} from './TetDecor';
 
 export default function Header({
   isCloudConnected,
@@ -12,8 +12,8 @@ export default function Header({
   onOpenSync,
   onOpenPicker,
   onOpenAdd,
-  isChristmas = false,
-  onToggleChristmas,
+  isTet = false,
+  onToggleTet,
 }) {
   return (
     <header className="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-stone-200/80 safe-top">
@@ -21,23 +21,23 @@ export default function Header({
         <div className="flex items-center gap-2.5 min-w-0">
           <div className="relative w-9 h-9 rounded-xl bg-terracotta-500 text-white flex items-center justify-center shrink-0 shadow-sm">
             <UtensilsCrossed className="w-5 h-5" />
-            {isChristmas && <ChristmasSantaHat />}
+            {isTet && <TetBlossomSprig />}
           </div>
           <div className="min-w-0">
             <h1 className="text-base sm:text-lg font-extrabold tracking-tight text-espresso truncate leading-tight">
               Hôm nay ăn gìiiiiii
             </h1>
             <p className="text-[11px] sm:text-xs text-stone-500 truncate leading-tight">
-              {isChristmas
-                ? 'Giáng sinh ấm áp — lưu menu, giá món & địa chỉ'
+              {isTet
+                ? 'Xuân ấm áp — du xuân quán ngon, lưu menu & địa chỉ'
                 : 'Lưu menu, giá món & địa chỉ — không còn đắn đo ăn gì'}
             </p>
           </div>
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
-          {onToggleChristmas && (
-            <ChristmasToggle enabled={isChristmas} onToggle={onToggleChristmas} />
+          {onToggleTet && (
+            <TetToggle enabled={isTet} onToggle={onToggleTet} />
           )}
           <ThemeToggle />
 
@@ -80,7 +80,7 @@ export default function Header({
           )}
         </div>
       </div>
-      {isChristmas && <ChristmasFairyLights />}
+      {isTet && <TetHeaderFrieze />}
     </header>
   );
 }

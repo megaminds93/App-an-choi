@@ -1,0 +1,363 @@
+/* Giao diện Tết Nguyên Đán — Xuân Son Vàng (Phương án 1)
+   Kết hợp sắc đỏ son, vàng champagne và hoa đào hồng phấn + hoa mai vàng.
+   Chỉ kích hoạt khi :root[data-season="tet"], không ảnh hưởng giao diện mặc định hay Lucian UX/UI scopes. */
+
+:root[data-season="tet"] {
+  --ux-page: #FBF7F0;
+  --ux-accent: #BE123C;
+  --ux-accent-2: #9F1239;
+  --ux-accent-soft: rgba(190, 18, 60, 0.10);
+  --ux-accent-ink: #FFFFFF;
+  --ux-mint: #15803D;
+  --ux-warn: #D97706;
+  --ux-grad: linear-gradient(120deg, #BE123C, #D97706 56%, #F59E0B);
+}
+
+:root[data-season="tet"][data-theme="dark"] {
+  --ux-page: #141010;
+  --ux-surface: #1E1817;
+  --ux-surface-2: #28201E;
+  --ux-surface-3: #342A27;
+  --ux-ink: #F9F4EC;
+  --ux-ink-2: #E2D8CE;
+  --ux-ink-3: #BCAFA3;
+  --ux-line: rgba(254, 240, 215, 0.12);
+  --ux-line-2: rgba(254, 240, 215, 0.22);
+  --ux-accent: #FB7185;
+  --ux-accent-2: #FDA4AF;
+  --ux-accent-soft: rgba(251, 113, 133, 0.18);
+  --ux-accent-ink: #141010;
+  --ux-mint: #6EE7B7;
+  --ux-warn: #FCD34D;
+  --ux-glass: rgba(30, 24, 23, 0.88);
+  --ux-glass-line: rgba(254, 240, 215, 0.16);
+  --ux-grad: linear-gradient(120deg, #FB7185, #FBBF24 58%, #FDE047);
+}
+
+/* Override tinh tế các lớp nhấn chính khi bật giao diện Tết */
+:root[data-season="tet"] body,
+:root[data-season="tet"] .bg-cream {
+  background-color: var(--ux-page);
+}
+
+:root[data-season="tet"] .bg-terracotta-500 {
+  background-color: #BE123C !important;
+}
+
+:root[data-season="tet"] .hover\:bg-terracotta-600:hover {
+  background-color: #9F1239 !important;
+}
+
+:root[data-season="tet"] .text-terracotta-500,
+:root[data-season="tet"] .text-terracotta-600,
+:root[data-season="tet"] .text-terracotta-700 {
+  color: #BE123C !important;
+}
+
+:root[data-season="tet"] .bg-terracotta-50 {
+  background-color: rgba(190, 18, 60, 0.07) !important;
+}
+
+:root[data-season="tet"] .border-terracotta-200\/80 {
+  border-color: rgba(217, 119, 6, 0.28) !important;
+}
+
+:root[data-season="tet"] .card-hover:hover {
+  border-color: rgba(217, 119, 6, 0.45) !important;
+  box-shadow: 0 12px 28px -8px rgba(190, 18, 60, 0.14);
+}
+
+/* Chế độ tối Tết — nền gỗ sơn mài ấm, tương phản cao WCAG AA */
+:root[data-season="tet"][data-theme="dark"] header {
+  background-color: rgba(20, 16, 16, 0.92) !important;
+  border-color: var(--ux-line) !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] nav {
+  background-color: rgba(20, 16, 16, 0.95) !important;
+  border-color: var(--ux-line) !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .bg-white\/90 {
+  background-color: rgba(30, 24, 23, 0.90) !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .bg-white\/95 {
+  background-color: rgba(30, 24, 23, 0.94) !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .bg-terracotta-500 {
+  background-color: #E11D48 !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .hover\:bg-terracotta-600:hover {
+  background-color: #BE123C !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .text-terracotta-500,
+:root[data-season="tet"][data-theme="dark"] .text-terracotta-600,
+:root[data-season="tet"][data-theme="dark"] .text-terracotta-700 {
+  color: #FDA4AF !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .hover\:text-terracotta-600:hover,
+:root[data-season="tet"][data-theme="dark"] .hover\:text-terracotta-700:hover {
+  color: #FECDD3 !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .bg-terracotta-50 {
+  background-color: rgba(251, 113, 133, 0.15) !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .border-terracotta-200\/80 {
+  border-color: rgba(251, 191, 36, 0.30) !important;
+}
+
+:root[data-season="tet"][data-theme="dark"] .card-hover:hover {
+  border-color: rgba(251, 191, 36, 0.48) !important;
+  box-shadow: 0 14px 30px -10px rgba(0, 0, 0, 0.60);
+}
+
+/* Nút bật/tắt chế độ Tết */
+.tet-toggle {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(31, 25, 22, 0.12);
+  background: var(--ux-surface-2, #F5F1EC);
+  color: var(--ux-ink-2, #574E47);
+  transition: background-color 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.tet-toggle:hover {
+  transform: translateY(-1px);
+}
+
+.tet-toggle.is-active {
+  background: rgba(190, 18, 60, 0.10);
+  border-color: rgba(217, 119, 6, 0.42);
+  color: #BE123C;
+}
+
+:root[data-theme="dark"] .tet-toggle {
+  border-color: rgba(254, 240, 215, 0.16);
+}
+
+:root[data-theme="dark"] .tet-toggle.is-active {
+  background: rgba(251, 113, 133, 0.18);
+  border-color: rgba(251, 191, 36, 0.40);
+  color: #FDA4AF;
+}
+
+/* Nhành đào mai cài góc phải trên của logo */
+.tet-blossom-sprig {
+  position: absolute;
+  top: -9px;
+  right: -9px;
+  width: 23px;
+  height: 23px;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(31, 25, 22, 0.22));
+  z-index: 2;
+}
+
+/* Dải trang trí Tết dưới Header: Cành Đào (trái) — Bánh Chưng Xanh (giữa) — Cành Mai (phải) */
+:root[data-season="tet"] main {
+  padding-top: 1.65rem;
+}
+
+@media (min-width: 640px) {
+  :root[data-season="tet"] main {
+    padding-top: 2.1rem;
+  }
+}
+
+.tet-frieze {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% - 2px);
+  height: 34px;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 2;
+}
+
+.tet-frieze-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  position: relative;
+  height: 100%;
+}
+
+.tet-hairline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1.5px;
+  background: linear-gradient(
+    90deg,
+    rgba(190, 18, 60, 0.14) 0%,
+    rgba(217, 119, 6, 0.50) 28%,
+    rgba(251, 191, 36, 0.80) 50%,
+    rgba(244, 63, 94, 0.45) 72%,
+    rgba(190, 18, 60, 0.14) 100%
+  );
+  background-size: 200% 100%;
+  animation: tetShimmer 10s cubic-bezier(0.22, 1, 0.36, 1) infinite alternate;
+}
+
+:root[data-theme="dark"] .tet-hairline {
+  background: linear-gradient(
+    90deg,
+    rgba(251, 113, 133, 0.16) 0%,
+    rgba(245, 158, 11, 0.54) 28%,
+    rgba(254, 240, 138, 0.82) 50%,
+    rgba(251, 113, 133, 0.48) 72%,
+    rgba(245, 158, 11, 0.16) 100%
+  );
+  background-size: 200% 100%;
+}
+
+.tet-branch-dao {
+  position: absolute;
+  left: 4px;
+  top: 0;
+  width: 228px;
+  height: 33px;
+  filter: drop-shadow(0 2px 4px rgba(31, 25, 22, 0.12));
+}
+
+.tet-branch-mai {
+  position: absolute;
+  right: 4px;
+  top: 0;
+  width: 228px;
+  height: 33px;
+  filter: drop-shadow(0 2px 4px rgba(31, 25, 22, 0.12));
+}
+
+.tet-centerpiece {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 152px;
+  height: 36px;
+  filter: drop-shadow(0 3px 6px rgba(31, 25, 22, 0.16));
+}
+
+:root[data-theme="dark"] .tet-bark {
+  stroke: #8C583A;
+}
+
+:root[data-theme="dark"] .tet-branch-dao,
+:root[data-theme="dark"] .tet-branch-mai {
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.50));
+}
+
+:root[data-theme="dark"] .tet-centerpiece {
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.58));
+}
+
+@media (max-width: 639px) {
+  .tet-frieze {
+    height: 25px;
+  }
+  .tet-branch-dao,
+  .tet-branch-mai {
+    width: 118px;
+    height: 19px;
+  }
+  .tet-centerpiece {
+    width: 110px;
+    height: 26px;
+  }
+}
+
+@keyframes tetShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Cánh hoa đào hồng phấn & mai vàng rơi thật thưa (không cản thao tác chạm) */
+.tet-petal-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 25;
+  overflow: hidden;
+}
+
+.tet-petal {
+  position: absolute;
+  top: -16px;
+  left: var(--x, 50%);
+  width: var(--size, 7px);
+  height: calc(var(--size, 7px) * 1.25);
+  border-radius: 78% 16% 72% 18%;
+  opacity: var(--op, 0.68);
+  will-change: transform;
+  animation: tetPetalFall var(--dur, 20s) linear var(--delay, 0s) infinite;
+}
+
+.tet-petal.is-dao {
+  background: linear-gradient(135deg, #FECDD3 0%, #FB7185 100%);
+  box-shadow: 0 1px 4px rgba(190, 18, 60, 0.22);
+}
+
+.tet-petal.is-mai {
+  background: linear-gradient(135deg, #FEF08A 0%, #F59E0B 100%);
+  box-shadow: 0 1px 4px rgba(180, 83, 9, 0.22);
+}
+
+:root[data-theme="dark"] .tet-petal.is-dao {
+  background: linear-gradient(135deg, #FFE4E6 0%, #FB7185 100%);
+  box-shadow: 0 0 6px rgba(251, 113, 133, 0.40);
+}
+
+:root[data-theme="dark"] .tet-petal.is-mai {
+  background: linear-gradient(135deg, #FEF9C3 0%, #FBBF24 100%);
+  box-shadow: 0 0 6px rgba(251, 191, 36, 0.40);
+}
+
+@keyframes tetPetalFall {
+  0% {
+    transform: translate3d(0, -6vh, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(var(--drift, 22px), 24vh, 0) rotate(calc(var(--rot, 220deg) * 0.25));
+  }
+  50% {
+    transform: translate3d(calc(var(--drift, 22px) * -0.65), 52vh, 0) rotate(calc(var(--rot, 220deg) * 0.55));
+  }
+  75% {
+    transform: translate3d(calc(var(--drift, 22px) * 0.55), 80vh, 0) rotate(calc(var(--rot, 220deg) * 0.8));
+  }
+  100% {
+    transform: translate3d(0, 110vh, 0) rotate(var(--rot, 220deg));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tet-petal-layer {
+    display: none !important;
+  }
+  .tet-hairline {
+    animation: none !important;
+    opacity: 0.85 !important;
+  }
+}
