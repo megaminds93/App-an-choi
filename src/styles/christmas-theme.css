@@ -17,20 +17,20 @@
   --ux-surface: #1A211E;
   --ux-surface-2: #222B27;
   --ux-surface-3: #2C3732;
-  --ux-ink: #F7F2EA;
-  --ux-ink-2: rgba(247, 242, 234, 0.76);
-  --ux-ink-3: rgba(247, 242, 234, 0.52);
-  --ux-line: rgba(254, 243, 199, 0.10);
-  --ux-line-2: rgba(254, 243, 199, 0.18);
-  --ux-accent: #EF4444;
-  --ux-accent-2: #F87171;
-  --ux-accent-soft: rgba(239, 68, 68, 0.16);
-  --ux-accent-ink: #FFFFFF;
-  --ux-mint: #34D399;
-  --ux-warn: #FBBF24;
-  --ux-glass: rgba(26, 33, 30, 0.80);
-  --ux-glass-line: rgba(254, 243, 199, 0.14);
-  --ux-grad: linear-gradient(120deg, #EF4444, #FBBF24 58%, #34D399);
+  --ux-ink: #F8F4EC;
+  --ux-ink-2: #DCE3DE;
+  --ux-ink-3: #B4C0B9;
+  --ux-line: rgba(254, 243, 199, 0.12);
+  --ux-line-2: rgba(254, 243, 199, 0.22);
+  --ux-accent: #F87171;
+  --ux-accent-2: #FCA5A5;
+  --ux-accent-soft: rgba(248, 113, 113, 0.18);
+  --ux-accent-ink: #111614;
+  --ux-mint: #6EE7B7;
+  --ux-warn: #FCD34D;
+  --ux-glass: rgba(26, 33, 30, 0.86);
+  --ux-glass-line: rgba(254, 243, 199, 0.16);
+  --ux-grad: linear-gradient(120deg, #F87171, #FBBF24 58%, #34D399);
 }
 
 /* Override tinh tế các lớp nhấn chính khi bật Giáng sinh */
@@ -84,8 +84,22 @@
 }
 
 :root[data-season="christmas"][data-theme="dark"] .text-terracotta-500,
-:root[data-season="christmas"][data-theme="dark"] .text-terracotta-600 {
-  color: #F87171 !important;
+:root[data-season="christmas"][data-theme="dark"] .text-terracotta-600,
+:root[data-season="christmas"][data-theme="dark"] .text-terracotta-700 {
+  color: #FCA5A5 !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .hover\:text-terracotta-600:hover,
+:root[data-season="christmas"][data-theme="dark"] .hover\:text-terracotta-700:hover {
+  color: #FECACA !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .bg-white\/90 {
+  background-color: rgba(26, 33, 30, 0.90) !important;
+}
+
+:root[data-season="christmas"][data-theme="dark"] .bg-white\/95 {
+  background-color: rgba(26, 33, 30, 0.94) !important;
 }
 
 :root[data-season="christmas"][data-theme="dark"] .bg-terracotta-50 {
