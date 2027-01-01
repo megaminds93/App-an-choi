@@ -1,5 +1,456 @@
 [
   {
+    "id": "la-tra-thai-nguyen",
+    "name": "Là Trà — Trà Shan Tuyết Cổ Thụ Pha Máy",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "07:30 – 22:30",
+    "address": "524 Đường Phan Đình Phùng, P. Phan Đình Phùng, TP. Thái Nguyên",
+    "direction": "CS 13 — Ngã tư Phan Đình Phùng giao Phố Nguyễn Công Hoan • Hotline: 0568 995 789 • Fanpage: facebook.com/latrathainguyen",
+    "note": "Trà Shan Tuyết cổ thụ chiết xuất hoàn toàn bằng máy ở nhiệt độ cao trong thời gian ngắn nên vị rất tươi và đậm — Trà sữa pha máy đậm vị, Trà hoa quả, Trà sữa thanh vị, Cà phê mật ong đen, Cold Brew, Matcha, Chocolate & Nông sản Việt. Giá từ 10k – 55k.",
+    "coverId": "cafe",
+    "customCover": "images/la-tra/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21.579176,105.834263",
+    "favorite": false,
+    "createdAt": 1796600021000,
+    "isUserSeed": true,
+    "dataVersion": 8,
+    "menu": [
+      {
+        "id": "ltt-1",
+        "name": "[Trà Sữa Pha Máy Đậm Vị] \"Tây Côn Lĩnh\" Hồng Trà",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-1.jpg"
+      },
+      {
+        "id": "ltt-2",
+        "name": "[Trà Sữa Pha Máy Đậm Vị] \"Đặc Sản\" Olong Nhài",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-2.jpg"
+      },
+      {
+        "id": "ltt-3",
+        "name": "[Trà Sữa Pha Máy Đậm Vị] \"Shan Tuyết\" Trà Xanh",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-3.jpg"
+      },
+      {
+        "id": "ltt-4",
+        "name": "[Trà Sữa Pha Máy Đậm Vị] \"Lô Lô Chải\" Olong Hạt Dẻ",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-4.jpg"
+      },
+      {
+        "id": "ltt-5",
+        "name": "[Trà Sữa Pha Máy Đậm Vị] Trà Sữa Bơ",
+        "type": "drink",
+        "price": 52000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-5.jpg"
+      },
+      {
+        "id": "ltt-6",
+        "name": "[Trà Sữa Pha Máy Đậm Vị] \"Phìn Hồ\" Olong Xanh",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-6.jpg"
+      },
+      {
+        "id": "ltt-7",
+        "name": "[Trà Hoa Quả] \"Shan Tuyết\" Trà Xoài",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-7.jpg"
+      },
+      {
+        "id": "ltt-8",
+        "name": "[Trà Hoa Quả] \"Shan Tuyết\" Trà Dứa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-8.jpg"
+      },
+      {
+        "id": "ltt-9",
+        "name": "[Trà Hoa Quả] \"Shan Tuyết\" Trà Dâu",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-9.jpg"
+      },
+      {
+        "id": "ltt-10",
+        "name": "[Trà Hoa Quả] \"Shan Tuyết\" Trà Mơ Vàng",
+        "type": "drink",
+        "price": 49000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-10.jpg"
+      },
+      {
+        "id": "ltt-11",
+        "name": "[Trà Hoa Quả] \"Shan Tuyết\" Trà Xoài Chanh Dây",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-11.jpg"
+      },
+      {
+        "id": "ltt-12",
+        "name": "[Trà Hoa Quả] \"Shan Tuyết\" Hồng Bì Mơ Hoa",
+        "type": "drink",
+        "price": 49000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-12.jpg"
+      },
+      {
+        "id": "ltt-13",
+        "name": "[Trà Sữa Thanh Vị] Mộc Hương",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-13.jpg"
+      },
+      {
+        "id": "ltt-14",
+        "name": "[Trà Sữa Thanh Vị] Ngọc Lan",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-14.jpg"
+      },
+      {
+        "id": "ltt-15",
+        "name": "[Trà Sữa Thanh Vị] \"Shan Hồng\" Khoai Môn",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Món mới.",
+        "photo": "images/la-tra/dish-ltt-15.jpg"
+      },
+      {
+        "id": "ltt-16",
+        "name": "[Topping] Trân Châu Mộc Miên",
+        "type": "food",
+        "price": 12000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "ltt-17",
+        "name": "[Topping] Trân Châu Ngọc Shan",
+        "type": "food",
+        "price": 12000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "ltt-18",
+        "name": "[Topping] Thạch Nhài",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "ltt-19",
+        "name": "[Topping] Đậu Trà",
+        "type": "food",
+        "price": 10000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "ltt-20",
+        "name": "[Cà Phê Mật Ong Đen] \"Bừng Tỉnh\"",
+        "type": "drink",
+        "price": 48000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-20.jpg"
+      },
+      {
+        "id": "ltt-21",
+        "name": "[Cà Phê Mật Ong Đen] \"Đen\" Nguyên Bản",
+        "type": "drink",
+        "price": 32000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-21.jpg"
+      },
+      {
+        "id": "ltt-22",
+        "name": "[Cà Phê Mật Ong Đen] \"Nâu\" Cà Phê Sữa",
+        "type": "drink",
+        "price": 32000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-22.jpg"
+      },
+      {
+        "id": "ltt-23",
+        "name": "[Cà Phê Mật Ong Đen] \"Bạc Xỉu\"",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-23.jpg"
+      },
+      {
+        "id": "ltt-24",
+        "name": "[Cà Phê Mật Ong Đen] \"Đà Lạt\" Cafe Caramel Kem Muối",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-24.jpg"
+      },
+      {
+        "id": "ltt-25",
+        "name": "[Cold Brew] Cold Brew Mận",
+        "type": "drink",
+        "price": 42000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-25.jpg"
+      },
+      {
+        "id": "ltt-26",
+        "name": "[Cold Brew] Cold Brew Cam Vàng",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-26.jpg"
+      },
+      {
+        "id": "ltt-27",
+        "name": "[Cold Brew] Cold Brew Xoài Chanh Dây",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-27.jpg"
+      },
+      {
+        "id": "ltt-28",
+        "name": "[Cold Brew] Cold Brew Quất Hồng Bì",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-28.jpg"
+      },
+      {
+        "id": "ltt-29",
+        "name": "[Matcha] Matcha Mơ Xoài",
+        "type": "drink",
+        "price": 52000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-29.jpg"
+      },
+      {
+        "id": "ltt-30",
+        "name": "[Matcha] Matcha Latte",
+        "type": "drink",
+        "price": 49000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-30.jpg"
+      },
+      {
+        "id": "ltt-31",
+        "name": "[Matcha] Matcha Coconut",
+        "type": "drink",
+        "price": 49000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-31.jpg"
+      },
+      {
+        "id": "ltt-32",
+        "name": "[Chocolate] \"Chocolate With Cream\"",
+        "type": "drink",
+        "price": 52000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-32.jpg"
+      },
+      {
+        "id": "ltt-33",
+        "name": "[Chocolate] \"Chocolate Classic\"",
+        "type": "drink",
+        "price": 42000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-33.jpg"
+      },
+      {
+        "id": "ltt-34",
+        "name": "[Nông Sản Việt] \"Nếp Non Vân Mây\"",
+        "type": "drink",
+        "price": 52000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-34.jpg"
+      },
+      {
+        "id": "ltt-35",
+        "name": "[Nông Sản Việt] \"Avocado Chocolate\"",
+        "type": "drink",
+        "price": 52000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-35.jpg"
+      },
+      {
+        "id": "ltt-36",
+        "name": "[Nông Sản Việt] Sữa Tươi Khoai Môn",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "Món mới.",
+        "photo": "images/la-tra/dish-ltt-36.jpg"
+      },
+      {
+        "id": "ltt-37",
+        "name": "[Nông Sản Việt] \"Thảnh Thơi\" Sữa Chua Dâu Phô Mai",
+        "type": "drink",
+        "price": 55000,
+        "signature": false,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-37.jpg"
+      },
+      {
+        "id": "ltt-38",
+        "name": "[Nông Sản Việt] \"Dẻ Sữa\" Sữa Tươi Hạt Dẻ",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "",
+        "photo": "images/la-tra/dish-ltt-38.jpg"
+      },
+      {
+        "id": "ltt-39",
+        "name": "[Cà Phê Mật Ong Đen] Cà Phê Đắk Lắk",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Cà phê Đắk Lắk đậm đà, kem cà phê béo ngậy và vụn cacao giòn thơm (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-39.jpg"
+      },
+      {
+        "id": "ltt-40",
+        "name": "[Cà Phê Mật Ong Đen] Americano",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Espresso nguyên bản pha nước tinh khiết mát lạnh (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-40.jpg"
+      },
+      {
+        "id": "ltt-41",
+        "name": "[Cà Phê Mật Ong Đen] Latte",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Espresso đậm đà hòa quyện sữa tươi thanh béo và lớp bọt cafe mịn màng (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-41.jpg"
+      },
+      {
+        "id": "ltt-42",
+        "name": "[Trà Sữa Thanh Vị] \"Shan Hồng\" Khoai Mật",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Sữa tươi thanh béo hòa quyện khoai mật nướng dẻo ngọt (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-42.jpg"
+      },
+      {
+        "id": "ltt-43",
+        "name": "[Trà Sữa Pha Máy Đậm Vị] Olong Xanh Kem Cốm",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Olong sữa thanh mát phủ lớp kem cốm béo mịn và cốm non dẻo thơm (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-43.jpg"
+      },
+      {
+        "id": "ltt-44",
+        "name": "[Trà Hoa Quả] \"Shan Tuyết\" Trà Bưởi Mật Hoa",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Trà Shan Tuyết thanh mát, tép bưởi hồng tươi mọng và mật hoa tự nhiên (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-44.jpg"
+      },
+      {
+        "id": "ltt-45",
+        "name": "[Nông Sản Việt] Mây Tím Dâu Tằm Ice Blended",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Dâu tằm đá xay béo mịn kết hợp sốt dâu tằm và kem tươi whipped cream (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-45.jpg"
+      },
+      {
+        "id": "ltt-46",
+        "name": "[Trà Hoa Quả] \"Shan Tuyết\" Trà Dâu Tằm",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Trà Shan Tuyết đậm đà thanh mát kết hợp dâu tằm tươi, thạch trà và lá hương thảo (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-46.jpg"
+      },
+      {
+        "id": "ltt-47",
+        "name": "[Cold Brew] Cold Brew Dâu Tằm",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Cold brew ủ lạnh êm dịu hòa quyện nước dâu tằm tự nhiên và lớp bọt mịn hương dâu tằm (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-47.jpg"
+      },
+      {
+        "id": "ltt-48",
+        "name": "[Trà Hoa Quả] Bình Minh Nước Quýt Thanh Yên",
+        "type": "drink",
+        "price": 0,
+        "signature": false,
+        "desc": "Món mới — Nước quýt & thanh yên thanh mát cùng lát quýt tươi mọng và lá hương thảo (chưa cập nhật giá).",
+        "photo": "images/la-tra/dish-ltt-48.jpg"
+      }
+    ]
+  },
+  {
     "id": "liti-house",
     "name": "LiTi House — Coffee & Tea",
     "category": "Cà phê / Trà",

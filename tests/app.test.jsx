@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 17 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 18 quán')).toBeInTheDocument();
+    expect(screen.getByText('Là Trà — Trà Shan Tuyết Cổ Thụ Pha Máy')).toBeInTheDocument();
     expect(screen.getByText('LiTi House — Coffee & Tea')).toBeInTheDocument();
     expect(screen.getByText('The An — Tea · Coffee · Seasonal Drinks')).toBeInTheDocument();
     expect(screen.getByText('Khau Mây — Hương trong Nếp Trà')).toBeInTheDocument();
@@ -194,6 +195,26 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const aLoiCover = screen.getByRole('img', { name: 'À Lôi Tea & Coffee' });
     expect(aLoiCover).toHaveAttribute('src', 'images/a-loi/cover.jpg');
+
+    const laTraCover = screen.getByRole('img', {
+      name: 'Là Trà — Trà Shan Tuyết Cổ Thụ Pha Máy',
+    });
+    expect(laTraCover).toHaveAttribute('src', 'images/la-tra/cover.jpg');
+
+    await user.click(screen.getByText('Là Trà — Trà Shan Tuyết Cổ Thụ Pha Máy'));
+    const laTraModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(
+      within(laTraModal).getByText(
+        '524 Đường Phan Đình Phùng, P. Phan Đình Phùng, TP. Thái Nguyên'
+      )
+    ).toBeInTheDocument();
+    expect(within(laTraModal).getByText('07:30 – 22:30')).toBeInTheDocument();
+    expect(
+      within(laTraModal).getByText('[Trà Sữa Pha Máy Đậm Vị] "Tây Côn Lĩnh" Hồng Trà')
+    ).toBeInTheDocument();
+    expect(within(laTraModal).getByText('[Matcha] Matcha Mơ Xoài')).toBeInTheDocument();
+    expect(within(laTraModal).getByText('[Topping] Trân Châu Mộc Miên')).toBeInTheDocument();
+    await user.click(within(laTraModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     const litiCover = screen.getByRole('img', { name: 'LiTi House — Coffee & Tea' });
     expect(litiCover).toHaveAttribute('src', 'images/liti-house/cover.jpg');
@@ -520,7 +541,7 @@ describe('RandomPicker component', () => {
       expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
 
       fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
-      expect(screen.getByText('Tìm thấy 14 quán phù hợp')).toBeInTheDocument();
+      expect(screen.getByText('Tìm thấy 15 quán phù hợp')).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
       expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();
