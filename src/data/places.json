@@ -1,5 +1,465 @@
 [
   {
+    "id": "pha-luong-thai-nguyen",
+    "name": "Pha Luông — Đặc Sản Trà Ô Long Tây Bắc",
+    "category": "Cà phê / Trà",
+    "rating": 4.5,
+    "hours": "07:00 – 23:00",
+    "address": "568 Đường Lương Ngọc Quyến, P. Đồng Quang, TP. Thái Nguyên",
+    "direction": "Hotline: 0394.48.8998 • Fanpage: facebook.com/profile.php?id=61550306005518",
+    "note": "Đặc sản trà ô long Tây Bắc tại Thái Nguyên — Trà sữa ô long đậm vị & truyền thống, trà trái cây ủ lạnh, kombucha, matcha, đá xay, healthy, cà phê phin & đồ ăn vặt. Giá từ 5k – 55k.",
+    "coverId": "cafe",
+    "customCover": "images/pha-luong/cover.jpg",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pha+Lu%C3%B4ng+Th%C3%A1i+Nguy%C3%AAn+568+L%C6%B0%C6%A1ng+Ng%E1%BB%8Dc+Quy%E1%BA%BFn+Th%C3%A1i+Nguy%C3%AAn",
+    "favorite": false,
+    "createdAt": 1796600022000,
+    "isUserSeed": true,
+    "dataVersion": 2,
+    "menu": [
+      {
+        "id": "pl-1",
+        "name": "[Trà Sữa Đậm Vị Đặc Biệt] Dẻ \"Tây Bắc\"",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà ô long mộc, hạt dẻ",
+        "photo": ""
+      },
+      {
+        "id": "pl-2",
+        "name": "[Trà Sữa Đậm Vị Đặc Biệt] Ô long kem chuối nướng",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà ô long mộc, sữa, kem chuối nướng",
+        "photo": ""
+      },
+      {
+        "id": "pl-3",
+        "name": "[Trà Sữa Đậm Vị Đặc Biệt] Lụa",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà ô long mộc, sữa gạo",
+        "photo": ""
+      },
+      {
+        "id": "pl-4",
+        "name": "[Trà Sữa Đậm Vị Đặc Biệt] Khói Cao Nguyên",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ô long mộc, sữa, vani",
+        "photo": ""
+      },
+      {
+        "id": "pl-5",
+        "name": "[Trà Sữa Đậm Vị Đặc Biệt] Tình ca Tây Bắc",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ô long mộc, sữa, caramel",
+        "photo": ""
+      },
+      {
+        "id": "pl-6",
+        "name": "[Trà Sữa Đậm Vị Đặc Biệt] Ô long sữa chôm chôm",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ô long mộc, sữa, chôm chôm",
+        "photo": ""
+      },
+      {
+        "id": "pl-7",
+        "name": "[Trà Sữa Đậm Vị Đặc Biệt] Ô long táo đỏ long nhãn",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ô long mộc, sữa, táo đỏ long nhãn",
+        "photo": ""
+      },
+      {
+        "id": "pl-8",
+        "name": "[Trà Sữa Đậm Vị Đặc Biệt] Ô long nhãn dừa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ô long mộc, sữa, nhãn dừa",
+        "photo": ""
+      },
+      {
+        "id": "pl-9",
+        "name": "[Trà Sữa Truyền Thống] Ô long sữa mùa xuân",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà ô long mộc, sữa",
+        "photo": ""
+      },
+      {
+        "id": "pl-10",
+        "name": "[Trà Sữa Truyền Thống] Ô long nhài sữa",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "Trà ô long nhài, sữa",
+        "photo": ""
+      },
+      {
+        "id": "pl-11",
+        "name": "[Trà Trái Cây] Hồng bì hoa mơ",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà ủ lạnh, hồng bì tươi, thạch đào hồng",
+        "photo": ""
+      },
+      {
+        "id": "pl-12",
+        "name": "[Trà Trái Cây] Kombucha mơ hồng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Kombucha, mơ ngâm, thạch đào hồng",
+        "photo": ""
+      },
+      {
+        "id": "pl-13",
+        "name": "[Trà Trái Cây] Kombucha dâu tằm",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Kombucha, dâu ngâm",
+        "photo": ""
+      },
+      {
+        "id": "pl-14",
+        "name": "[Trà Trái Cây] Ô long nhiệt đới",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ủ lạnh, hoa quả nhiệt đới",
+        "photo": ""
+      },
+      {
+        "id": "pl-15",
+        "name": "[Trà Trái Cây] Ô long đào đỏ Tây Bắc",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ô long mộc, đào",
+        "photo": ""
+      },
+      {
+        "id": "pl-16",
+        "name": "[Trà Trái Cây] Ô long vải Mộc Sương",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà ô long mộc, vải",
+        "photo": ""
+      },
+      {
+        "id": "pl-17",
+        "name": "[Món Mới] Ô long dâu Mộc Châu",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "Trà ô long mộc, dâu tây tươi",
+        "photo": ""
+      },
+      {
+        "id": "pl-18",
+        "name": "[Món Mới] Ô long dâu kem sữa chua",
+        "type": "drink",
+        "price": 50000,
+        "signature": true,
+        "desc": "Trà ô long mộc, dâu tây, kem sữa chua",
+        "photo": ""
+      },
+      {
+        "id": "pl-19",
+        "name": "[Món Mới] Ô long hạt dẻ kem khoai môn",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Trà ô long mộc, hạt dẻ, kem khoai môn",
+        "photo": ""
+      },
+      {
+        "id": "pl-20",
+        "name": "[Món Mới] Vú sữa gạo rang",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "Trà gạo rang, vú sữa tươi dầm",
+        "photo": ""
+      },
+      {
+        "id": "pl-21",
+        "name": "[Món Mới] Cacao phổ nhĩ quýt rừng lạnh",
+        "type": "drink",
+        "price": 55000,
+        "signature": true,
+        "desc": "Trà phổ nhĩ, cacao nguyên chất, trân châu khoai môn và kem vani",
+        "photo": ""
+      },
+      {
+        "id": "pl-22",
+        "name": "[Món Mới] Cacao phổ nhĩ quýt rừng nóng",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "Trà phổ nhĩ, cacao",
+        "photo": ""
+      },
+      {
+        "id": "pl-23",
+        "name": "[Matcha] Matcha latte sữa hạt",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-24",
+        "name": "[Matcha] Matcha caramel",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-25",
+        "name": "[Matcha] Matcha kem mặn",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-26",
+        "name": "[Matcha] Matcha nước dừa",
+        "type": "drink",
+        "price": 50000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-27",
+        "name": "[Đá Xay] Đỉnh Pha-Luông",
+        "type": "drink",
+        "price": 45000,
+        "signature": true,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-28",
+        "name": "[Đá Xay] Cà phê cốt dừa",
+        "type": "drink",
+        "price": 45000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-29",
+        "name": "[Healthy] Ép dưa hấu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-30",
+        "name": "[Healthy] Ép cam",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-31",
+        "name": "[Healthy] Sữa chua yến mạch",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-32",
+        "name": "[Healthy] Sinh tố bơ",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-33",
+        "name": "[Healthy] Sinh tố xoài",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-34",
+        "name": "[Healthy] Sinh tố mãng cầu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-35",
+        "name": "[Cà Phê Phin] Cà phê đen",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-36",
+        "name": "[Cà Phê Phin] Cà phê nâu",
+        "type": "drink",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-37",
+        "name": "[Cà Phê Phin] Bạc xỉu",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-38",
+        "name": "[Cà Phê Phin] Cà phê kem muối dẻo",
+        "type": "drink",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-39",
+        "name": "[Topping] Trân châu đen",
+        "type": "food",
+        "price": 5000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-40",
+        "name": "[Topping] Trân châu trắng",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-41",
+        "name": "[Topping] Trân châu hoàng kim",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-42",
+        "name": "[Topping] Trân châu khoai môn",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-43",
+        "name": "[Topping] Hạt nổ yến mạch",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-44",
+        "name": "[Topping] Hạt nổ củ năng",
+        "type": "food",
+        "price": 8000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-45",
+        "name": "[Đồ Ăn Vặt] Hướng dương",
+        "type": "food",
+        "price": 20000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-46",
+        "name": "[Đồ Ăn Vặt] Khô gà",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-47",
+        "name": "[Đồ Ăn Vặt] Khô heo",
+        "type": "food",
+        "price": 35000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-48",
+        "name": "[Đồ Ăn Vặt] Khô bò",
+        "type": "food",
+        "price": 40000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      },
+      {
+        "id": "pl-49",
+        "name": "[Đồ Ăn Vặt] Bánh mỳ que 5 cái",
+        "type": "food",
+        "price": 30000,
+        "signature": false,
+        "desc": "",
+        "photo": ""
+      }
+    ]
+  },
+  {
     "id": "la-tra-thai-nguyen",
     "name": "Là Trà — Trà Shan Tuyết Cổ Thụ Pha Máy",
     "category": "Cà phê / Trà",

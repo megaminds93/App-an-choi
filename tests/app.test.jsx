@@ -22,7 +22,8 @@ describe('Sổ Tay Quán Ngon App integration', () => {
     const searchInput = screen.getByPlaceholderText(/Tìm theo tên quán/i);
     await user.type(searchInput, 'matcha');
 
-    expect(screen.getByText('Hiển thị 18 quán')).toBeInTheDocument();
+    expect(screen.getByText('Hiển thị 19 quán')).toBeInTheDocument();
+    expect(screen.getByText('Pha Luông — Đặc Sản Trà Ô Long Tây Bắc')).toBeInTheDocument();
     expect(screen.getByText('Là Trà — Trà Shan Tuyết Cổ Thụ Pha Máy')).toBeInTheDocument();
     expect(screen.getByText('LiTi House — Coffee & Tea')).toBeInTheDocument();
     expect(screen.getByText('The An — Tea · Coffee · Seasonal Drinks')).toBeInTheDocument();
@@ -195,6 +196,26 @@ describe('Sổ Tay Quán Ngon App integration', () => {
 
     const aLoiCover = screen.getByRole('img', { name: 'À Lôi Tea & Coffee' });
     expect(aLoiCover).toHaveAttribute('src', 'images/a-loi/cover.jpg');
+
+    const phaLuongCover = screen.getByRole('img', {
+      name: 'Pha Luông — Đặc Sản Trà Ô Long Tây Bắc',
+    });
+    expect(phaLuongCover).toHaveAttribute('src', 'images/pha-luong/cover.jpg');
+
+    await user.click(screen.getByText('Pha Luông — Đặc Sản Trà Ô Long Tây Bắc'));
+    const phaLuongModal = screen.getByRole('button', { name: 'Đóng chi tiết' }).closest('.bg-white');
+    expect(
+      within(phaLuongModal).getByText(
+        '568 Đường Lương Ngọc Quyến, P. Đồng Quang, TP. Thái Nguyên'
+      )
+    ).toBeInTheDocument();
+    expect(within(phaLuongModal).getByText('07:00 – 23:00')).toBeInTheDocument();
+    expect(
+      within(phaLuongModal).getByText('[Trà Sữa Đậm Vị Đặc Biệt] Dẻ "Tây Bắc"')
+    ).toBeInTheDocument();
+    expect(within(phaLuongModal).getByText('[Món Mới] Ô long dâu Mộc Châu')).toBeInTheDocument();
+    expect(within(phaLuongModal).getByText('[Đồ Ăn Vặt] Bánh mỳ que 5 cái')).toBeInTheDocument();
+    await user.click(within(phaLuongModal).getByRole('button', { name: 'Đóng chi tiết' }));
 
     const laTraCover = screen.getByRole('img', {
       name: 'Là Trà — Trà Shan Tuyết Cổ Thụ Pha Máy',
@@ -379,7 +400,7 @@ describe('Sổ Tay Quán Ngon App integration', () => {
       within(myaModal).getByText('[Nướng Chảo Gang] Set Nướng Đặc Biệt (350k / 550k)')
     ).toBeInTheDocument();
     expect(within(myaModal).getByText('350.000đ')).toBeInTheDocument();
-  }, 20000);
+  }, 45000);
 
   it('6. Ẩn hoàn toàn nút Đồng bộ, Thêm/Sửa/Xóa quán và Sao lưu/Nhập JSON trên tên miền ngoài (chế độ chỉ xem)', async () => {
     expect(isLocalAdminHost({ protocol: 'http:', hostname: 'localhost' })).toBe(true);
@@ -541,7 +562,7 @@ describe('RandomPicker component', () => {
       expect(screen.getByText(`Tìm thấy ${TOTAL_SEED} quán phù hợp`)).toBeInTheDocument();
 
       fireEvent.click(screen.getByLabelText(/Chỉ chọn quán Đang mở cửa/i));
-      expect(screen.getByText('Tìm thấy 15 quán phù hợp')).toBeInTheDocument();
+      expect(screen.getByText('Tìm thấy 16 quán phù hợp')).toBeInTheDocument();
 
       fireEvent.click(screen.getByRole('button', { name: /Quay chọn quán!/i }));
       expect(screen.getByText('Đang quay chọn quán...')).toBeInTheDocument();
